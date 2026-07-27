@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    >
+
+    <meta
+        name="description"
+        content="Catálogo online Flor de Pequi para lojistas, sacoleiras e revendedoras."
+    >
+
+    <meta name="theme-color" content="#7d4b2f">
+
+    <title>Catálogo | Flor de Pequi</title>
+
+    <link rel="stylesheet" href="css/estilo.css">
+
+    <script src="js/catalogo.js" defer></script>
+</head>
+
+<body data-page="catalogo">
+
+    <header class="topo">
+        <div class="container topo-conteudo">
+
+            <a href="index.html" class="logo" aria-label="Flor de Pequi - início">
+                Flor de Pequi
+                <span>Moda para revendedoras</span>
+            </a>
+
+            <nav class="menu" aria-label="Navegação principal">
+                <a href="index.html" class="menu-link ativo" aria-current="page">
+                    Catálogo
+                </a>
+
+                <a href="carrinho.html" class="menu-link">
+                    Meu pedido
+
+                    <span
+                        class="contador-carrinho"
+                        data-contador-carrinho
+                        aria-label="Quantidade de peças no pedido"
+                    >
+                        0
+                    </span>
+                </a>
+            </nav>
+
+        </div>
+    </header>
+
+    <main>
+
+        <section class="banner">
+            <div class="container banner-conteudo">
+
+                <div>
+                    <span class="banner-etiqueta">
+                        Venda exclusiva para revendedoras
+                    </span>
+
+                    <h1>
+                        Catálogo Flor de Pequi
+                    </h1>
+
+                    <p>
+                        Escolha os modelos, cores, tamanhos e quantidades.
+                        Depois, envie sua seleção para uma de nossas atendentes.
+                    </p>
+                </div>
+
+                <a href="#produtos" class="botao botao-claro">
+                    Ver produtos
+                </a>
+
+            </div>
+        </section>
+
+        <section class="secao-catalogo" id="produtos">
+            <div class="container">
+
+                <div class="cabecalho-secao">
+                    <div>
+                        <span class="subtitulo">
+                            Nossos modelos
+                        </span>
+
+                        <h2>
+                            Escolha seus produtos
+                        </h2>
+                    </div>
+
+                    <p>
+                        Sua seleção fica salva neste navegador até você
+                        confirmar que enviou o pedido.
+                    </p>
+                </div>
+
+                <div class="filtros">
+
+                    <div class="campo-filtro campo-busca">
+                        <label for="busca">
+                            Pesquisar
+                        </label>
+
+                        <input
+                            type="search"
+                            id="busca"
+                            placeholder="Nome ou código do produto"
+                            autocomplete="off"
+                            enterkeyhint="search"
+                        >
+                    </div>
+
+                    <div class="campo-filtro">
+                        <label for="categoria">
+                            Categoria
+                        </label>
+
+                        <select id="categoria">
+                            <option value="">
+                                Todas as categorias
+                            </option>
+                        </select>
+                    </div>
+
+                </div>
+
+                <div
+                    id="status-catalogo"
+                    class="status-catalogo"
+                    aria-live="polite"
+                >
+                    Carregando produtos...
+                </div>
+
+                <div
+                    id="lista-produtos"
+                    class="grade-produtos"
+                    aria-label="Lista de produtos"
+                ></div>
+
+                <div
+                    id="area-carregar-mais"
+                    class="area-carregar-mais"
+                    hidden
+                >
+                    <button
+                        type="button"
+                        id="carregar-mais"
+                        class="botao botao-secundario botao-carregar-mais"
+                        aria-controls="lista-produtos"
+                    >
+                        Carregar mais produtos
+                    </button>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <a
+        href="carrinho.html"
+        class="carrinho-flutuante"
+        aria-label="Abrir meu pedido"
+    >
+        <span>Meu pedido</span>
+
+        <strong data-contador-carrinho>
+            0
+        </strong>
+    </a>
+
+    <div
+        id="notificacao"
+        class="notificacao"
+        role="status"
+        aria-live="polite"
+    ></div>
+
+    <footer class="rodape">
+        <div class="container rodape-conteudo">
+
+            <div>
+                <strong>Flor de Pequi</strong>
+
+                <p>
+                    Moda feminina para lojistas, sacoleiras e revendedoras.
+                </p>
+            </div>
+
+            <a
+                href="https://flordepequi.com.br/atendimento"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                Falar com uma atendente
+            </a>
+
+        </div>
+    </footer>
+
+</body>
+</html>
