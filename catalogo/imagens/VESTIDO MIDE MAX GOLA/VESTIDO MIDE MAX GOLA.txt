@@ -1,0 +1,10 @@
+COR: BRANCO, PISTACHE
+TAMANHO: M, G
+
+PASTA:
+imagens\VESTIDO MIDE MAX GOLA
+
+ARQUIVOS:
+
+"código":0000000000451
+"linha": "Premium"

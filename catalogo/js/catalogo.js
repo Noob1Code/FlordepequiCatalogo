@@ -102,6 +102,7 @@ function iniciarCatalogo() {
                 }
             }
 
+            preencherLinhas(produtosDoCatalogo);
             preencherCategorias(produtosDoCatalogo);
             aplicarFiltros();
         },
@@ -228,6 +229,7 @@ function normalizarProduto(produtoOriginal) {
         codigo: textoSeguro(produto.codigo).trim(),
         nome: textoSeguro(produto.nome).trim(),
         categoria: textoSeguro(produto.categoria || "Outros").trim(),
+        linha: textoSeguro(produto.linha || "Conforte").trim(),
         descricao: textoSeguro(produto.descricao).trim(),
         imagem: textoSeguro(produto.imagem).trim(),
         destaque: Boolean(produto.destaque),
@@ -261,6 +263,7 @@ function removerValoresVaziosEDuplicados(lista) {
 
 function configurarFiltros() {
     var campoBusca = document.getElementById("busca");
+    var campoLinha = document.getElementById("linha");
     var campoCategoria = document.getElementById("categoria");
 
     if (campoBusca) {
@@ -272,6 +275,10 @@ function configurarFiltros() {
                 TEMPO_ESPERA_BUSCA
             );
         });
+    }
+
+    if (campoLinha) {
+        campoLinha.addEventListener("change", aplicarFiltros);
     }
 
     if (campoCategoria) {
@@ -289,6 +296,44 @@ function configurarBotaoCarregarMais() {
     botao.addEventListener("click", function () {
         renderizarProximoLote();
     });
+}
+
+function preencherLinhas(produtos) {
+    var campoLinha = document.getElementById("linha");
+
+    if (!campoLinha) {
+        return;
+    }
+
+    while (campoLinha.options.length > 1) {
+        campoLinha.remove(1);
+    }
+
+    var linhas = [];
+    var linhasVistas = {};
+
+    for (var i = 0; i < produtos.length; i += 1) {
+        var linha = produtos[i].linha || "Conforte";
+        var chave = normalizarTexto(linha);
+
+        if (!linhasVistas[chave]) {
+            linhasVistas[chave] = true;
+            linhas.push(linha);
+        }
+    }
+
+    linhas.sort(function (a, b) {
+        return a.localeCompare(b, "pt-BR");
+    });
+
+    for (var j = 0; j < linhas.length; j += 1) {
+        var opcao = document.createElement("option");
+
+        opcao.value = linhas[j];
+        opcao.textContent = linhas[j];
+
+        campoLinha.appendChild(opcao);
+    }
 }
 
 function preencherCategorias(produtos) {
@@ -331,9 +376,11 @@ function preencherCategorias(produtos) {
 
 function aplicarFiltros() {
     var campoBusca = document.getElementById("busca");
+    var campoLinha = document.getElementById("linha");
     var campoCategoria = document.getElementById("categoria");
 
     var busca = campoBusca ? campoBusca.value : "";
+    var linha = campoLinha ? campoLinha.value : "";
     var categoria = campoCategoria ? campoCategoria.value : "";
 
     var textoBuscado = normalizarTexto(busca);
@@ -346,6 +393,7 @@ function aplicarFiltros() {
         var textoProduto = normalizarTexto(
             produto.nome + " " +
             produto.codigo + " " +
+            produto.linha + " " +
             produto.categoria + " " +
             produto.descricao
         );
@@ -353,10 +401,17 @@ function aplicarFiltros() {
         var correspondeBusca =
             !textoBuscado || textoProduto.indexOf(textoBuscado) !== -1;
 
+        var correspondeLinha =
+            !linha || produto.linha === linha;
+
         var correspondeCategoria =
             !categoria || produto.categoria === categoria;
 
-        if (correspondeBusca && correspondeCategoria) {
+        if (
+            correspondeBusca &&
+            correspondeLinha &&
+            correspondeCategoria
+        ) {
             produtosFiltrados.push(produto);
         }
     }
@@ -485,6 +540,13 @@ function criarCardProduto(produto, posicao) {
         "</div>",
 
         '<div class="produto-conteudo">',
+            '<span class="produto-linha produto-linha-' +
+                normalizarClasse(produto.linha) +
+            '">',
+                "Linha ",
+                escaparHtml(produto.linha),
+            "</span>",
+
             '<span class="produto-categoria">',
                 escaparHtml(produto.categoria),
             "</span>",
@@ -568,6 +630,7 @@ function criarCardProduto(produto, posicao) {
             id: produto.id,
             codigo: produto.codigo,
             nome: produto.nome,
+            linha: produto.linha,
             categoria: produto.categoria,
             cor: selecaoCor.value,
             tamanho: selecaoTamanho.value,
@@ -908,6 +971,10 @@ function criarElementoItemCarrinho(item) {
                     escaparHtml(item.cor),
                 "</strong></span>",
 
+                "<span>Linha: <strong>",
+                    escaparHtml(item.linha || "Conforte"),
+                "</strong></span>",
+
                 "<span>Tamanho: <strong>",
                     escaparHtml(item.tamanho),
                 "</strong></span>",
@@ -1151,6 +1218,7 @@ function finalizarPedido() {
 
         linhas.push((i + 1) + ". *" + item.nome + "*");
         linhas.push("Código: " + (item.codigo || item.id));
+        linhas.push("Linha: " + (item.linha || "Conforte"));
         linhas.push("Cor: " + item.cor);
         linhas.push("Tamanho: " + item.tamanho);
         linhas.push("Quantidade: " + quantidade);
@@ -1342,6 +1410,12 @@ function normalizarTexto(texto) {
     }
 
     return resultado.trim();
+}
+
+function normalizarClasse(valor) {
+    return normalizarTexto(valor)
+        .replace(/[^a-z0-9]+/g, "-")
+        .replace(/^-+|-+$/g, "");
 }
 
 function escaparHtml(valor) {
