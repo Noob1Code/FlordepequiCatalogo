@@ -1,44 +1,230 @@
 [
     {
-        "id": "vestido-camelia",
-        "codigo": "CAM001",
-        "nome": "Vestido Camélia",
+        "id": "vestido-magali",
+        "codigo": "0000000010955",
+        "nome": "Vestido Magali",
         "categoria": "Vestidos",
-        "descricao": "Vestido feminino com modelagem elegante e confortável.",
-        "destaque": true,
+        "descricao": "Modelo disponível em várias cores e em tamanho único.",
+        "destaque": false,
         "tamanhos": [
-            "P",
-            "M",
-            "G",
-            "GG"
+            "Único"
         ],
         "variacoes": [
             {
-                "cor": "Azul",
-                "imagem": "imagens/vestido-camelia-azul.webp"
+                "cor": "Rosa",
+                "imagem": "imagens/VESTIDO MAGALI/VESTIDO MAGALI ROSA.webp"
             },
             {
-                "cor": "Verde",
-                "imagem": "imagens/vestido-camelia-verde.webp"
+                "cor": "Amarelo",
+                "imagem": "imagens/VESTIDO MAGALI/VESTIDO MAGALI AMARELO.webp"
+            },
+            {
+                "cor": "Fúcsia",
+                "imagem": "imagens/VESTIDO MAGALI/VESTIDO MAGALI FUCSIA.webp"
+            },
+            {
+                "cor": "Preto",
+                "imagem": "imagens/VESTIDO MAGALI/VESTIDO MAGALI PRETO.webp"
+            },
+            {
+                "cor": "Cinza",
+                "imagem": "imagens/VESTIDO MAGALI/VESTIDO MAGALI CINZA.webp"
             }
         ]
     },
     {
-        "id": "vestido-margarida",
-        "codigo": "MAR001",
-        "nome": "Vestido Margarida",
+        "id": "vestido-camelia",
+        "codigo": "0000000009058",
+        "nome": "Vestido Camélia",
         "categoria": "Vestidos",
-        "descricao": "Vestido feminino disponível em uma única cor.",
+        "descricao": "Modelo disponível na cor vermelha e em tamanho único.",
+        "destaque": true,
+        "imagem": "imagens/VESTIDO CAMELIA/VESTIDO CAMELIA.webp",
+        "cores": [
+            "Vermelho"
+        ],
+        "tamanhos": [
+            "Único"
+        ]
+    },
+    {
+        "id": "conjunto-elegance",
+        "codigo": "0000000009485",
+        "nome": "Conjunto Elegance",
+        "categoria": "Conjuntos",
+        "descricao": "Conjunto disponível nas cores preta e verde.",
         "destaque": false,
-        "imagem": "imagens/vestido-margarida.webp",
+        "tamanhos": [
+            "M"
+        ],
+        "variacoes": [
+            {
+                "cor": "Preto",
+                "imagem": "imagens/CONJUNTO ELEGANCE/CONJUNTO ELEGANCE PRETO.webp"
+            },
+            {
+                "cor": "Verde",
+                "imagem": "imagens/CONJUNTO ELEGANCE/CONJUNTO ELEGANCE VERDE.webp"
+            }
+        ]
+    },
+    {
+        "id": "vestido-com-body",
+        "codigo": "0000000010597",
+        "nome": "Vestido com Body",
+        "categoria": "Vestidos",
+        "descricao": "Modelo disponível nas cores preta e verde, em tamanho único.",
+        "destaque": false,
+        "tamanhos": [
+            "Único"
+        ],
+        "variacoes": [
+            {
+                "cor": "Preto",
+                "imagem": "imagens/VESTIDO COM BODY/VESTIDO COM BODY PRETO.webp"
+            },
+            {
+                "cor": "Verde",
+                "imagem": "imagens/VESTIDO COM BODY/VESTIDO COM BODY VERDE.webp"
+            }
+        ]
+    },
+    {
+        "id": "conjunto-rose",
+        "codigo": "0000000007306",
+        "nome": "Conjunto Rose",
+        "categoria": "Conjuntos",
+        "descricao": "Conjunto disponível nas cores azul, amarelo queimado e fúcsia.",
+        "destaque": false,
+        "tamanhos": [
+            "M",
+            "G"
+        ],
+        "variacoes": [
+            {
+                "cor": "Azul",
+                "imagem": "imagens/CONJUNTO ROSE/CONJUNTO ROSE AZUL.webp"
+            },
+            {
+                "cor": "Amarelo queimado",
+                "imagem": "imagens/CONJUNTO ROSE/CONJUNTO ROSE AMARELO QUEIMADO.webp"
+            },
+            {
+                "cor": "Fúcsia",
+                "imagem": "imagens/CONJUNTO ROSE/CONJUNTO ROSE FUSCIA.webp"
+            }
+        ]
+    },
+    {
+        "id": "vestido-plissado",
+        "codigo": "0000000009089",
+        "nome": "Vestido Plissado",
+        "categoria": "Vestidos",
+        "descricao": "Modelo plissado com opções com botão e sem botão.",
+        "destaque": false,
+        "tamanhos": [
+            "Único"
+        ],
+        "variacoes": [
+            {
+                "cor": "Azul (sem botão)",
+                "imagem": "imagens/VESTIDO PLISSADO/VESTIDO PLISSADO SEM BOTÃO AZUL.webp"
+            },
+            {
+                "cor": "Verde claro (sem botão)",
+                "imagem": "imagens/VESTIDO PLISSADO/VESTIDO PLISSADO SEM BOTÃO VERDE CLARO.webp"
+            },
+            {
+                "cor": "Verde escuro (sem botão)",
+                "imagem": "imagens/VESTIDO PLISSADO/VESTIDO PLISSADO SEM BOTÃO VERDE ESCURO.webp"
+            },
+            {
+                "cor": "Preto (sem botão)",
+                "imagem": "imagens/VESTIDO PLISSADO/VESTIDO PLISSADO SEM BOTÃO PRETO.webp"
+            },
+            {
+                "cor": "Marsala (com botão)",
+                "imagem": "imagens/VESTIDO PLISSADO/VESTIDO PLISSADO COM BOTÃO MARSALA.webp"
+            },
+            {
+                "cor": "Bege (com botão)",
+                "imagem": "imagens/VESTIDO PLISSADO/VESTIDO PLISSADO COM BOTÃO BEGE.webp"
+            },
+            {
+                "cor": "Bege (sem botão)",
+                "imagem": "imagens/VESTIDO PLISSADO/VESTIDO PLISSADO SEM BOTÃO BEGE.webp"
+            },
+            {
+                "cor": "Branco (sem botão)",
+                "imagem": "imagens/VESTIDO PLISSADO/VESTIDO PLISSADO SEM BOTÃO BRANCO.webp"
+            }
+        ]
+    },
+    {
+        "id": "saia-renda",
+        "codigo": "0000000001533",
+        "nome": "Saia de Renda",
+        "categoria": "Saias",
+        "descricao": "Saia de renda disponível na cor preta.",
+        "destaque": false,
+        "imagem": "imagens/SAIA RENDA/SAIA RENDA PRETA.webp",
         "cores": [
             "Preto"
         ],
         "tamanhos": [
-            "P",
-            "M",
-            "G",
-            "GG"
+            "P"
+        ]
+    },
+    {
+        "id": "vestido-princesa-plissado-mide",
+        "codigo": "0000000003797",
+        "nome": "Vestido Princesa Plissado Mide",
+        "categoria": "Vestidos",
+        "descricao": "Modelo em tamanho único, indicado do 36 ao 46.",
+        "destaque": false,
+        "tamanhos": [
+            "Único (36 ao 46)"
+        ],
+        "variacoes": [
+            {
+                "cor": "Verde",
+                "imagem": "imagens/VESTIDO PRINCESA PLISSADO MIDE/VESTIDO PRINCESA PLISSADO MIDE VERDE.webp"
+            },
+            {
+                "cor": "Verde Exército",
+                "imagem": "imagens/VESTIDO PRINCESA PLISSADO MIDE/VESTIDO PRINCESA PLISSADO MIDE VERDE EXERCITO.webp"
+            }
+        ]
+    },
+    {
+        "id": "vestido-viscolinho-estampado",
+        "codigo": "0000000008716",
+        "nome": "Vestido Viscolinho Estampado",
+        "categoria": "Vestidos",
+        "descricao": "Vestido estampado disponível nos tamanhos 48, 50 e 52.",
+        "destaque": false,
+        "tamanhos": [
+            "48",
+            "50",
+            "52"
+        ],
+        "variacoes": [
+            {
+                "cor": "Verde",
+                "imagem": "imagens/VESTIDO VISCOLINHO ESTAMPADO/VESTIDO VISCOLINHO ESTAMPADO VERDE.webp"
+            },
+            {
+                "cor": "Vermelho",
+                "imagem": "imagens/VESTIDO VISCOLINHO ESTAMPADO/VESTIDO VISCOLINHO ESTAMPADO VERMELHO.webp"
+            },
+            {
+                "cor": "Bege",
+                "imagem": "imagens/VESTIDO VISCOLINHO ESTAMPADO/VESTIDO VISCOLINHO ESTAMPADO BEG.webp"
+            },
+            {
+                "cor": "Azul",
+                "imagem": "imagens/VESTIDO VISCOLINHO ESTAMPADO/VESTIDO VISCOLINHO ESTAMPADO AZUL.webp"
+            }
         ]
     }
 ]
