@@ -1,0 +1,29 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "catalago-flor-de-pequi",
+  "compatibility_date": "2026-07-30",
+
+  "observability": {
+    "enabled": true
+  },
+
+  "routes": [
+    {
+      "pattern": "flordepequi.com.br/catalogo*",
+      "zone_name": "flordepequi.com.br"
+    },
+    {
+      "pattern": "www.flordepequi.com.br/catalogo*",
+      "zone_name": "flordepequi.com.br"
+    }
+  ],
+
+  "assets": {
+    "directory": ".",
+    "html_handling": "auto-trailing-slash"
+  },
+
+  "compatibility_flags": [
+    "nodejs_compat"
+  ]
+}
