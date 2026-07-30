@@ -7,6 +7,17 @@
     "enabled": true
   },
 
+  "routes": [
+    {
+      "pattern": "flordepequi.com.br/catalogo*",
+      "zone_name": "flordepequi.com.br"
+    },
+    {
+      "pattern": "www.flordepequi.com.br/catalogo*",
+      "zone_name": "flordepequi.com.br"
+    }
+  ],
+
   "assets": {
     "directory": ".",
     "html_handling": "auto-trailing-slash"
