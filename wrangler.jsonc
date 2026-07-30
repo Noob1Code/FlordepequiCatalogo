@@ -8,7 +8,7 @@
   },
 
   "assets": {
-    "directory": "./public",
+    "directory": ".",
     "html_handling": "auto-trailing-slash"
   },
 
