@@ -1,17 +1,12 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
     <meta charset="UTF-8">
 
-    <meta
-        name="viewport"
-        content="width=device-width, initial-scale=1.0, viewport-fit=cover"
-    >
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 
-    <meta
-        name="description"
-        content="Catálogo online Flor de Pequi para lojistas, sacoleiras e revendedoras."
-    >
+    <meta name="description" content="Catálogo online Flor de Pequi para lojistas, sacoleiras e revendedoras.">
 
     <meta name="theme-color" content="#7d4b2f">
 
@@ -28,38 +23,20 @@
     <header class="topo">
         <div class="container topo-conteudo">
 
-            <a
-                href="index.html"
-                class="logo"
-                data-link-interno
-                aria-label="Flor de Pequi - início"
-            >
+            <a href="index.html" class="logo" data-link-interno aria-label="Flor de Pequi - início">
                 Flor de Pequi
                 <span>Moda para revendedoras</span>
             </a>
 
             <nav class="menu" aria-label="Navegação principal">
-                <a
-                    href="index.html"
-                    class="menu-link ativo"
-                    data-link-interno
-                    aria-current="page"
-                >
+                <a href="index.html" class="menu-link ativo" data-link-interno aria-current="page">
                     Catálogo
                 </a>
 
-                <a
-                    href="carrinho.html"
-                    class="menu-link"
-                    data-link-interno
-                >
+                <a href="carrinho.html" class="menu-link" data-link-interno>
                     Meu pedido
 
-                    <span
-                        class="contador-carrinho"
-                        data-contador-carrinho
-                        aria-label="Quantidade de peças no pedido"
-                    >
+                    <span class="contador-carrinho" data-contador-carrinho aria-label="Quantidade de peças no pedido">
                         0
                     </span>
                 </a>
@@ -122,13 +99,8 @@
                             Pesquisar
                         </label>
 
-                        <input
-                            type="search"
-                            id="busca"
-                            placeholder="Nome ou código do produto"
-                            autocomplete="off"
-                            enterkeyhint="search"
-                        >
+                        <input type="search" id="busca" placeholder="Nome ou código do produto" autocomplete="off"
+                            enterkeyhint="search">
                     </div>
 
                     <div class="campo-filtro">
@@ -157,31 +129,31 @@
 
                 </div>
 
-                <div
-                    id="status-catalogo"
-                    class="status-catalogo"
-                    aria-live="polite"
-                >
+                <section class="aviso-funcionamento">
+                    <div class="container">
+                        <div class="aviso-funcionamento-conteudo">
+                            <strong>Como funciona o catálogo</strong>
+
+                            <p>
+                                Este catálogo permite montar uma solicitação de pedido.
+                                O envio não reserva produtos nem conclui a compra.
+                                Disponibilidade, quantidades, valores, frete, formas de
+                                pagamento e demais condições serão confirmados por nossa
+                                equipe no WhatsApp.
+                            </p>
+                        </div>
+                    </div>
+                </section>
+
+                <div id="status-catalogo" class="status-catalogo" aria-live="polite">
                     Carregando produtos...
                 </div>
 
-                <div
-                    id="lista-produtos"
-                    class="grade-produtos"
-                    aria-label="Lista de produtos"
-                ></div>
+                <div id="lista-produtos" class="grade-produtos" aria-label="Lista de produtos"></div>
 
-                <div
-                    id="area-carregar-mais"
-                    class="area-carregar-mais"
-                    hidden
-                >
-                    <button
-                        type="button"
-                        id="carregar-mais"
-                        class="botao botao-secundario botao-carregar-mais"
-                        aria-controls="lista-produtos"
-                    >
+                <div id="area-carregar-mais" class="area-carregar-mais" hidden>
+                    <button type="button" id="carregar-mais" class="botao botao-secundario botao-carregar-mais"
+                        aria-controls="lista-produtos">
                         Carregar mais produtos
                     </button>
                 </div>
@@ -191,12 +163,7 @@
 
     </main>
 
-    <a
-        href="carrinho.html"
-        class="carrinho-flutuante"
-        data-link-interno
-        aria-label="Abrir meu pedido"
-    >
+    <a href="carrinho.html" class="carrinho-flutuante" data-link-interno aria-label="Abrir meu pedido">
         <span>Meu pedido</span>
 
         <strong data-contador-carrinho>
@@ -204,34 +171,58 @@
         </strong>
     </a>
 
-    <div
-        id="notificacao"
-        class="notificacao"
-        role="status"
-        aria-live="polite"
-    ></div>
+    <div id="notificacao" class="notificacao" role="status" aria-live="polite"></div>
 
     <footer class="rodape">
         <div class="container rodape-conteudo">
 
-            <div>
-                <strong>Flor de Pequi</strong>
+            <div class="dados-empresa">
+                <strong>
+                    Flor de Pequi Moda Evangélica
+                </strong>
 
                 <p>
-                    Moda feminina para lojistas, sacoleiras e revendedoras.
+                    VERACY MODAS LTDA
+                </p>
+
+                <p>
+                    CNPJ: 07.385.075/0001-87
+                </p>
+
+                <address>
+                    Rua SP15, nº 464, Quadra 05, Lote 25<br>
+                    Residencial Itamaracá — Goiânia/GO<br>
+                    CEP: 74580-765
+                </address>
+
+                <p>
+                    Telefone:
+                    <a href="tel:+5562992923167">
+                        (62) 99292-3167
+                    </a>
+                </p>
+
+                <p>
+                    E-mail:
+                    <a href="mailto:verafreitas09021978@gmail.com">
+                        verafreitas09021978@gmail.com
+                    </a>
                 </p>
             </div>
 
-            <a
-                href="https://flordepequi.com.br/atendimento"
-                target="_blank"
-                rel="noopener noreferrer"
-            >
-                Falar com uma atendente
-            </a>
+            <div class="links-rodape">
+                <a href="https://flordepequi.com.br/atendimento" target="_blank" rel="noopener noreferrer">
+                    Falar com uma atendente
+                </a>
+
+                <a href="politica-de-privacidade.html">
+                    Política de Privacidade
+                </a>
+            </div>
 
         </div>
     </footer>
 
 </body>
+
 </html>

@@ -147,11 +147,9 @@ a {
     padding: 56px 0;
     color: #ffffff;
     background:
-        linear-gradient(
-            135deg,
+        linear-gradient(135deg,
             rgba(84, 48, 31, 0.98),
-            rgba(125, 75, 47, 0.92)
-        );
+            rgba(125, 75, 47, 0.92));
 }
 
 .banner-conteudo {
@@ -287,8 +285,8 @@ a {
     line-height: 1.1;
 }
 
-.cabecalho-secao > p,
-.cabecalho-pagina > div > p {
+.cabecalho-secao>p,
+.cabecalho-pagina>div>p {
     max-width: 460px;
     margin-top: 9px;
     color: var(--cor-texto-claro);
@@ -592,7 +590,7 @@ a {
     gap: 20px;
 }
 
-.titulo-caixa > div {
+.titulo-caixa>div {
     display: flex;
     align-items: center;
     gap: 12px;
@@ -906,7 +904,9 @@ input {
     position: sticky;
 }
 
-@media (hover: none), (pointer: coarse) {
+@media (hover: none),
+(pointer: coarse) {
+
     .card-produto:hover,
     .botao:hover {
         transform: none;
@@ -1180,5 +1180,183 @@ input {
 
     .controle-quantidade {
         align-self: flex-start;
+    }
+}
+
+.dados-empresa {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.dados-empresa p,
+.dados-empresa address {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.dados-empresa address {
+    font-style: normal;
+}
+
+.dados-empresa a,
+.links-rodape a {
+    color: inherit;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.links-rodape {
+    min-width: 250px;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 16px;
+}
+
+.links-rodape a {
+    min-height: 48px;
+    padding: 12px 18px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #ffffff;
+    background-color: rgba(255, 255, 255, 0.08);
+
+    border: 1px solid rgba(242, 200, 149, 0.45);
+    border-radius: 12px;
+
+    font-size: 14px;
+    font-weight: 800;
+    text-align: center;
+    text-decoration: none;
+
+    transition:
+        background-color 0.2s,
+        border-color 0.2s,
+        transform 0.2s;
+}
+
+.links-rodape a:hover {
+    color: var(--cor-principal-escura);
+    background-color: var(--cor-secundaria);
+    border-color: var(--cor-secundaria);
+    transform: translateY(-2px);
+}
+
+.links-rodape a:focus-visible {
+    outline: 3px solid rgba(242, 200, 149, 0.45);
+    outline-offset: 3px;
+}
+
+@media (max-width: 700px) {
+    .rodape-conteudo {
+        align-items: flex-start;
+        gap: 30px;
+    }
+
+    .links-rodape {
+        width: 100%;
+        min-width: 0;
+        align-items: stretch;
+    }
+
+    .links-rodape a {
+        width: 100%;
+    }
+}
+
+.aviso-funcionamento {
+    padding: 24px 0 0;
+}
+
+.aviso-funcionamento-conteudo {
+    padding: 20px 24px;
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+
+    color: var(--cor-principal-escura);
+    background-color: #fff3e4;
+
+    border: 1px solid #ead2b9;
+    border-left: 5px solid var(--cor-principal);
+    border-radius: 14px;
+}
+
+.aviso-funcionamento-conteudo strong {
+    min-width: 190px;
+    font-size: 16px;
+}
+
+.aviso-funcionamento-conteudo p {
+    margin: 0;
+    color: var(--cor-texto-claro);
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+@media (max-width: 700px) {
+    .aviso-funcionamento {
+        padding-top: 16px;
+    }
+
+    .aviso-funcionamento-conteudo {
+        padding: 18px;
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .aviso-funcionamento-conteudo strong {
+        min-width: 0;
+    }
+}
+
+.aviso-funcionamento {
+    padding: 24px 0 0;
+}
+
+.aviso-funcionamento-conteudo {
+    padding: 20px 24px;
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+
+    color: var(--cor-principal-escura);
+    background-color: #fff3e4;
+
+    border: 1px solid #ead2b9;
+    border-left: 5px solid var(--cor-principal);
+    border-radius: 14px;
+}
+
+.aviso-funcionamento-conteudo strong {
+    min-width: 190px;
+    font-size: 16px;
+}
+
+.aviso-funcionamento-conteudo p {
+    margin: 0;
+    color: var(--cor-texto-claro);
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+@media (max-width: 700px) {
+    .aviso-funcionamento {
+        padding-top: 16px;
+    }
+
+    .aviso-funcionamento-conteudo {
+        padding: 18px;
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .aviso-funcionamento-conteudo strong {
+        min-width: 0;
     }
 }
