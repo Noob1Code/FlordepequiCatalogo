@@ -5,7 +5,7 @@
 
     <meta
         name="viewport"
-        content="width=device-width, initial-scale=1.0"
+        content="width=device-width, initial-scale=1.0, viewport-fit=cover"
     >
 
     <meta
@@ -13,11 +13,14 @@
         content="Pedido do catálogo Flor de Pequi."
     >
 
+    <meta name="theme-color" content="#7d4b2f">
+
     <title>Meu pedido | Flor de Pequi</title>
 
     <link rel="stylesheet" href="css/estilo.css">
 
-    <script src="js/catalogo.js" defer></script>
+    <!-- O parâmetro v evita que o navegador reutilize o JavaScript antigo. -->
+    <script src="js/catalogo.js?v=20260730-5" defer></script>
 </head>
 
 <body data-page="carrinho">
@@ -25,20 +28,36 @@
     <header class="topo">
         <div class="container topo-conteudo">
 
-            <a href="index.html" class="logo">
+            <a
+                href="index.html"
+                class="logo"
+                data-link-interno
+            >
                 Flor de Pequi
                 <span>Moda para revendedoras</span>
             </a>
 
-            <nav class="menu">
-                <a href="index.html" class="menu-link">
+            <nav class="menu" aria-label="Navegação principal">
+                <a
+                    href="index.html"
+                    class="menu-link"
+                    data-link-interno
+                >
                     Catálogo
                 </a>
 
-                <a href="carrinho.html" class="menu-link ativo">
+                <a
+                    href="carrinho.html"
+                    class="menu-link ativo"
+                    data-link-interno
+                    aria-current="page"
+                >
                     Meu pedido
 
-                    <span class="contador-carrinho" data-contador-carrinho>
+                    <span
+                        class="contador-carrinho"
+                        data-contador-carrinho
+                    >
                         0
                     </span>
                 </a>
@@ -66,7 +85,11 @@
                     </p>
                 </div>
 
-                <a href="index.html" class="botao botao-secundario">
+                <a
+                    href="index.html"
+                    class="botao botao-secundario"
+                    data-link-interno
+                >
                     Continuar escolhendo
                 </a>
 
@@ -164,7 +187,11 @@
                                 Volte ao catálogo para escolher seus produtos.
                             </p>
 
-                            <a href="index.html" class="botao botao-principal">
+                            <a
+                                href="index.html"
+                                class="botao botao-principal"
+                                data-link-interno
+                            >
                                 Ver catálogo
                             </a>
                         </div>
@@ -186,19 +213,11 @@
                             Resumo
                         </h2>
 
-                        <div class="linha-resumo">
+                        <div class="linha-resumo linha-total">
                             <span>Total de peças</span>
 
                             <strong id="total-itens">
                                 0
-                            </strong>
-                        </div>
-
-                        <div class="linha-resumo linha-total">
-                            <span>Valor estimado</span>
-
-                            <strong id="total-pedido">
-                                R$ 0,00
                             </strong>
                         </div>
 

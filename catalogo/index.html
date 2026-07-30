@@ -1,12 +1,17 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-
 <head>
     <meta charset="UTF-8">
 
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    >
 
-    <meta name="description" content="Catálogo online Flor de Pequi para lojistas, sacoleiras e revendedoras.">
+    <meta
+        name="description"
+        content="Catálogo online Flor de Pequi para lojistas, sacoleiras e revendedoras."
+    >
 
     <meta name="theme-color" content="#7d4b2f">
 
@@ -14,7 +19,8 @@
 
     <link rel="stylesheet" href="css/estilo.css">
 
-    <script src="js/catalogo.js" defer></script>
+    <!-- O parâmetro v evita que o navegador reutilize o JavaScript antigo. -->
+    <script src="js/catalogo.js?v=20260730-5" defer></script>
 </head>
 
 <body data-page="catalogo">
@@ -22,20 +28,38 @@
     <header class="topo">
         <div class="container topo-conteudo">
 
-            <a href="index.html" class="logo" aria-label="Flor de Pequi - início">
+            <a
+                href="index.html"
+                class="logo"
+                data-link-interno
+                aria-label="Flor de Pequi - início"
+            >
                 Flor de Pequi
                 <span>Moda para revendedoras</span>
             </a>
 
             <nav class="menu" aria-label="Navegação principal">
-                <a href="index.html" class="menu-link ativo" aria-current="page">
+                <a
+                    href="index.html"
+                    class="menu-link ativo"
+                    data-link-interno
+                    aria-current="page"
+                >
                     Catálogo
                 </a>
 
-                <a href="carrinho.html" class="menu-link">
+                <a
+                    href="carrinho.html"
+                    class="menu-link"
+                    data-link-interno
+                >
                     Meu pedido
 
-                    <span class="contador-carrinho" data-contador-carrinho aria-label="Quantidade de peças no pedido">
+                    <span
+                        class="contador-carrinho"
+                        data-contador-carrinho
+                        aria-label="Quantidade de peças no pedido"
+                    >
                         0
                     </span>
                 </a>
@@ -98,8 +122,13 @@
                             Pesquisar
                         </label>
 
-                        <input type="search" id="busca" placeholder="Nome ou código do produto" autocomplete="off"
-                            enterkeyhint="search">
+                        <input
+                            type="search"
+                            id="busca"
+                            placeholder="Nome ou código do produto"
+                            autocomplete="off"
+                            enterkeyhint="search"
+                        >
                     </div>
 
                     <div class="campo-filtro">
@@ -128,15 +157,31 @@
 
                 </div>
 
-                <div id="status-catalogo" class="status-catalogo" aria-live="polite">
+                <div
+                    id="status-catalogo"
+                    class="status-catalogo"
+                    aria-live="polite"
+                >
                     Carregando produtos...
                 </div>
 
-                <div id="lista-produtos" class="grade-produtos" aria-label="Lista de produtos"></div>
+                <div
+                    id="lista-produtos"
+                    class="grade-produtos"
+                    aria-label="Lista de produtos"
+                ></div>
 
-                <div id="area-carregar-mais" class="area-carregar-mais" hidden>
-                    <button type="button" id="carregar-mais" class="botao botao-secundario botao-carregar-mais"
-                        aria-controls="lista-produtos">
+                <div
+                    id="area-carregar-mais"
+                    class="area-carregar-mais"
+                    hidden
+                >
+                    <button
+                        type="button"
+                        id="carregar-mais"
+                        class="botao botao-secundario botao-carregar-mais"
+                        aria-controls="lista-produtos"
+                    >
                         Carregar mais produtos
                     </button>
                 </div>
@@ -146,7 +191,12 @@
 
     </main>
 
-    <a href="carrinho.html" class="carrinho-flutuante" aria-label="Abrir meu pedido">
+    <a
+        href="carrinho.html"
+        class="carrinho-flutuante"
+        data-link-interno
+        aria-label="Abrir meu pedido"
+    >
         <span>Meu pedido</span>
 
         <strong data-contador-carrinho>
@@ -154,7 +204,12 @@
         </strong>
     </a>
 
-    <div id="notificacao" class="notificacao" role="status" aria-live="polite"></div>
+    <div
+        id="notificacao"
+        class="notificacao"
+        role="status"
+        aria-live="polite"
+    ></div>
 
     <footer class="rodape">
         <div class="container rodape-conteudo">
@@ -167,7 +222,11 @@
                 </p>
             </div>
 
-            <a href="https://flordepequi.com.br/atendimento" target="_blank" rel="noopener noreferrer">
+            <a
+                href="https://flordepequi.com.br/atendimento"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
                 Falar com uma atendente
             </a>
 
@@ -175,5 +234,4 @@
     </footer>
 
 </body>
-
 </html>
