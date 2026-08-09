@@ -9,6 +9,14 @@
 var CHAVE_CARRINHO = "florDePequiCarrinho";
 var CHAVE_CLIENTE = "florDePequiCliente";
 var CHAVE_PEDIDO_PENDENTE = "florDePequiPedidoPendente";
+var CHAVE_VENDEDORA_ORIGEM = "florDePequiVendedoraOrigem";
+
+var VENDEDORAS_VALIDAS = {
+    kesia: "kesia",
+    ludymilla: "ludymilla",
+    ludy: "ludymilla",
+    ana: "ana"
+};
 
 var ARQUIVO_PRODUTOS = "dados/produtos.json";
 var URL_ATENDIMENTO = "https://flordepequi.com.br/atendimento";
@@ -54,6 +62,7 @@ window.addEventListener("storage", function (evento) {
 });
 
 function iniciarAplicacao() {
+    configurarVendedoraOrigem();
     verificarRetornoDoWhatsapp();
     atualizarContadoresCarrinho();
 
@@ -70,6 +79,223 @@ function iniciarAplicacao() {
 
 function obterPaginaAtual() {
     return document.body.getAttribute("data-page") || "";
+}
+
+/*
+|--------------------------------------------------------------------------
+| Vendedora de origem
+|--------------------------------------------------------------------------
+*/
+
+function configurarVendedoraOrigem() {
+    var parametroInformado = obterParametroUrl("vendedora");
+    var vendedoraDaUrl = normalizarIdentificadorVendedora(
+        parametroInformado
+    );
+
+    if (vendedoraDaUrl) {
+        salvarVendedoraOrigem(vendedoraDaUrl);
+    } else if (obterPaginaAtual() === "catalogo") {
+        /*
+         * Abrir o link geral do catálogo, sem ?vendedora=...,
+         * deve voltar a usar a roleta e remover uma origem antiga.
+         */
+        limparVendedoraOrigem();
+    }
+
+    var vendedoraOrigem = obterVendedoraOrigem();
+
+    if (vendedoraOrigem) {
+        atualizarLinksInternosComVendedora(vendedoraOrigem);
+        atualizarLinksAtendimentoComVendedora(vendedoraOrigem);
+    }
+}
+
+function salvarVendedoraOrigem(vendedora) {
+    gravarArmazenamento(
+        "session",
+        CHAVE_VENDEDORA_ORIGEM,
+        vendedora
+    );
+
+    gravarArmazenamento(
+        "local",
+        CHAVE_VENDEDORA_ORIGEM,
+        vendedora
+    );
+}
+
+function limparVendedoraOrigem() {
+    removerArmazenamento("session", CHAVE_VENDEDORA_ORIGEM);
+    removerArmazenamento("local", CHAVE_VENDEDORA_ORIGEM);
+}
+
+function obterVendedoraOrigem() {
+    var vendedoraDaUrl = normalizarIdentificadorVendedora(
+        obterParametroUrl("vendedora")
+    );
+
+    if (vendedoraDaUrl) {
+        return vendedoraDaUrl;
+    }
+
+    var vendedoraDaSessao = normalizarIdentificadorVendedora(
+        lerArmazenamento(
+            "session",
+            CHAVE_VENDEDORA_ORIGEM
+        )
+    );
+
+    if (vendedoraDaSessao) {
+        return vendedoraDaSessao;
+    }
+
+    return normalizarIdentificadorVendedora(
+        lerArmazenamento(
+            "local",
+            CHAVE_VENDEDORA_ORIGEM
+        )
+    );
+}
+
+function obterParametroUrl(nome) {
+    var consulta = textoSeguro(window.location.search);
+
+    if (!consulta || consulta === "?") {
+        return "";
+    }
+
+    var partes = consulta.replace(/^\?/, "").split("&");
+
+    for (var i = 0; i < partes.length; i += 1) {
+        var item = partes[i].split("=");
+        var chave = item.shift();
+
+        try {
+            chave = decodeURIComponent(chave || "");
+        } catch (erroChave) {
+            chave = chave || "";
+        }
+
+        if (chave !== nome) {
+            continue;
+        }
+
+        var valor = item.join("=").replace(/\+/g, " ");
+
+        try {
+            return decodeURIComponent(valor);
+        } catch (erroValor) {
+            return valor;
+        }
+    }
+
+    return "";
+}
+
+function normalizarIdentificadorVendedora(valor) {
+    var identificador = normalizarTexto(valor)
+        .replace(/[^a-z0-9_-]/g, "")
+        .slice(0, 40);
+
+    return Object.prototype.hasOwnProperty.call(
+        VENDEDORAS_VALIDAS,
+        identificador
+    )
+        ? VENDEDORAS_VALIDAS[identificador]
+        : "";
+}
+
+function atualizarLinksInternosComVendedora(vendedora) {
+    var links = document.querySelectorAll(
+        "a[href], [data-link-interno]"
+    );
+
+    for (var i = 0; i < links.length; i += 1) {
+        var link = links[i];
+        var hrefOriginal = link.getAttribute("href") || "";
+
+        if (
+            !hrefOriginal ||
+            hrefOriginal.charAt(0) === "#" ||
+            /^(https?:|mailto:|tel:|javascript:)/i.test(hrefOriginal)
+        ) {
+            continue;
+        }
+
+        var ehLinkDoCatalogo =
+            hrefOriginal.indexOf("index.html") !== -1 ||
+            hrefOriginal.indexOf("carrinho.html") !== -1 ||
+            hrefOriginal === "./" ||
+            hrefOriginal === ".";
+
+        if (!ehLinkDoCatalogo) {
+            continue;
+        }
+
+        link.setAttribute(
+            "href",
+            adicionarParametroUrl(
+                hrefOriginal,
+                "vendedora",
+                vendedora
+            )
+        );
+    }
+}
+
+function atualizarLinksAtendimentoComVendedora(vendedora) {
+    var links = document.querySelectorAll(
+        'a[href^="' + URL_ATENDIMENTO + '"]'
+    );
+
+    for (var i = 0; i < links.length; i += 1) {
+        var hrefOriginal = links[i].getAttribute("href") || "";
+
+        links[i].setAttribute(
+            "href",
+            adicionarParametroUrl(
+                hrefOriginal,
+                "vendedora",
+                vendedora
+            )
+        );
+    }
+}
+
+function adicionarParametroUrl(endereco, nome, valor) {
+    var partesHash = endereco.split("#");
+    var semHash = partesHash.shift();
+    var hash = partesHash.length ? "#" + partesHash.join("#") : "";
+    var partesConsulta = semHash.split("?");
+    var caminho = partesConsulta.shift();
+    var consulta = partesConsulta.join("?");
+    var parametros = consulta ? consulta.split("&") : [];
+    var novosParametros = [];
+
+    for (var i = 0; i < parametros.length; i += 1) {
+        if (!parametros[i]) {
+            continue;
+        }
+
+        var chave = parametros[i].split("=")[0];
+
+        try {
+            chave = decodeURIComponent(chave || "");
+        } catch (erro) {
+            chave = chave || "";
+        }
+
+        if (chave !== nome) {
+            novosParametros.push(parametros[i]);
+        }
+    }
+
+    novosParametros.push(
+        encodeURIComponent(nome) + "=" + encodeURIComponent(valor)
+    );
+
+    return caminho + "?" + novosParametros.join("&") + hash;
 }
 
 /*
@@ -102,6 +328,7 @@ function iniciarCatalogo() {
                 }
             }
 
+            preencherLinhas(produtosDoCatalogo);
             preencherCategorias(produtosDoCatalogo);
             aplicarFiltros();
         },
@@ -228,6 +455,7 @@ function normalizarProduto(produtoOriginal) {
         codigo: textoSeguro(produto.codigo).trim(),
         nome: textoSeguro(produto.nome).trim(),
         categoria: textoSeguro(produto.categoria || "Outros").trim(),
+        linha: textoSeguro(produto.linha || "Conforte").trim(),
         descricao: textoSeguro(produto.descricao).trim(),
         imagem: textoSeguro(produto.imagem).trim(),
         destaque: Boolean(produto.destaque),
@@ -261,6 +489,7 @@ function removerValoresVaziosEDuplicados(lista) {
 
 function configurarFiltros() {
     var campoBusca = document.getElementById("busca");
+    var campoLinha = document.getElementById("linha");
     var campoCategoria = document.getElementById("categoria");
 
     if (campoBusca) {
@@ -272,6 +501,10 @@ function configurarFiltros() {
                 TEMPO_ESPERA_BUSCA
             );
         });
+    }
+
+    if (campoLinha) {
+        campoLinha.addEventListener("change", aplicarFiltros);
     }
 
     if (campoCategoria) {
@@ -289,6 +522,44 @@ function configurarBotaoCarregarMais() {
     botao.addEventListener("click", function () {
         renderizarProximoLote();
     });
+}
+
+function preencherLinhas(produtos) {
+    var campoLinha = document.getElementById("linha");
+
+    if (!campoLinha) {
+        return;
+    }
+
+    while (campoLinha.options.length > 1) {
+        campoLinha.remove(1);
+    }
+
+    var linhas = [];
+    var linhasVistas = {};
+
+    for (var i = 0; i < produtos.length; i += 1) {
+        var linha = produtos[i].linha || "Conforte";
+        var chave = normalizarTexto(linha);
+
+        if (!linhasVistas[chave]) {
+            linhasVistas[chave] = true;
+            linhas.push(linha);
+        }
+    }
+
+    linhas.sort(function (a, b) {
+        return a.localeCompare(b, "pt-BR");
+    });
+
+    for (var j = 0; j < linhas.length; j += 1) {
+        var opcao = document.createElement("option");
+
+        opcao.value = linhas[j];
+        opcao.textContent = linhas[j];
+
+        campoLinha.appendChild(opcao);
+    }
 }
 
 function preencherCategorias(produtos) {
@@ -331,9 +602,11 @@ function preencherCategorias(produtos) {
 
 function aplicarFiltros() {
     var campoBusca = document.getElementById("busca");
+    var campoLinha = document.getElementById("linha");
     var campoCategoria = document.getElementById("categoria");
 
     var busca = campoBusca ? campoBusca.value : "";
+    var linha = campoLinha ? campoLinha.value : "";
     var categoria = campoCategoria ? campoCategoria.value : "";
 
     var textoBuscado = normalizarTexto(busca);
@@ -346,6 +619,7 @@ function aplicarFiltros() {
         var textoProduto = normalizarTexto(
             produto.nome + " " +
             produto.codigo + " " +
+            produto.linha + " " +
             produto.categoria + " " +
             produto.descricao
         );
@@ -353,10 +627,17 @@ function aplicarFiltros() {
         var correspondeBusca =
             !textoBuscado || textoProduto.indexOf(textoBuscado) !== -1;
 
+        var correspondeLinha =
+            !linha || produto.linha === linha;
+
         var correspondeCategoria =
             !categoria || produto.categoria === categoria;
 
-        if (correspondeBusca && correspondeCategoria) {
+        if (
+            correspondeBusca &&
+            correspondeLinha &&
+            correspondeCategoria
+        ) {
             produtosFiltrados.push(produto);
         }
     }
@@ -485,6 +766,13 @@ function criarCardProduto(produto, posicao) {
         "</div>",
 
         '<div class="produto-conteudo">',
+            '<span class="produto-linha produto-linha-' +
+                normalizarClasse(produto.linha) +
+            '">',
+                "Linha ",
+                escaparHtml(produto.linha),
+            "</span>",
+
             '<span class="produto-categoria">',
                 escaparHtml(produto.categoria),
             "</span>",
@@ -568,7 +856,9 @@ function criarCardProduto(produto, posicao) {
             id: produto.id,
             codigo: produto.codigo,
             nome: produto.nome,
+            linha: produto.linha,
             categoria: produto.categoria,
+            vendedora: obterVendedoraOrigem(),
             cor: selecaoCor.value,
             tamanho: selecaoTamanho.value,
             quantidade: quantidade,
@@ -908,6 +1198,10 @@ function criarElementoItemCarrinho(item) {
                     escaparHtml(item.cor),
                 "</strong></span>",
 
+                "<span>Linha: <strong>",
+                    escaparHtml(item.linha || "Conforte"),
+                "</strong></span>",
+
                 "<span>Tamanho: <strong>",
                     escaparHtml(item.tamanho),
                 "</strong></span>",
@@ -1151,6 +1445,7 @@ function finalizarPedido() {
 
         linhas.push((i + 1) + ". *" + item.nome + "*");
         linhas.push("Código: " + (item.codigo || item.id));
+        linhas.push("Linha: " + (item.linha || "Conforte"));
         linhas.push("Cor: " + item.cor);
         linhas.push("Tamanho: " + item.tamanho);
         linhas.push("Quantidade: " + quantidade);
@@ -1166,15 +1461,6 @@ function finalizarPedido() {
 
     var mensagem = linhas.join("\n");
 
-    gravarArmazenamento(
-        "session",
-        CHAVE_PEDIDO_PENDENTE,
-        JSON.stringify({
-            criadoEm: new Date().getTime(),
-            quantidadeDeItens: carrinho.length
-        })
-    );
-
     var separador =
         URL_ATENDIMENTO.indexOf("?") === -1 ? "?" : "&";
 
@@ -1184,6 +1470,52 @@ function finalizarPedido() {
         "pedido=" +
         encodeURIComponent(mensagem) +
         "&origem=catalogo";
+
+    var vendedoraOrigem = obterVendedoraOrigem();
+
+    if (!vendedoraOrigem) {
+        for (var indiceItem = 0; indiceItem < carrinho.length; indiceItem += 1) {
+            vendedoraOrigem = normalizarIdentificadorVendedora(
+                carrinho[indiceItem].vendedora
+            );
+
+            if (vendedoraOrigem) {
+                break;
+            }
+        }
+    }
+
+    if (vendedoraOrigem) {
+        destino +=
+            "&vendedora=" +
+            encodeURIComponent(vendedoraOrigem);
+    }
+
+    /*
+     * Limpa somente os produtos antes de abrir o WhatsApp.
+     * Os dados da cliente e a vendedora de origem permanecem salvos.
+     */
+    removerArmazenamento("local", CHAVE_CARRINHO);
+    removerArmazenamento("session", CHAVE_PEDIDO_PENDENTE);
+
+    atualizarContadoresCarrinho();
+
+    if (
+        obterPaginaAtual() === "carrinho" &&
+        document.getElementById("itens-carrinho")
+    ) {
+        renderizarCarrinho();
+    }
+
+    var botaoFinalizar = document.getElementById(
+        "finalizar-pedido"
+    );
+
+    if (botaoFinalizar) {
+        botaoFinalizar.disabled = true;
+        botaoFinalizar.textContent =
+            "Abrindo o WhatsApp...";
+    }
 
     window.location.href = destino;
 }
@@ -1195,31 +1527,18 @@ function finalizarPedido() {
 */
 
 function verificarRetornoDoWhatsapp() {
-    var pedidoPendente = lerArmazenamento(
-        "session",
-        CHAVE_PEDIDO_PENDENTE
-    );
-
-    if (!pedidoPendente) {
-        return;
-    }
-
+    /*
+     * Compatibilidade com pedidos iniciados em versões antigas:
+     * remove a marca pendente sem exibir confirmação.
+     *
+     * Na versão atual, o carrinho já é limpo no momento
+     * em que a cliente clica para abrir o WhatsApp.
+     */
     removerArmazenamento(
         "session",
         CHAVE_PEDIDO_PENDENTE
     );
 
-    var pedidoFoiEnviado = window.confirm(
-        "Você enviou o pedido pelo WhatsApp?\n\n" +
-        "Clique em OK para limpar somente as roupas do carrinho.\n" +
-        "Clique em Cancelar para manter o pedido salvo."
-    );
-
-    if (!pedidoFoiEnviado) {
-        return;
-    }
-
-    removerArmazenamento("local", CHAVE_CARRINHO);
     atualizarContadoresCarrinho();
 
     if (
@@ -1342,6 +1661,12 @@ function normalizarTexto(texto) {
     }
 
     return resultado.trim();
+}
+
+function normalizarClasse(valor) {
+    return normalizarTexto(valor)
+        .replace(/[^a-z0-9]+/g, "-")
+        .replace(/^-+|-+$/g, "");
 }
 
 function escaparHtml(valor) {

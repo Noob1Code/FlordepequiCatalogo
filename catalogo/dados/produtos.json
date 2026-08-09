@@ -1,11 +1,385 @@
 [
     {
-        "id": "vestido-camelia",
-        "codigo": "CAM001",
-        "nome": "Vestido Camélia",
+        "id": "vestido-magali",
+        "codigo": "0000000010955",
+        "nome": "Vestido Magali",
+        "linha": "Conforte",
         "categoria": "Vestidos",
-        "descricao": "Vestido feminino com modelagem elegante e confortável.",
+        "descricao": "Modelo disponível em várias cores e em tamanho único.",
+        "destaque": false,
+        "tamanhos": [
+            "Único"
+        ],
+        "variacoes": [
+            {
+                "cor": "Rosa",
+                "imagem": "imagens/VESTIDO MAGALI/VESTIDO MAGALI ROSA.webp"
+            },
+            {
+                "cor": "Amarelo",
+                "imagem": "imagens/VESTIDO MAGALI/VESTIDO MAGALI AMARELO.webp"
+            },
+            {
+                "cor": "Fúcsia",
+                "imagem": "imagens/VESTIDO MAGALI/VESTIDO MAGALI FUCSIA.webp"
+            },
+            {
+                "cor": "Preto",
+                "imagem": "imagens/VESTIDO MAGALI/VESTIDO MAGALI PRETO.webp"
+            },
+            {
+                "cor": "Cinza",
+                "imagem": "imagens/VESTIDO MAGALI/VESTIDO MAGALI CINZA.webp"
+            }
+        ]
+    },
+    {
+        "id": "vestido-camelia",
+        "codigo": "0000000009058",
+        "nome": "Vestido Camélia",
+        "linha": "Conforte",
+        "categoria": "Vestidos",
+        "descricao": "Modelo disponível na cor vermelha e em tamanho único.",
         "destaque": true,
+        "imagem": "imagens/VESTIDO CAMELIA/VESTIDO CAMELIA.webp",
+        "cores": [
+            "Vermelho"
+        ],
+        "tamanhos": [
+            "Único"
+        ]
+    },
+    {
+        "id": "conjunto-elegance",
+        "codigo": "0000000009485",
+        "nome": "Conjunto Elegance",
+        "linha": "Conforte",
+        "categoria": "Conjuntos",
+        "descricao": "Conjunto disponível nas cores preta e verde.",
+        "destaque": false,
+        "tamanhos": [
+            "M"
+        ],
+        "variacoes": [
+            {
+                "cor": "Preto",
+                "imagem": "imagens/CONJUNTO ELEGANCE/CONJUNTO ELEGANCE PRETO.webp"
+            },
+            {
+                "cor": "Verde",
+                "imagem": "imagens/CONJUNTO ELEGANCE/CONJUNTO ELEGANCE VERDE.webp"
+            }
+        ]
+    },
+    {
+        "id": "vestido-com-body",
+        "codigo": "0000000010597",
+        "nome": "Vestido com Body",
+        "linha": "Conforte",
+        "categoria": "Vestidos",
+        "descricao": "Modelo disponível nas cores preta e verde, em tamanho único.",
+        "destaque": false,
+        "tamanhos": [
+            "Único"
+        ],
+        "variacoes": [
+            {
+                "cor": "Preto",
+                "imagem": "imagens/VESTIDO COM BODY/VESTIDO COM BODY PRETO.webp"
+            },
+            {
+                "cor": "Verde",
+                "imagem": "imagens/VESTIDO COM BODY/VESTIDO COM BODY VERDE.webp"
+            }
+        ]
+    },
+    {
+        "id": "conjunto-rose",
+        "codigo": "0000000007306",
+        "nome": "Conjunto Rose",
+        "linha": "Conforte",
+        "categoria": "Conjuntos",
+        "descricao": "Conjunto disponível nas cores azul, amarelo queimado e fúcsia.",
+        "destaque": false,
+        "tamanhos": [
+            "M",
+            "G"
+        ],
+        "variacoes": [
+            {
+                "cor": "Azul",
+                "imagem": "imagens/CONJUNTO ROSE/CONJUNTO ROSE AZUL.webp"
+            },
+            {
+                "cor": "Amarelo queimado",
+                "imagem": "imagens/CONJUNTO ROSE/CONJUNTO ROSE AMARELO QUEIMADO.webp"
+            },
+            {
+                "cor": "Fúcsia",
+                "imagem": "imagens/CONJUNTO ROSE/CONJUNTO ROSE FUSCIA.webp"
+            }
+        ]
+    },
+    {
+        "id": "vestido-plissado",
+        "codigo": "0000000009089",
+        "nome": "Vestido Plissado",
+        "linha": "Conforte",
+        "categoria": "Vestidos",
+        "descricao": "Modelo plissado com opções com botão e sem botão.",
+        "destaque": false,
+        "tamanhos": [
+            "Único"
+        ],
+        "variacoes": [
+            {
+                "cor": "Azul (sem botão)",
+                "imagem": "imagens/VESTIDO PLISSADO/VESTIDO PLISSADO SEM BOTÃO AZUL.webp"
+            },
+            {
+                "cor": "Verde claro (sem botão)",
+                "imagem": "imagens/VESTIDO PLISSADO/VESTIDO PLISSADO SEM BOTÃO VERDE CLARO.webp"
+            },
+            {
+                "cor": "Verde escuro (sem botão)",
+                "imagem": "imagens/VESTIDO PLISSADO/VESTIDO PLISSADO SEM BOTÃO VERDE ESCURO.webp"
+            },
+            {
+                "cor": "Preto (sem botão)",
+                "imagem": "imagens/VESTIDO PLISSADO/VESTIDO PLISSADO SEM BOTÃO PRETO.webp"
+            },
+            {
+                "cor": "Marsala (com botão)",
+                "imagem": "imagens/VESTIDO PLISSADO/VESTIDO PLISSADO COM BOTÃO MARSALA.webp"
+            },
+            {
+                "cor": "Bege (com botão)",
+                "imagem": "imagens/VESTIDO PLISSADO/VESTIDO PLISSADO COM BOTÃO BEGE.webp"
+            },
+            {
+                "cor": "Bege (sem botão)",
+                "imagem": "imagens/VESTIDO PLISSADO/VESTIDO PLISSADO SEM BOTÃO BEGE.webp"
+            },
+            {
+                "cor": "Branco (sem botão)",
+                "imagem": "imagens/VESTIDO PLISSADO/VESTIDO PLISSADO SEM BOTÃO BRANCO.webp"
+            }
+        ]
+    },
+    {
+        "id": "saia-renda",
+        "codigo": "0000000001533",
+        "nome": "Saia de Renda",
+        "linha": "Conforte",
+        "categoria": "Saias",
+        "descricao": "Saia de renda disponível na cor preta.",
+        "destaque": false,
+        "imagem": "imagens/SAIA RENDA/SAIA RENDA PRETA.webp",
+        "cores": [
+            "Preto"
+        ],
+        "tamanhos": [
+            "P"
+        ]
+    },
+    {
+        "id": "vestido-princesa-plissado-mide",
+        "codigo": "0000000003797",
+        "nome": "Vestido Princesa Plissado Mide",
+        "linha": "Conforte",
+        "categoria": "Vestidos",
+        "descricao": "Modelo em tamanho único, indicado do 36 ao 46.",
+        "destaque": false,
+        "tamanhos": [
+            "Único (36 ao 46)"
+        ],
+        "variacoes": [
+            {
+                "cor": "Verde",
+                "imagem": "imagens/VESTIDO PRINCESA PLISSADO MIDE/VESTIDO PRINCESA PLISSADO MIDE VERDE.webp"
+            },
+            {
+                "cor": "Verde Exército",
+                "imagem": "imagens/VESTIDO PRINCESA PLISSADO MIDE/VESTIDO PRINCESA PLISSADO MIDE VERDE EXERCITO.webp"
+            }
+        ]
+    },
+    {
+        "id": "vestido-viscolinho-estampado",
+        "codigo": "0000000008716",
+        "nome": "Vestido Viscolinho Estampado",
+        "linha": "Conforte",
+        "categoria": "Vestidos",
+        "descricao": "Vestido estampado disponível nos tamanhos 48, 50 e 52.",
+        "destaque": false,
+        "tamanhos": [
+            "48",
+            "50",
+            "52"
+        ],
+        "variacoes": [
+            {
+                "cor": "Verde",
+                "imagem": "imagens/VESTIDO VISCOLINHO ESTAMPADO/VESTIDO VISCOLINHO ESTAMPADO VERDE.webp"
+            },
+            {
+                "cor": "Vermelho",
+                "imagem": "imagens/VESTIDO VISCOLINHO ESTAMPADO/VESTIDO VISCOLINHO ESTAMPADO VERMELHO.webp"
+            },
+            {
+                "cor": "Bege",
+                "imagem": "imagens/VESTIDO VISCOLINHO ESTAMPADO/VESTIDO VISCOLINHO ESTAMPADO BEG.webp"
+            },
+            {
+                "cor": "Azul",
+                "imagem": "imagens/VESTIDO VISCOLINHO ESTAMPADO/VESTIDO VISCOLINHO ESTAMPADO AZUL.webp"
+            }
+        ]
+    },
+    {
+        "id": "vestido-alfaiataria-prespontado",
+        "codigo": "0000000000246",
+        "nome": "Vestido Alfaiataria Prespontado",
+        "linha": "Premium",
+        "categoria": "Vestidos",
+        "descricao": "Vestido de alfaiataria prespontado, disponível na cor bege e em tamanho único.",
+        "destaque": false,
+        "imagem": "imagens/VESTIDO ALFAIATARIA PRESPONTADO/VESTIDO ALFAIATARIA PRESPONTADO BEGE.webp",
+        "cores": [
+            "Bege"
+        ],
+        "tamanhos": [
+            "Único"
+        ]
+    },
+    {
+        "id": "vestido-na-malha-ribi-com-lenco",
+        "codigo": "0000000009232",
+        "nome": "Vestido na Malha Ribi com Lenço",
+        "linha": "Premium",
+        "categoria": "Vestidos",
+        "descricao": "Vestido na malha ribi com lenço, disponível em várias cores.",
+        "destaque": false,
+        "tamanhos": [
+            "M",
+            "G"
+        ],
+        "variacoes": [
+            {
+                "cor": "Terra Cota",
+                "imagem": "imagens/VESTIDO NA MALHA RIBI COM LENÇO/VESTIDO NA MALHA RIBI COM LENÇO TERRA COTA.webp"
+            },
+            {
+                "cor": "Marrom",
+                "imagem": "imagens/VESTIDO NA MALHA RIBI COM LENÇO/VESTIDO NA MALHA RIBI COM LENÇO MARROM.webp"
+            },
+            {
+                "cor": "Marsala",
+                "imagem": "imagens/VESTIDO NA MALHA RIBI COM LENÇO/VESTIDO NA MALHA RIBI COM LENÇO MARSALA.webp"
+            },
+            {
+                "cor": "Bege",
+                "imagem": "imagens/VESTIDO NA MALHA RIBI COM LENÇO/VESTIDO NA MALHA RIBI COM LENÇO BEGE.webp"
+            },
+            {
+                "cor": "Rosa",
+                "imagem": "imagens/VESTIDO NA MALHA RIBI COM LENÇO/VESTIDO NA MALHA RIBI COM LENÇO ROSA.webp"
+            }
+        ]
+    },
+    {
+        "id": "vestido-crepe-plissado-list-com-cinto-encapado",
+        "codigo": "0000000000017",
+        "nome": "Vestido Crepe Plissado List + Cinto Encapado",
+        "linha": "Premium",
+        "categoria": "Vestidos",
+        "descricao": "Vestido em crepe plissado com detalhe listrado e cinto encapado.",
+        "destaque": false,
+        "tamanhos": [
+            "G",
+            "GG"
+        ],
+        "variacoes": [
+            {
+                "cor": "Preto",
+                "imagem": "imagens/VESTIDO CREPE PLISSADO LIST + CINTO ENCAPADO/VESTIDO CREPE PLISSADO LIST + CINTO ENCAPADO PRETO.webp"
+            },
+            {
+                "cor": "Marrom",
+                "imagem": "imagens/VESTIDO CREPE PLISSADO LIST + CINTO ENCAPADO/VESTIDO CREPE PLISSADO LIST + CINTO ENCAPADO MARROM.webp"
+            },
+            {
+                "cor": "Amarelo",
+                "imagem": "imagens/VESTIDO CREPE PLISSADO LIST + CINTO ENCAPADO/VESTIDO CREPE PLISSADO LIST + CINTO ENCAPADO AMARELO.webp"
+            }
+        ]
+    },
+    {
+        "id": "conjunto-alfaiataria-com-body",
+        "codigo": "0000000008884",
+        "nome": "Conjunto Alfaiataria + Body",
+        "linha": "Premium",
+        "categoria": "Conjuntos",
+        "descricao": "Conjunto de alfaiataria acompanhado de body, disponível em várias cores.",
+        "destaque": false,
+        "tamanhos": [
+            "M",
+            "G"
+        ],
+        "variacoes": [
+            {
+                "cor": "Preto",
+                "imagem": "imagens/CONJUNTO ALFAIATARIA + BODY/CONJUNTO ALFAIATARIA + BODY PRETO.webp"
+            },
+            {
+                "cor": "Cinza",
+                "imagem": "imagens/CONJUNTO ALFAIATARIA + BODY/CONJUNTO ALFAIATARIA + BODY CINZA.webp"
+            },
+            {
+                "cor": "Bege",
+                "imagem": "imagens/CONJUNTO ALFAIATARIA + BODY/CONJUNTO ALFAIATARIA + BODY BEGE.webp"
+            },
+            {
+                "cor": "Terra Cota",
+                "imagem": "imagens/CONJUNTO ALFAIATARIA + BODY/CONJUNTO ALFAIATARIA + BODY TERRA COTA.webp"
+            }
+        ]
+    },
+    {
+        "id": "vestido-com-camisa-de-poar",
+        "codigo": "0000000010436",
+        "nome": "Vestido com Camisa de Poar",
+        "linha": "Premium",
+        "categoria": "Vestidos",
+        "descricao": "Vestido acompanhado de camisa de poar, disponível em várias cores.",
+        "destaque": false,
+        "tamanhos": [
+            "M",
+            "G"
+        ],
+        "variacoes": [
+            {
+                "cor": "Preto",
+                "imagem": "imagens/VESTIDO COM CAMISA DE POAR/VESTIDO COM CAMISA DE POAR PRETO.webp"
+            },
+            {
+                "cor": "Marsala",
+                "imagem": "imagens/VESTIDO COM CAMISA DE POAR/VESTIDO COM CAMISA DE POAR MARSALA.webp"
+            },
+            {
+                "cor": "Marrom",
+                "imagem": "imagens/VESTIDO COM CAMISA DE POAR/VESTIDO COM CAMISA DE POAR MARROM.webp"
+            }
+        ]
+    },
+    {
+        "id": "vestido-rafaela",
+        "codigo": "0000000011082",
+        "nome": "Vestido Rafaela",
+        "linha": "Premium",
+        "categoria": "Vestidos",
+        "descricao": "Vestido Rafaela disponível em várias cores e tamanhos.",
+        "destaque": false,
         "tamanhos": [
             "P",
             "M",
@@ -14,31 +388,138 @@
         ],
         "variacoes": [
             {
-                "cor": "Azul",
-                "imagem": "imagens/vestido-camelia-azul.webp"
+                "cor": "Rosa",
+                "imagem": "imagens/VESTIDO RAFAELA/VESTIDO RAFAELA ROSA.webp"
+            },
+            {
+                "cor": "Laranja",
+                "imagem": "imagens/VESTIDO RAFAELA/VESTIDO RAFAELA LARANJA.webp"
             },
             {
                 "cor": "Verde",
-                "imagem": "imagens/vestido-camelia-verde.webp"
+                "imagem": "imagens/VESTIDO RAFAELA/VESTIDO RAFAELA VERDE.webp"
+            },
+            {
+                "cor": "Branco",
+                "imagem": "imagens/VESTIDO RAFAELA/VESTIDO RAFAELA BRANCO.webp"
             }
         ]
     },
     {
-        "id": "vestido-margarida",
-        "codigo": "MAR001",
-        "nome": "Vestido Margarida",
+        "id": "vestido-de-poar-com-cinto",
+        "codigo": "0000000007870",
+        "nome": "Vestido de Poar + Cinto",
+        "linha": "Premium",
         "categoria": "Vestidos",
-        "descricao": "Vestido feminino disponível em uma única cor.",
+        "descricao": "Vestido de poar acompanhado de cinto, disponível na cor preta.",
         "destaque": false,
-        "imagem": "imagens/vestido-margarida.webp",
+        "imagem": "imagens/VESTIDO DE POAR + CINTO/VESTIDO DE POAR + CINTO PRETO.webp",
         "cores": [
             "Preto"
         ],
+        "tamanhos": [
+            "P/M",
+            "G/GG"
+        ]
+    },
+    {
+        "id": "vestido-eliza",
+        "codigo": "0000000011211",
+        "nome": "Vestido Eliza",
+        "linha": "Premium",
+        "categoria": "Vestidos",
+        "descricao": "Vestido Eliza disponível em várias cores e tamanhos.",
+        "destaque": false,
         "tamanhos": [
             "P",
             "M",
             "G",
             "GG"
+        ],
+        "variacoes": [
+            {
+                "cor": "Rosa",
+                "imagem": "imagens/VESTIDO ELIZA/VESTIDO ELIZA ROSA.webp"
+            },
+            {
+                "cor": "Branco",
+                "imagem": "imagens/VESTIDO ELIZA/VESTIDO ELIZA BRANCO.webp"
+            },
+            {
+                "cor": "Preto",
+                "imagem": "imagens/VESTIDO ELIZA/VESTIDO ELIZA PRETO.webp"
+            },
+            {
+                "cor": "Azul",
+                "imagem": "imagens/VESTIDO ELIZA/VESTIDO ELIZA AZUL.webp"
+            },
+            {
+                "cor": "Roxo",
+                "imagem": "imagens/VESTIDO ELIZA/VESTIDO ELIZA ROXO.webp"
+            }
+        ]
+    },
+    {
+        "id": "vestido-couro-com-blusa",
+        "codigo": "0000000010825",
+        "nome": "Vestido Couro + Blusa",
+        "linha": "Premium",
+        "categoria": "Vestidos",
+        "descricao": "Vestido de couro acompanhado de blusa, disponível na cor preta.",
+        "destaque": false,
+        "imagem": "imagens/VESTIDO COURO + BLUSA/VESTIDO COURO + BLUSA PRETO.webp",
+        "cores": [
+            "Preto"
+        ],
+        "tamanhos": [
+            "M",
+            "G"
+        ]
+    },
+    {
+        "id": "vestido-mide-max-flor",
+        "codigo": "0000000000369",
+        "nome": "Vestido Mide Max Flor",
+        "linha": "Premium",
+        "categoria": "Vestidos",
+        "descricao": "Vestido Mide Max Flor disponível nas cores nude e pistache.",
+        "destaque": false,
+        "tamanhos": [
+            "M",
+            "G"
+        ],
+        "variacoes": [
+            {
+                "cor": "Pistache",
+                "imagem": "imagens/VESTIDO  MIDE MAX FLOR/VESTIDO  MIDE MAX FLOR PISTACHE.webp"
+            },
+            {
+                "cor": "Nude",
+                "imagem": "imagens/VESTIDO  MIDE MAX FLOR/VESTIDO  MIDE MAX FLOR NUDE.webp"
+            }
+        ]
+    },
+    {
+        "id": "vestido-mide-max-gola",
+        "codigo": "0000000000451",
+        "nome": "Vestido Mide Max Gola",
+        "linha": "Premium",
+        "categoria": "Vestidos",
+        "descricao": "Vestido Mide Max com gola, disponível nas cores branca e pistache.",
+        "destaque": false,
+        "tamanhos": [
+            "M",
+            "G"
+        ],
+        "variacoes": [
+            {
+                "cor": "Branco",
+                "imagem": "imagens/VESTIDO MIDE MAX GOLA/VESTIDO MIDE MAX GOLA BRANCO.webp"
+            },
+            {
+                "cor": "Pistache",
+                "imagem": "imagens/VESTIDO MIDE MAX GOLA/VESTIDO MIDE MAX GOLA PISTACHE.webp"
+            }
         ]
     }
 ]

@@ -1,23 +1,21 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
     <meta charset="UTF-8">
 
-    <meta
-        name="viewport"
-        content="width=device-width, initial-scale=1.0"
-    >
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 
-    <meta
-        name="description"
-        content="Pedido do catálogo Flor de Pequi."
-    >
+    <meta name="description" content="Pedido do catálogo Flor de Pequi.">
+
+    <meta name="theme-color" content="#7d4b2f">
 
     <title>Meu pedido | Flor de Pequi</title>
 
     <link rel="stylesheet" href="css/estilo.css">
 
-    <script src="js/catalogo.js" defer></script>
+    <!-- O parâmetro v evita que o navegador reutilize o JavaScript antigo. -->
+    <script src="js/catalogo.js?v=20260730-5" defer></script>
 </head>
 
 <body data-page="carrinho">
@@ -25,17 +23,17 @@
     <header class="topo">
         <div class="container topo-conteudo">
 
-            <a href="index.html" class="logo">
+            <a href="index.html" class="logo" data-link-interno>
                 Flor de Pequi
                 <span>Moda para revendedoras</span>
             </a>
 
-            <nav class="menu">
-                <a href="index.html" class="menu-link">
+            <nav class="menu" aria-label="Navegação principal">
+                <a href="index.html" class="menu-link" data-link-interno>
                     Catálogo
                 </a>
 
-                <a href="carrinho.html" class="menu-link ativo">
+                <a href="carrinho.html" class="menu-link ativo" data-link-interno aria-current="page">
                     Meu pedido
 
                     <span class="contador-carrinho" data-contador-carrinho>
@@ -66,7 +64,7 @@
                     </p>
                 </div>
 
-                <a href="index.html" class="botao botao-secundario">
+                <a href="index.html" class="botao botao-secundario" data-link-interno>
                     Continuar escolhendo
                 </a>
 
@@ -99,12 +97,7 @@
                                     Seu nome
                                 </label>
 
-                                <input
-                                    type="text"
-                                    id="nome-cliente"
-                                    placeholder="Exemplo: Maria"
-                                    autocomplete="name"
-                                >
+                                <input type="text" id="nome-cliente" placeholder="Exemplo: Maria" autocomplete="name">
                             </div>
 
                             <div class="campo-formulario">
@@ -112,11 +105,7 @@
                                     Nome da loja
                                 </label>
 
-                                <input
-                                    type="text"
-                                    id="loja-cliente"
-                                    placeholder="Opcional"
-                                >
+                                <input type="text" id="loja-cliente" placeholder="Opcional">
                             </div>
 
                             <div class="campo-formulario">
@@ -124,13 +113,24 @@
                                     Cidade e estado
                                 </label>
 
-                                <input
-                                    type="text"
-                                    id="cidade-cliente"
-                                    placeholder="Exemplo: Goiânia - GO"
-                                >
+                                <input type="text" id="cidade-cliente" placeholder="Exemplo: Goiânia - GO">
                             </div>
 
+                        </div>
+
+                        <div class="aviso-privacidade-formulario">
+                            <span class="icone-privacidade" aria-hidden="true">
+                                🔒
+                            </span>
+
+                            <p>
+                                Seus dados serão utilizados exclusivamente para preparar e
+                                atender sua solicitação de pedido pelo WhatsApp.
+
+                                <a href="politica-de-privacidade.html" data-preservar-vendedora>
+                                    Consulte nossa Política de Privacidade.
+                                </a>
+                            </p>
                         </div>
 
                     </section>
@@ -147,11 +147,7 @@
                             </div>
                         </div>
 
-                        <div
-                            id="carrinho-vazio"
-                            class="carrinho-vazio"
-                            hidden
-                        >
+                        <div id="carrinho-vazio" class="carrinho-vazio" hidden>
                             <div class="icone-vazio">
                                 🛍️
                             </div>
@@ -164,15 +160,12 @@
                                 Volte ao catálogo para escolher seus produtos.
                             </p>
 
-                            <a href="index.html" class="botao botao-principal">
+                            <a href="index.html" class="botao botao-principal" data-link-interno>
                                 Ver catálogo
                             </a>
                         </div>
 
-                        <div
-                            id="itens-carrinho"
-                            class="lista-carrinho"
-                        ></div>
+                        <div id="itens-carrinho" class="lista-carrinho"></div>
 
                     </section>
 
@@ -186,7 +179,7 @@
                             Resumo
                         </h2>
 
-                        <div class="linha-resumo">
+                        <div class="linha-resumo linha-total">
                             <span>Total de peças</span>
 
                             <strong id="total-itens">
@@ -194,32 +187,18 @@
                             </strong>
                         </div>
 
-                        <div class="linha-resumo linha-total">
-                            <span>Valor estimado</span>
-
-                            <strong id="total-pedido">
-                                R$ 0,00
-                            </strong>
-                        </div>
-
                         <p class="aviso-resumo">
-                            A disponibilidade, os valores e as condições do
-                            pedido serão confirmados pela atendente.
+                            Este envio representa uma solicitação de pedido e não reserva
+                            produtos nem conclui a compra. Disponibilidade, quantidades,
+                            valores, frete, pagamento e demais condições serão confirmados
+                            pela atendente no WhatsApp.
                         </p>
 
-                        <button
-                            type="button"
-                            id="finalizar-pedido"
-                            class="botao botao-whatsapp botao-largo"
-                        >
+                        <button type="button" id="finalizar-pedido" class="botao botao-whatsapp botao-largo">
                             Enviar pedido para o WhatsApp
                         </button>
 
-                        <button
-                            type="button"
-                            id="limpar-carrinho"
-                            class="botao-texto"
-                        >
+                        <button type="button" id="limpar-carrinho" class="botao-texto">
                             Limpar todo o pedido
                         </button>
 
@@ -232,34 +211,58 @@
         </div>
     </main>
 
-    <div
-        id="notificacao"
-        class="notificacao"
-        role="status"
-        aria-live="polite"
-    ></div>
+    <div id="notificacao" class="notificacao" role="status" aria-live="polite"></div>
 
     <footer class="rodape">
         <div class="container rodape-conteudo">
 
-            <div>
-                <strong>Flor de Pequi</strong>
+            <div class="dados-empresa">
+                <strong>
+                    Flor de Pequi Moda Evangélica
+                </strong>
 
                 <p>
-                    Moda feminina para lojistas, sacoleiras e revendedoras.
+                    VERACY MODAS LTDA
+                </p>
+
+                <p>
+                    CNPJ: 07.385.075/0001-87
+                </p>
+
+                <address>
+                    Rua SP15, nº 464, Quadra 05, Lote 25<br>
+                    Residencial Itamaracá — Goiânia/GO<br>
+                    CEP: 74580-765
+                </address>
+
+                <p>
+                    Telefone:
+                    <a href="tel:+5562992923167">
+                        (62) 99292-3167
+                    </a>
+                </p>
+
+                <p>
+                    E-mail:
+                    <a href="mailto:verafreitas09021978@gmail.com">
+                        verafreitas09021978@gmail.com
+                    </a>
                 </p>
             </div>
 
-            <a
-                href="https://flordepequi.com.br/atendimento"
-                target="_blank"
-                rel="noopener noreferrer"
-            >
-                Falar com uma atendente
-            </a>
+            <div class="links-rodape">
+                <a href="https://flordepequi.com.br/atendimento" target="_blank" rel="noopener noreferrer">
+                    Falar com uma atendente
+                </a>
+
+                <a href="politica-de-privacidade.html">
+                    Política de Privacidade
+                </a>
+            </div>
 
         </div>
     </footer>
 
 </body>
+
 </html>
