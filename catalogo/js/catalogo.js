@@ -6,7 +6,7 @@
 
 const CHAVE_CARRINHO = "florDePequiCarrinho";
 const CHAVE_CLIENTE = "florDePequiCliente";
-const CHAVE_PEDIDO_PENDENTE = "florDePequiPedidoPendente";
+//const CHAVE_PEDIDO_PENDENTE = "florDePequiPedidoPendente";
 const CHAVE_VENDEDORA_ORIGEM = "florDePequiVendedoraOrigem";
 
 const VENDEDORAS_VALIDAS = Object.freeze({
@@ -27,6 +27,8 @@ const TEMPO_ESPERA_BUSCA = 180;
  * Acima dele usamos um <select> compacto.
  */
 const LIMITE_VARIACOES_EM_BOTOES = 4;
+const QUANTIDADE_IMAGENS_EAGER = 2;
+const POSICAO_IMAGEM_PRIORITARIA = 1;
 
 /*
  * Convenção criada pelo gestor na Fase 4A.
@@ -77,9 +79,21 @@ const memoriaSessao = {};
 
 document.addEventListener("DOMContentLoaded", iniciarAplicacao);
 
-window.addEventListener("pageshow", function () {
-    verificarRetornoDoWhatsapp();
-});
+window.addEventListener(
+    "pageshow",
+    function () {
+        atualizarContadoresCarrinho();
+
+        if (
+            obterPaginaAtual() === "carrinho" &&
+            document.getElementById(
+                "itens-carrinho"
+            )
+        ) {
+            renderizarCarrinho();
+        }
+    }
+);
 
 window.addEventListener("storage", function (evento) {
     if (evento.key !== CHAVE_CARRINHO) {
@@ -99,7 +113,7 @@ window.addEventListener("storage", function (evento) {
 
 function iniciarAplicacao() {
     configurarVendedoraOrigem();
-    verificarRetornoDoWhatsapp();
+    //verificarRetornoDoWhatsapp();
     atualizarContadoresCarrinho();
 
     const paginaAtual = obterPaginaAtual();
@@ -383,7 +397,7 @@ async function carregarArquivoJson(caminho) {
     const resposta = await window.fetch(
         caminho,
         {
-            cache: "no-store"
+            cache: "no-cache"
         }
     );
 
@@ -1422,6 +1436,33 @@ function atualizarQuantidadeCard(
 /* ==========================================================================
    Imagens responsivas
    ========================================================================== */
+function obterPoliticaCarregamentoImagemCard(
+    posicao
+) {
+    const numeroPosicao =
+        Number(posicao);
+
+    const ehPrimeiraImagem =
+        numeroPosicao ===
+        POSICAO_IMAGEM_PRIORITARIA;
+
+    const deveCarregarImediatamente =
+        numeroPosicao >= 1 &&
+        numeroPosicao <=
+        QUANTIDADE_IMAGENS_EAGER;
+
+    return {
+        loading:
+            deveCarregarImediatamente
+                ? "eager"
+                : "lazy",
+
+        fetchpriority:
+            ehPrimeiraImagem
+                ? "high"
+                : "auto"
+    };
+}
 
 function obterDadosImagemResponsiva(caminhoOriginal) {
     const caminho =
@@ -1704,6 +1745,11 @@ function criarCardProduto(
             SIZES_IMAGEM_CARD
         );
 
+    const politicaImagem =
+        obterPoliticaCarregamentoImagemCard(
+            posicao
+        );
+
     card.setAttribute(
         "data-opcao-visual-ativa",
         idVisualInicial
@@ -1739,7 +1785,16 @@ function criarCardProduto(
         '<img',
         atributosImagemInicial,
         ' alt="', escaparHtml(produto.nome), '"',
-        ' loading="lazy"',
+        ' loading="',
+        escaparHtml(
+            politicaImagem.loading
+        ),
+        '"',
+        ' fetchpriority="',
+        escaparHtml(
+            politicaImagem.fetchpriority
+        ),
+        '"',
         ' decoding="async"',
         ' width="600"',
         ' height="800"',
@@ -3035,12 +3090,24 @@ function finalizarPedido() {
     /*
      * Não limpamos o carrinho antes de abrir o WhatsApp.
      * Se a cliente voltar, perguntamos se conseguiu enviar.
-     */
+     *
     gravarArmazenamento(
         "session",
         CHAVE_PEDIDO_PENDENTE,
         "1"
     );
+    */
+
+    /*
+ * A seleção é encerrada no momento em que a cliente
+ * solicita o envio para o WhatsApp.
+ */
+    removerArmazenamento(
+        "local",
+        CHAVE_CARRINHO
+    );
+
+    atualizarContadoresCarrinho();
 
     const botaoFinalizar =
         document.getElementById(
@@ -3188,7 +3255,7 @@ function obterVendedoraPedido(carrinho) {
 /* ==========================================================================
    Retorno do WhatsApp
    ========================================================================== */
-
+/*
 function verificarRetornoDoWhatsapp() {
     const pedidoPendente =
         lerArmazenamento(
@@ -3205,7 +3272,6 @@ function verificarRetornoDoWhatsapp() {
         "session",
         CHAVE_PEDIDO_PENDENTE
     );
-
     const confirmouEnvio =
         window.confirm(
             "Você conseguiu enviar a solicitação pelo WhatsApp?\n\n" +
@@ -3252,7 +3318,7 @@ function verificarRetornoDoWhatsapp() {
             "Enviar pedido pelo WhatsApp";
     }
 }
-
+*/
 
 /* ==========================================================================
    Armazenamento protegido
