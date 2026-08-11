@@ -12,10 +12,9 @@
 
     <title>Meu pedido | Flor de Pequi</title>
 
-    <link rel="stylesheet" href="css/estilo.css">
+    <link rel="stylesheet" href="css/estilo.css?v=20260810-5e2">
 
-    <!-- O parâmetro v evita que o navegador reutilize o JavaScript antigo. -->
-    <script src="js/catalogo.js?v=20260730-5" defer></script>
+    <script src="js/catalogo.js?v=20260810-5e6" defer></script>
 </head>
 
 <body data-page="carrinho">
@@ -23,24 +22,22 @@
     <header class="topo">
         <div class="container topo-conteudo">
 
-            <a href="index.html" class="logo" data-link-interno>
-                Flor de Pequi
-                <span>Moda para revendedoras</span>
-            </a>
+            <a href="index.html" class="logo" data-link-interno aria-label="Flor de Pequi - início">
 
-            <nav class="menu" aria-label="Navegação principal">
-                <a href="index.html" class="menu-link" data-link-interno>
-                    Catálogo
-                </a>
+                <nav class="menu" aria-label="Navegação principal">
+                    <a href="index.html" class="menu-link" data-link-interno>
+                        Catálogo
+                    </a>
 
-                <a href="carrinho.html" class="menu-link ativo" data-link-interno aria-current="page">
-                    Meu pedido
+                    <a href="carrinho.html" class="menu-link ativo" data-link-interno aria-current="page">
+                        Meu pedido
 
-                    <span class="contador-carrinho" data-contador-carrinho>
-                        0
-                    </span>
-                </a>
-            </nav>
+                        <span class="contador-carrinho" data-contador-carrinho
+                            aria-label="Quantidade de peças no pedido">
+                            0
+                        </span>
+                    </a>
+                </nav>
 
         </div>
     </header>
@@ -94,10 +91,11 @@
 
                             <div class="campo-formulario">
                                 <label for="nome-cliente">
-                                    Seu nome
+                                    Seu nome *
                                 </label>
 
-                                <input type="text" id="nome-cliente" placeholder="Exemplo: Maria" autocomplete="name">
+                                <input type="text" id="nome-cliente" placeholder="Exemplo: Maria" autocomplete="name"
+                                    maxlength="80" required aria-required="true">
                             </div>
 
                             <div class="campo-formulario">
@@ -105,15 +103,17 @@
                                     Nome da loja
                                 </label>
 
-                                <input type="text" id="loja-cliente" placeholder="Opcional">
+                                <input type="text" id="loja-cliente" placeholder="Opcional" autocomplete="organization"
+                                    maxlength="100">
                             </div>
 
                             <div class="campo-formulario">
                                 <label for="cidade-cliente">
-                                    Cidade e estado
+                                    Cidade / UF *
                                 </label>
 
-                                <input type="text" id="cidade-cliente" placeholder="Exemplo: Goiânia - GO">
+                                <input type="text" id="cidade-cliente" placeholder="Exemplo: Goiânia - GO"
+                                    maxlength="100" required aria-required="true">
                             </div>
 
                         </div>
@@ -124,10 +124,11 @@
                             </span>
 
                             <p>
-                                Seus dados serão utilizados exclusivamente para preparar e
-                                atender sua solicitação de pedido pelo WhatsApp.
+                                Seus dados ficam salvos neste navegador para facilitar seus
+                                próximos pedidos e serão utilizados para preparar e atender
+                                sua solicitação pelo WhatsApp.
 
-                                <a href="politica-de-privacidade.html" data-preservar-vendedora>
+                                <a href="politica-de-privacidade.html">
                                     Consulte nossa Política de Privacidade.
                                 </a>
                             </p>
@@ -160,7 +161,7 @@
                                 Volte ao catálogo para escolher seus produtos.
                             </p>
 
-                            <a href="index.html" class="botao botao-principal" data-link-interno>
+                            <a href="index.html" class="botao" data-link-interno>
                                 Ver catálogo
                             </a>
                         </div>
@@ -186,6 +187,12 @@
                                 0
                             </strong>
                         </div>
+
+                        <p id="aviso-minimo-revenda" class="aviso-minimo-revenda" aria-live="polite">
+                            Pedido mínimo para revenda: <strong>6 peças</strong>.
+                            Solicitações com menos peças também podem ser enviadas para atendimento,
+                            inclusive para complemento de pedidos.
+                        </p>
 
                         <p class="aviso-resumo">
                             Este envio representa uma solicitação de pedido e não reserva

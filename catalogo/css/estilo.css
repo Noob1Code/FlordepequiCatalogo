@@ -517,15 +517,6 @@ textarea:focus-visible {
     padding-top: 4px;
 }
 
-/*
- * Compatibilidade com a versão antiga do index.html,
- * que possuía um .container extra dentro do aviso.
- */
-.aviso-funcionamento>.container {
-    width: 100%;
-    max-width: none;
-}
-
 .aviso-funcionamento-conteudo {
     width: 100%;
     padding: 16px 19px;
@@ -1054,6 +1045,10 @@ textarea:focus-visible {
 
     border: 1px solid #e5d6ca;
     border-radius: var(--raio-pequeno);
+
+    transition:
+        border-color var(--transicao),
+        box-shadow var(--transicao);
 }
 
 .quantidade-card button,
@@ -1076,7 +1071,7 @@ textarea:focus-visible {
         background-color var(--transicao);
 }
 
-.quantidade-card button:hover {
+.quantidade-card button:hover:not(:disabled) {
     color: #ffffff;
     background-color: var(--cor-principal);
 }
@@ -1204,6 +1199,50 @@ textarea:focus-visible {
     display: flex;
     flex-direction: column;
     gap: 24px;
+}
+
+/* ==========================================================================
+   Aviso de pedido mínimo para revenda
+   ========================================================================== */
+
+.aviso-minimo-revenda {
+    margin: 16px 0;
+    padding: 12px 14px;
+
+    border: 1px solid #d9d4cf;
+    border-radius: 12px;
+
+    background: #f8f6f4;
+    color: #55483f;
+
+    font-size: 0.9rem;
+    line-height: 1.5;
+
+    transition:
+        background-color 0.2s ease,
+        border-color 0.2s ease,
+        color 0.2s ease;
+}
+
+
+.aviso-minimo-revenda-vazio {
+    border-color: #d9d4cf;
+    background: #f8f6f4;
+    color: #55483f;
+}
+
+
+.aviso-minimo-revenda-abaixo {
+    border-color: #dfb85f;
+    background: #fff8e7;
+    color: #694c13;
+}
+
+
+.aviso-minimo-revenda-atingido {
+    border-color: #95c6a0;
+    background: #eef8f0;
+    color: #295b35;
 }
 
 .caixa {
@@ -1418,6 +1457,16 @@ textarea:focus-visible {
 
     border: 1px solid var(--cor-borda);
     border-radius: var(--raio-pequeno);
+
+    transition:
+        border-color var(--transicao),
+        box-shadow var(--transicao);
+}
+
+.quantidade-card:focus-within,
+.controle-quantidade:focus-within {
+    border-color: var(--cor-principal);
+    box-shadow: 0 0 0 3px rgba(125, 75, 47, 0.12);
 }
 
 .controle-quantidade button {
@@ -1430,7 +1479,7 @@ textarea:focus-visible {
     font-weight: 900;
 }
 
-.controle-quantidade button:hover {
+.controle-quantidade button:hover:not(:disabled) {
     background-color: #f9f1ea;
 }
 
@@ -1914,7 +1963,7 @@ textarea:focus-visible {
     }
 
     .botao-variacao-visual {
-        min-height: 42px;
+        min-height: 44px;
         padding: 8px 11px;
 
         font-size: 11px;
@@ -1931,18 +1980,18 @@ textarea:focus-visible {
     }
 
     .botao-tamanho {
-        min-width: 42px;
-        min-height: 42px;
+        min-width: 44px;
+        min-height: 44px;
     }
 
     .quantidade-card {
-        grid-template-columns: 42px 50px 42px;
+        grid-template-columns: 44px 50px 44px;
     }
 
     .quantidade-card button,
     .quantidade-card input {
-        height: 42px;
-        min-height: 42px;
+        height: 44px;
+        min-height: 44px;
     }
 
     .quantidade-card input {

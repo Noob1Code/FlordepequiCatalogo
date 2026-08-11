@@ -1,184 +1,207 @@
 [
   {
-    "id": "vestido-magali",
-    "codigo": "0000000010955",
-    "nome": "Vestido Magali",
+    "id": "princesa-mide",
+    "codigo": "0000000006736",
+    "nome": "VESTIDO PRINCESA PLISSADO MIDE",
     "linha": "Conforte",
     "categoria": "Vestidos",
-    "descricao": "Modelo disponível em várias cores e em tamanho único.",
-    "destaque": true,
+    "descricao": "Vestido mide, leve e elegante.",
+    "destaque": false,
     "opcoesVisuais": [
+      {
+        "id": "verde",
+        "cor": "Verde",
+        "imagem": "imagens/VESTIDO PRINCESA PLISSADO MIDE/VESTIDO PRINCESA PLISSADO MIDE VERDE-w533.webp"
+      }
+    ],
+    "variacoes": [
+      {
+        "sku": "FP-0000000006736-VERDE-UNICO",
+        "opcaoVisual": "verde",
+        "tamanho": "Único",
+        "disponivel": true
+      }
+    ]
+  },
+  {
+    "id": "vestido-estampado-floral",
+    "codigo": "0000000010863",
+    "nome": "VESTIDO ESTAMPADO FLORAL",
+    "linha": "Conforte",
+    "categoria": "Vestidos",
+    "descricao": "Vestido com varias estampas.",
+    "destaque": false,
+    "opcoesVisuais": [
+      {
+        "id": "preto",
+        "cor": "Preto",
+        "imagem": "imagens/VESTIDO ESTAMPADO FLORAL/VESTIDO ESTAMPADO FLORAL PRETO-w640.webp"
+      },
+      {
+        "id": "verde",
+        "cor": "Verde",
+        "imagem": "imagens/VESTIDO ESTAMPADO FLORAL/VESTIDO ESTAMPADO FLORAL VERDE-w640.webp"
+      },
+      {
+        "id": "verde-claro",
+        "cor": "Verde Claro",
+        "imagem": "imagens/VESTIDO ESTAMPADO FLORAL/VESTIDO ESTAMPADO FLORAL VERDE CLARO-w532.webp"
+      }
+    ],
+    "variacoes": [
+      {
+        "sku": "FP-0000000010863-PRETO-UNICO",
+        "opcaoVisual": "preto",
+        "tamanho": "Único",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000010863-VERDE-UNICO",
+        "opcaoVisual": "verde",
+        "tamanho": "Único",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000010863-VERDE-CLARO-UNICO",
+        "opcaoVisual": "verde-claro",
+        "tamanho": "Único",
+        "disponivel": true
+      }
+    ]
+  },
+  {
+    "id": "vestido-viscolinho-estampado",
+    "codigo": "0000000008716",
+    "nome": "VESTIDO VISCOLINHO ESTAMPADO",
+    "linha": "Conforte",
+    "categoria": "Vestidos",
+    "descricao": "Vestidos no viscolinho",
+    "destaque": false,
+    "opcoesVisuais": [
+      {
+        "id": "azul",
+        "cor": "Azul",
+        "imagem": "imagens/VESTIDO VISCOLINHO ESTAMPADO/VESTIDO VISCOLINHO ESTAMPADO AZUL-w532.webp"
+      },
       {
         "id": "rosa",
         "cor": "Rosa",
-        "imagem": "imagens/VESTIDO MAGALI/VESTIDO MAGALI ROSA.webp"
+        "imagem": "imagens/VESTIDO VISCOLINHO ESTAMPADO/VESTIDO VISCOLINHO ESTAMPADO ROSA-w640.webp"
       },
       {
         "id": "amarelo",
         "cor": "Amarelo",
-        "imagem": "imagens/VESTIDO MAGALI/VESTIDO MAGALI AMARELO.webp"
-      },
-      {
-        "id": "fucsia",
-        "cor": "Fúcsia",
-        "imagem": "imagens/VESTIDO MAGALI/VESTIDO MAGALI FUCSIA.webp"
-      },
-      {
-        "id": "preto",
-        "cor": "Preto",
-        "imagem": "imagens/VESTIDO MAGALI/VESTIDO MAGALI PRETO.webp"
-      },
-      {
-        "id": "cinza",
-        "cor": "Cinza",
-        "imagem": "imagens/VESTIDO MAGALI/VESTIDO MAGALI CINZA.webp"
-      },
-      {
-        "id": "teste",
-        "cor": "teste",
-        "imagem": "imagens/VESTIDO MAGALI/VESTIDO MAGALI TESTE-w1200.webp"
+        "imagem": "imagens/VESTIDO VISCOLINHO ESTAMPADO/VESTIDO VISCOLINHO ESTAMPADO AMARELO-w640.webp"
       }
     ],
     "variacoes": [
       {
-        "sku": "FP-0000000010955-ROSA-UNICO",
-        "opcaoVisual": "rosa",
-        "tamanho": "Único",
+        "sku": "FP-0000000008716-AZUL-48-52",
+        "opcaoVisual": "azul",
+        "tamanho": "48-52",
         "disponivel": true
       },
       {
-        "sku": "FP-0000000010955-ROSA-PP",
+        "sku": "FP-0000000008716-ROSA-48-52",
         "opcaoVisual": "rosa",
-        "tamanho": "PP",
+        "tamanho": "48-52",
         "disponivel": true
       },
       {
-        "sku": "FP-0000000010955-ROSA-60",
-        "opcaoVisual": "rosa",
-        "tamanho": "60",
-        "disponivel": true
-      },
-      {
-        "sku": "FP-0000000010955-AMARELO-UNICO",
+        "sku": "FP-0000000008716-AMARELO-48-52",
         "opcaoVisual": "amarelo",
-        "tamanho": "Único",
-        "disponivel": true
-      },
-      {
-        "sku": "FP-0000000010955-FUCSIA-UNICO",
-        "opcaoVisual": "fucsia",
-        "tamanho": "Único",
-        "disponivel": true
-      },
-      {
-        "sku": "FP-0000000010955-PRETO-UNICO",
-        "opcaoVisual": "preto",
-        "tamanho": "Único",
-        "disponivel": true
-      },
-      {
-        "sku": "FP-0000000010955-CINZA-UNICO",
-        "opcaoVisual": "cinza",
-        "tamanho": "Único",
-        "disponivel": true
-      },
-      {
-        "sku": "FP-0000000010955-TESTE-TESTE",
-        "opcaoVisual": "teste",
-        "tamanho": "teste",
+        "tamanho": "48-52",
         "disponivel": true
       }
     ]
   },
   {
-    "id": "vestido-camelia",
-    "codigo": "0000000009058",
-    "nome": "Vestido Camélia",
+    "id": "vestido-crepinho-plissado",
+    "codigo": "0000000009089",
+    "nome": "VESTIDO CREPINHO PLISSADO",
     "linha": "Conforte",
     "categoria": "Vestidos",
-    "descricao": "Modelo disponível na cor vermelha e em tamanho único.",
-    "destaque": true,
-    "opcoesVisuais": [
-      {
-        "id": "vermelho",
-        "cor": "Vermelho",
-        "imagem": "imagens/VESTIDO CAMELIA/VESTIDO CAMELIA.webp"
-      }
-    ],
-    "variacoes": [
-      {
-        "sku": "FP-0000000009058-VERMELHO-UNICO",
-        "opcaoVisual": "vermelho",
-        "tamanho": "Único",
-        "disponivel": true
-      }
-    ]
-  },
-  {
-    "id": "conjunto-elegance",
-    "codigo": "0000000009485",
-    "nome": "Conjunto Elegance",
-    "linha": "Conforte",
-    "categoria": "Conjuntos",
-    "descricao": "Conjunto disponível nas cores preta e verde.",
+    "descricao": "Vestido no Crepinho com elástico nas costa",
     "destaque": false,
     "opcoesVisuais": [
       {
         "id": "preto",
         "cor": "Preto",
-        "imagem": "imagens/CONJUNTO ELEGANCE/CONJUNTO ELEGANCE PRETO.webp"
+        "imagem": "imagens/VESTIDO CREPINHO PLISSADO/VESTIDO CREPINHO PLISSADO PRETO-w532.webp"
+      },
+      {
+        "id": "branco",
+        "cor": "Branco",
+        "imagem": "imagens/VESTIDO CREPINHO PLISSADO/VESTIDO CREPINHO PLISSADO BRANCO-w532.webp"
+      },
+      {
+        "id": "azul",
+        "cor": "Azul",
+        "imagem": "imagens/VESTIDO CREPINHO PLISSADO/VESTIDO CREPINHO PLISSADO AZUL-w532.webp"
       },
       {
         "id": "verde",
         "cor": "Verde",
-        "imagem": "imagens/CONJUNTO ELEGANCE/CONJUNTO ELEGANCE VERDE.webp"
+        "imagem": "imagens/VESTIDO CREPINHO PLISSADO/VESTIDO CREPINHO PLISSADO VERDE-w532.webp"
+      },
+      {
+        "id": "verde-escuro",
+        "cor": "Verde escuro",
+        "imagem": "imagens/VESTIDO CREPINHO PLISSADO/VESTIDO CREPINHO PLISSADO VERDE ESCURO-w532.webp"
       }
     ],
     "variacoes": [
       {
-        "sku": "FP-0000000009485-PRETO-M",
-        "opcaoVisual": "preto",
-        "tamanho": "M",
-        "disponivel": true
-      },
-      {
-        "sku": "FP-0000000009485-VERDE-M",
-        "opcaoVisual": "verde",
-        "tamanho": "M",
-        "disponivel": true
-      }
-    ]
-  },
-  {
-    "id": "vestido-com-body",
-    "codigo": "0000000010597",
-    "nome": "Vestido com Body",
-    "linha": "Conforte",
-    "categoria": "Vestidos",
-    "descricao": "Modelo disponível nas cores preta e verde, em tamanho único.",
-    "destaque": false,
-    "opcoesVisuais": [
-      {
-        "id": "preto",
-        "cor": "Preto",
-        "imagem": "imagens/VESTIDO COM BODY/VESTIDO COM BODY PRETO.webp"
-      },
-      {
-        "id": "verde",
-        "cor": "Verde",
-        "imagem": "imagens/VESTIDO COM BODY/VESTIDO COM BODY VERDE.webp"
-      }
-    ],
-    "variacoes": [
-      {
-        "sku": "FP-0000000010597-PRETO-UNICO",
+        "sku": "FP-0000000009089-PRETO-UNICO",
         "opcaoVisual": "preto",
         "tamanho": "Único",
         "disponivel": true
       },
       {
-        "sku": "FP-0000000010597-VERDE-UNICO",
+        "sku": "FP-0000000009089-BRANCO-UNICO",
+        "opcaoVisual": "branco",
+        "tamanho": "Único",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000009089-AZUL-UNICO",
+        "opcaoVisual": "azul",
+        "tamanho": "Único",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000009089-VERDE-UNICO",
         "opcaoVisual": "verde",
+        "tamanho": "Único",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000009089-VERDE-ESCURO-UNICO",
+        "opcaoVisual": "verde-escuro",
+        "tamanho": "Único",
+        "disponivel": true
+      }
+    ]
+  },
+  {
+    "id": "vestido-no-crepinho-plissado-com-manga-com-botao",
+    "codigo": "0000000009096",
+    "nome": "VESTIDO NO CREPINHO PLISSADO COM MANGA COM BOTÃO",
+    "linha": "Conforte",
+    "categoria": "Vestidos",
+    "descricao": "Vestido no crepinho com manga e botão",
+    "destaque": false,
+    "opcoesVisuais": [
+      {
+        "id": "bege",
+        "cor": "Bege",
+        "imagem": "imagens/VESTIDO NO CREPINHO PLISSADO COM MANGA COM BOTAO/VESTIDO NO CREPINHO PLISSADO COM MANGA COM BOTAO BEGE-w532.webp"
+      }
+    ],
+    "variacoes": [
+      {
+        "sku": "FP-0000000009096-BEGE-UNICO",
+        "opcaoVisual": "bege",
         "tamanho": "Único",
         "disponivel": true
       }
@@ -187,336 +210,532 @@
   {
     "id": "conjunto-rose",
     "codigo": "0000000007306",
-    "nome": "Conjunto Rose",
+    "nome": "CONJUNTO ROSE",
     "linha": "Conforte",
-    "categoria": "Conjuntos",
-    "descricao": "Conjunto disponível nas cores azul, amarelo queimado e fúcsia.",
+    "categoria": "Conjunto",
+    "descricao": "Conjunto liso chamativo",
     "destaque": false,
     "opcoesVisuais": [
       {
         "id": "azul",
         "cor": "Azul",
-        "imagem": "imagens/CONJUNTO ROSE/CONJUNTO ROSE AZUL.webp"
+        "imagem": "imagens/CONJUNTO ROSE/CONJUNTO ROSE AZUL-w533.webp"
       },
       {
-        "id": "amarelo-queimado",
-        "cor": "Amarelo queimado",
-        "imagem": "imagens/CONJUNTO ROSE/CONJUNTO ROSE AMARELO QUEIMADO.webp"
+        "id": "fusia",
+        "cor": "Fusia",
+        "imagem": "imagens/CONJUNTO ROSE/CONJUNTO ROSE FUSIA-w533.webp"
       },
       {
-        "id": "fucsia",
-        "cor": "Fúcsia",
-        "imagem": "imagens/CONJUNTO ROSE/CONJUNTO ROSE FUSCIA.webp"
+        "id": "dourado",
+        "cor": "Dourado",
+        "imagem": "imagens/CONJUNTO ROSE/CONJUNTO ROSE DOURADO-w533.webp"
       }
     ],
     "variacoes": [
       {
-        "sku": "FP-0000000007306-AZUL-M",
+        "sku": "FP-0000000007351-AZUL-M",
         "opcaoVisual": "azul",
         "tamanho": "M",
         "disponivel": true
       },
       {
-        "sku": "FP-0000000007306-AZUL-G",
+        "sku": "FP-0000000007320-AZUL-G",
         "opcaoVisual": "azul",
         "tamanho": "G",
         "disponivel": true
       },
       {
-        "sku": "FP-0000000007306-AMARELO-QUEIMADO-M",
-        "opcaoVisual": "amarelo-queimado",
-        "tamanho": "M",
-        "disponivel": true
-      },
-      {
-        "sku": "FP-0000000007306-AMARELO-QUEIMADO-G",
-        "opcaoVisual": "amarelo-queimado",
+        "sku": "FP-0000000007313-FUSIA-G",
+        "opcaoVisual": "fusia",
         "tamanho": "G",
         "disponivel": true
       },
       {
-        "sku": "FP-0000000007306-FUCSIA-M",
-        "opcaoVisual": "fucsia",
+        "sku": "FP-0000000007368-DOURADO-M",
+        "opcaoVisual": "dourado",
         "tamanho": "M",
         "disponivel": true
       },
       {
-        "sku": "FP-0000000007306-FUCSIA-G",
-        "opcaoVisual": "fucsia",
+        "sku": "FP-0000000007337-DOURADO-G",
+        "opcaoVisual": "dourado",
         "tamanho": "G",
         "disponivel": true
       }
     ]
   },
   {
-    "id": "vestido-plissado",
-    "codigo": "0000000009089",
-    "nome": "Vestido Plissado",
+    "id": "vestido-magali-longo",
+    "codigo": "0000000011006",
+    "nome": "VESTIDO MAGALI LONGO",
     "linha": "Conforte",
     "categoria": "Vestidos",
-    "descricao": "Modelo plissado com opções com botão e sem botão.",
-    "destaque": false,
-    "opcoesVisuais": [
-      {
-        "id": "azul-sem-botao",
-        "cor": "Azul",
-        "imagem": "imagens/VESTIDO PLISSADO/VESTIDO PLISSADO SEM BOTÃO AZUL.webp",
-        "tipo": "Sem botão"
-      },
-      {
-        "id": "verde-claro-sem-botao",
-        "cor": "Verde claro",
-        "imagem": "imagens/VESTIDO PLISSADO/VESTIDO PLISSADO SEM BOTÃO VERDE CLARO.webp",
-        "tipo": "Sem botão"
-      },
-      {
-        "id": "verde-escuro-sem-botao",
-        "cor": "Verde escuro",
-        "imagem": "imagens/VESTIDO PLISSADO/VESTIDO PLISSADO SEM BOTÃO VERDE ESCURO.webp",
-        "tipo": "Sem botão"
-      },
-      {
-        "id": "preto-sem-botao",
-        "cor": "Preto",
-        "imagem": "imagens/VESTIDO PLISSADO/VESTIDO PLISSADO SEM BOTÃO PRETO.webp",
-        "tipo": "Sem botão"
-      },
-      {
-        "id": "marsala-com-botao",
-        "cor": "Marsala",
-        "imagem": "imagens/VESTIDO PLISSADO/VESTIDO PLISSADO COM BOTÃO MARSALA.webp",
-        "tipo": "Com botão"
-      },
-      {
-        "id": "bege-com-botao",
-        "cor": "Bege",
-        "imagem": "imagens/VESTIDO PLISSADO/VESTIDO PLISSADO COM BOTÃO BEGE.webp",
-        "tipo": "Com botão"
-      },
-      {
-        "id": "bege-sem-botao",
-        "cor": "Bege",
-        "imagem": "imagens/VESTIDO PLISSADO/VESTIDO PLISSADO SEM BOTÃO BEGE.webp",
-        "tipo": "Sem botão"
-      },
-      {
-        "id": "branco-sem-botao",
-        "cor": "Branco",
-        "imagem": "imagens/VESTIDO PLISSADO/VESTIDO PLISSADO SEM BOTÃO BRANCO.webp",
-        "tipo": "Sem botão"
-      }
-    ],
-    "variacoes": [
-      {
-        "sku": "FP-0000000009089-AZUL-UNICO-SEM-BOTAO",
-        "opcaoVisual": "azul-sem-botao",
-        "tamanho": "Único",
-        "disponivel": true
-      },
-      {
-        "sku": "FP-0000000009089-VERDE-CLARO-UNICO-SEM-BOTAO",
-        "opcaoVisual": "verde-claro-sem-botao",
-        "tamanho": "Único",
-        "disponivel": true
-      },
-      {
-        "sku": "FP-0000000009089-VERDE-ESCURO-UNICO-SEM-BOTAO",
-        "opcaoVisual": "verde-escuro-sem-botao",
-        "tamanho": "Único",
-        "disponivel": true
-      },
-      {
-        "sku": "FP-0000000009089-PRETO-UNICO-SEM-BOTAO",
-        "opcaoVisual": "preto-sem-botao",
-        "tamanho": "Único",
-        "disponivel": true
-      },
-      {
-        "sku": "FP-0000000009089-MARSALA-UNICO-COM-BOTAO",
-        "opcaoVisual": "marsala-com-botao",
-        "tamanho": "Único",
-        "disponivel": true
-      },
-      {
-        "sku": "FP-0000000009089-BEGE-UNICO-COM-BOTAO",
-        "opcaoVisual": "bege-com-botao",
-        "tamanho": "Único",
-        "disponivel": true
-      },
-      {
-        "sku": "FP-0000000009089-BEGE-UNICO-SEM-BOTAO",
-        "opcaoVisual": "bege-sem-botao",
-        "tamanho": "Único",
-        "disponivel": true
-      },
-      {
-        "sku": "FP-0000000009089-BRANCO-UNICO-SEM-BOTAO",
-        "opcaoVisual": "branco-sem-botao",
-        "tamanho": "Único",
-        "disponivel": true
-      }
-    ]
-  },
-  {
-    "id": "saia-renda",
-    "codigo": "0000000001533",
-    "nome": "Saia de Renda",
-    "linha": "Conforte",
-    "categoria": "Saias",
-    "descricao": "Saia de renda disponível na cor preta.",
+    "descricao": "Vestido longo com gola.",
     "destaque": false,
     "opcoesVisuais": [
       {
         "id": "preto",
         "cor": "Preto",
-        "imagem": "imagens/SAIA RENDA/SAIA RENDA PRETA.webp"
+        "imagem": "imagens/VESTIDO MAGALI LONGO/VESTIDO MAGALI LONGO PRETO-w533.webp"
       }
     ],
     "variacoes": [
       {
-        "sku": "FP-0000000001533-PRETO-P",
+        "sku": "FP-0000000011006-PRETO-UNICO",
         "opcaoVisual": "preto",
+        "tamanho": "Único",
+        "disponivel": true
+      }
+    ]
+  },
+  {
+    "id": "vestido-mide-no-couro-ecologico",
+    "codigo": "0000000009393",
+    "nome": "VESTIDO MIDE NO COURO ECOLOGICO",
+    "linha": "Conforte",
+    "categoria": "Vestidos",
+    "descricao": "Vestido no Couro ecológico",
+    "destaque": false,
+    "opcoesVisuais": [
+      {
+        "id": "preto",
+        "cor": "Preto",
+        "imagem": "imagens/VESTIDO MIDE NO COURO ECOLOGICO/VESTIDO MIDE NO COURO ECOLOGICO PRETO-w533.webp"
+      },
+      {
+        "id": "azul",
+        "cor": "Azul",
+        "imagem": "imagens/VESTIDO MIDE NO COURO ECOLOGICO/VESTIDO MIDE NO COURO ECOLOGICO AZUL-w533.webp"
+      }
+    ],
+    "variacoes": [
+      {
+        "sku": "FP-0000000009423-PRETO-M",
+        "opcaoVisual": "preto",
+        "tamanho": "M",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000009430-AZUL-M",
+        "opcaoVisual": "azul",
+        "tamanho": "M",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000009416-AZUL-G",
+        "opcaoVisual": "azul",
+        "tamanho": "G",
+        "disponivel": true
+      }
+    ]
+  },
+  {
+    "id": "vestido-mide-max-flor",
+    "codigo": "0000000000413",
+    "nome": "VESTIDO  MIDE MAX FLOR",
+    "linha": "Conforte",
+    "categoria": "Vestidos",
+    "descricao": "Vestido mide max, bordado de flor",
+    "destaque": false,
+    "opcoesVisuais": [
+      {
+        "id": "pistache",
+        "cor": "Pistache",
+        "imagem": "imagens/VESTIDO MIDE MAX FLOR/VESTIDO MIDE MAX FLOR PISTACHE-w533.webp"
+      }
+    ],
+    "variacoes": [
+      {
+        "sku": "FP-0000000000413-PISTACHE-M",
+        "opcaoVisual": "pistache",
+        "tamanho": "M",
+        "disponivel": true
+      }
+    ]
+  },
+  {
+    "id": "vestido-com-body",
+    "codigo": "0000000010634",
+    "nome": "VESTIDO COM BODY",
+    "linha": "Conforte",
+    "categoria": "Vestidos",
+    "descricao": "Vestido com body",
+    "destaque": false,
+    "opcoesVisuais": [
+      {
+        "id": "verde",
+        "cor": "Verde",
+        "imagem": "imagens/VESTIDO COM BODY/VESTIDO COM BODY VERDE-w533.webp"
+      }
+    ],
+    "variacoes": [
+      {
+        "sku": "FP-0000000010634-VERDE-UNICO",
+        "opcaoVisual": "verde",
+        "tamanho": "Único",
+        "disponivel": true
+      }
+    ]
+  },
+  {
+    "id": "vestido-camelia",
+    "codigo": "0000000009065",
+    "nome": "VESTIDO CAMÉLIA",
+    "linha": "Conforte",
+    "categoria": "Vestidos",
+    "descricao": "Vestido com flor, na cor vermelha",
+    "destaque": false,
+    "opcoesVisuais": [
+      {
+        "id": "vermelho",
+        "cor": "Vermelho",
+        "imagem": "imagens/VESTIDO CAMELIA/VESTIDO CAMELIA VERMELHO-w533.webp"
+      }
+    ],
+    "variacoes": [
+      {
+        "sku": "FP-0000000009065-VERMELHO-UNICO",
+        "opcaoVisual": "vermelho",
+        "tamanho": "Único",
+        "disponivel": true
+      }
+    ]
+  },
+  {
+    "id": "vestido-jheni",
+    "codigo": "0000000007184",
+    "nome": "VESTIDO JHENI",
+    "linha": "Conforte",
+    "categoria": "Vestidos",
+    "descricao": "Vestido desenhado",
+    "destaque": false,
+    "opcoesVisuais": [
+      {
+        "id": "preto",
+        "cor": "Preto",
+        "imagem": "imagens/VESTIDO JHENI/VESTIDO JHENI PRETO-w533.webp"
+      },
+      {
+        "id": "laranja",
+        "cor": "Laranja",
+        "imagem": "imagens/VESTIDO JHENI/VESTIDO JHENI LARANJA-w533.webp"
+      }
+    ],
+    "variacoes": [
+      {
+        "sku": "FP-0000000007245-PRETO-M",
+        "opcaoVisual": "preto",
+        "tamanho": "M",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000008303-LARANJA-P",
+        "opcaoVisual": "laranja",
         "tamanho": "P",
         "disponivel": true
       }
     ]
   },
   {
-    "id": "vestido-princesa-plissado-mide",
-    "codigo": "0000000003797",
-    "nome": "Vestido Princesa Plissado Mide",
+    "id": "vestido-na-malha-ribi",
+    "codigo": "0000000009232",
+    "nome": "VESTIDO NA MALHA RIBI COM LENÇO",
     "linha": "Conforte",
     "categoria": "Vestidos",
-    "descricao": "Modelo em tamanho único, indicado do 36 ao 46.",
+    "descricao": "Vestido na malha ribi com lenço",
     "destaque": false,
     "opcoesVisuais": [
       {
-        "id": "verde",
-        "cor": "Verde",
-        "imagem": "imagens/VESTIDO PRINCESA PLISSADO MIDE/VESTIDO PRINCESA PLISSADO MIDE VERDE.webp"
+        "id": "marrom",
+        "cor": "Marrom",
+        "imagem": "imagens/VESTIDO NA MALHA RIBI COM LENCO/VESTIDO NA MALHA RIBI COM LENCO MARROM-w533.webp"
       },
       {
-        "id": "verde-exercito",
-        "cor": "Verde Exército",
-        "imagem": "imagens/VESTIDO PRINCESA PLISSADO MIDE/VESTIDO PRINCESA PLISSADO MIDE VERDE EXERCITO.webp"
+        "id": "rosa",
+        "cor": "Rosa",
+        "imagem": "imagens/VESTIDO NA MALHA RIBI COM LENCO/VESTIDO NA MALHA RIBI COM LENCO ROSA-w533.webp"
+      },
+      {
+        "id": "terra-cota",
+        "cor": "Terra Cota",
+        "imagem": "imagens/VESTIDO NA MALHA RIBI COM LENCO/VESTIDO NA MALHA RIBI COM LENCO TERRA COTA-w533.webp"
+      },
+      {
+        "id": "marsala",
+        "cor": "Marsala",
+        "imagem": "imagens/VESTIDO NA MALHA RIBI COM LENCO/VESTIDO NA MALHA RIBI COM LENCO MARSALA-w533.webp"
+      },
+      {
+        "id": "bege",
+        "cor": "Bege",
+        "imagem": "imagens/VESTIDO NA MALHA RIBI COM LENCO/VESTIDO NA MALHA RIBI COM LENCO BEGE-w533.webp"
       }
     ],
     "variacoes": [
       {
-        "sku": "FP-0000000003797-VERDE-UNICO-36-AO-46",
-        "opcaoVisual": "verde",
-        "tamanho": "Único (36 ao 46)",
+        "sku": "FP-0000000009317-MARROM-M",
+        "opcaoVisual": "marrom",
+        "tamanho": "M",
         "disponivel": true
       },
       {
-        "sku": "FP-0000000003797-VERDE-EXERCITO-UNICO-36-AO-46",
-        "opcaoVisual": "verde-exercito",
-        "tamanho": "Único (36 ao 46)",
+        "sku": "FP-0000000009256-MARROM-G",
+        "opcaoVisual": "marrom",
+        "tamanho": "G",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000009454-ROSA-M",
+        "opcaoVisual": "rosa",
+        "tamanho": "M",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000009447-ROSA-G",
+        "opcaoVisual": "rosa",
+        "tamanho": "G",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000009348-TERRA-COTA-M",
+        "opcaoVisual": "terra-cota",
+        "tamanho": "M",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000009324-MARSALA-M",
+        "opcaoVisual": "marsala",
+        "tamanho": "M",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000009263-MARSALA-G",
+        "opcaoVisual": "marsala",
+        "tamanho": "G",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000009249-BEGE-G",
+        "opcaoVisual": "bege",
+        "tamanho": "G",
         "disponivel": true
       }
     ]
   },
   {
-    "id": "vestido-viscolinho-estampado",
-    "codigo": "0000000008716",
-    "nome": "Vestido Viscolinho Estampado",
+    "id": "vestido-couro-blusa",
+    "codigo": "0000000010825",
+    "nome": "VESTIDO COURO + BLUSA",
     "linha": "Conforte",
     "categoria": "Vestidos",
-    "descricao": "Vestido estampado disponível nos tamanhos 48, 50 e 52.",
+    "descricao": "Vestido de couro na core preta com camiseta",
     "destaque": false,
     "opcoesVisuais": [
       {
-        "id": "verde",
-        "cor": "Verde",
-        "imagem": "imagens/VESTIDO VISCOLINHO ESTAMPADO/VESTIDO VISCOLINHO ESTAMPADO VERDE.webp"
+        "id": "camisa-animal-print-fenda-no-vestido",
+        "cor": "Camisa animal print",
+        "imagem": "imagens/VESTIDO COURO + BLUSA/VESTIDO COURO + BLUSA CAMISA ANIMAL PRINT FENDA NO VESTIDO-w533.webp",
+        "tipo": "Fenda no vestido"
       },
       {
-        "id": "vermelho",
-        "cor": "Vermelho",
-        "imagem": "imagens/VESTIDO VISCOLINHO ESTAMPADO/VESTIDO VISCOLINHO ESTAMPADO VERMELHO.webp"
-      },
-      {
-        "id": "bege",
-        "cor": "Bege",
-        "imagem": "imagens/VESTIDO VISCOLINHO ESTAMPADO/VESTIDO VISCOLINHO ESTAMPADO BEG.webp"
-      },
-      {
-        "id": "azul",
-        "cor": "Azul",
-        "imagem": "imagens/VESTIDO VISCOLINHO ESTAMPADO/VESTIDO VISCOLINHO ESTAMPADO AZUL.webp"
+        "id": "camisa-branca",
+        "cor": "Camisa Branca",
+        "imagem": "imagens/VESTIDO COURO + BLUSA/VESTIDO COURO + BLUSA CAMISA BRANCA-w475.webp"
       }
     ],
     "variacoes": [
       {
-        "sku": "FP-0000000008716-VERDE-48",
-        "opcaoVisual": "verde",
-        "tamanho": "48",
+        "sku": "FP-0000000010832-M-FENDA-NO-VESTIDO",
+        "opcaoVisual": "camisa-animal-print-fenda-no-vestido",
+        "tamanho": "M",
         "disponivel": true
       },
       {
-        "sku": "FP-0000000008716-VERDE-50",
-        "opcaoVisual": "verde",
-        "tamanho": "50",
+        "sku": "FP-0000000010849-SEM-FENDA",
+        "opcaoVisual": "camisa-animal-print-fenda-no-vestido",
+        "tamanho": "Único",
         "disponivel": true
       },
       {
-        "sku": "FP-0000000008716-VERDE-52",
-        "opcaoVisual": "verde",
-        "tamanho": "52",
+        "sku": "FP-0000000010924-G-FENDA-NO-VESTIDO",
+        "opcaoVisual": "camisa-branca",
+        "tamanho": "G",
         "disponivel": true
+      }
+    ]
+  },
+  {
+    "id": "vestido-bella",
+    "codigo": "0000000012362",
+    "nome": "VESTIDO BELLA",
+    "linha": "Conforte",
+    "categoria": "Vestidos",
+    "descricao": "Vestido com cinto",
+    "destaque": true,
+    "opcoesVisuais": [
+      {
+        "id": "bege",
+        "cor": "Bege",
+        "imagem": "imagens/VESTIDO BELLA/VESTIDO BELLA BEGE-w533.webp"
       },
       {
-        "sku": "FP-0000000008716-VERMELHO-48",
-        "opcaoVisual": "vermelho",
-        "tamanho": "48",
-        "disponivel": true
+        "id": "marsala",
+        "cor": "Marsala",
+        "imagem": "imagens/VESTIDO BELLA/VESTIDO BELLA MARSALA-w600.webp"
       },
       {
-        "sku": "FP-0000000008716-VERMELHO-50",
-        "opcaoVisual": "vermelho",
-        "tamanho": "50",
-        "disponivel": true
+        "id": "azul",
+        "cor": "Azul",
+        "imagem": "imagens/VESTIDO BELLA/VESTIDO BELLA AZUL-w600.webp"
       },
       {
-        "sku": "FP-0000000008716-VERMELHO-52",
-        "opcaoVisual": "vermelho",
-        "tamanho": "52",
-        "disponivel": true
-      },
+        "id": "verde",
+        "cor": "Verde",
+        "imagem": "imagens/VESTIDO BELLA/VESTIDO BELLA VERDE-w600.webp"
+      }
+    ],
+    "variacoes": [
       {
-        "sku": "FP-0000000008716-BEGE-48",
+        "sku": "FP-0000000012430-BEGE-M",
         "opcaoVisual": "bege",
-        "tamanho": "48",
+        "tamanho": "M",
         "disponivel": true
       },
       {
-        "sku": "FP-0000000008716-BEGE-50",
+        "sku": "FP-0000000012447-BEGE-G",
         "opcaoVisual": "bege",
-        "tamanho": "50",
+        "tamanho": "G",
         "disponivel": true
       },
       {
-        "sku": "FP-0000000008716-BEGE-52",
+        "sku": "FP-0000000012454-BEGE-GG",
         "opcaoVisual": "bege",
-        "tamanho": "52",
+        "tamanho": "GG",
         "disponivel": true
       },
       {
-        "sku": "FP-0000000008716-AZUL-48",
-        "opcaoVisual": "azul",
-        "tamanho": "48",
+        "sku": "FP-0000000012508-MARSALA-G",
+        "opcaoVisual": "marsala",
+        "tamanho": "G",
         "disponivel": true
       },
       {
-        "sku": "FP-0000000008716-AZUL-50",
-        "opcaoVisual": "azul",
-        "tamanho": "50",
+        "sku": "FP-0000000012515-MARSALA-GG",
+        "opcaoVisual": "marsala",
+        "tamanho": "GG",
         "disponivel": true
       },
       {
-        "sku": "FP-0000000008716-AZUL-52",
+        "sku": "FP-0000000012409-AZUL-M",
         "opcaoVisual": "azul",
-        "tamanho": "52",
+        "tamanho": "M",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000012416-AZUL-G",
+        "opcaoVisual": "azul",
+        "tamanho": "G",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000012423-AZUL-GG",
+        "opcaoVisual": "azul",
+        "tamanho": "GG",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000012461-VERDE-M",
+        "opcaoVisual": "verde",
+        "tamanho": "M",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000012478-VERDE-G",
+        "opcaoVisual": "verde",
+        "tamanho": "G",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000012485-VERDE-GG",
+        "opcaoVisual": "verde",
+        "tamanho": "GG",
+        "disponivel": true
+      }
+    ]
+  },
+  {
+    "id": "vestido-dora",
+    "codigo": "0000000011563",
+    "nome": "VESTIDO DORA",
+    "linha": "Conforte",
+    "categoria": "Vestidos",
+    "descricao": "Vestido liso com cinto",
+    "destaque": true,
+    "opcoesVisuais": [
+      {
+        "id": "azul-bebe",
+        "cor": "Azul bebe",
+        "imagem": "imagens/VESTIDO DORA/VESTIDO DORA AZUL BEBE-w533.webp"
+      },
+      {
+        "id": "verde",
+        "cor": "Verde",
+        "imagem": "imagens/VESTIDO DORA/VESTIDO DORA VERDE-w600.webp"
+      },
+      {
+        "id": "marrom",
+        "cor": "Marrom",
+        "imagem": "imagens/VESTIDO DORA/VESTIDO DORA MARROM-w600.webp"
+      }
+    ],
+    "variacoes": [
+      {
+        "sku": "FP-0000000011594-AZUL-BEBE-M",
+        "opcaoVisual": "azul-bebe",
+        "tamanho": "M",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000011648-AZUL-BEBE-G",
+        "opcaoVisual": "azul-bebe",
+        "tamanho": "G",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000011693-AZUL-BEBE-GG",
+        "opcaoVisual": "azul-bebe",
+        "tamanho": "GG",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000011631-VERDE-G",
+        "opcaoVisual": "verde",
+        "tamanho": "G",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000011686-VERDE-GG",
+        "opcaoVisual": "verde",
+        "tamanho": "GG",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000011570-MARROM-M",
+        "opcaoVisual": "marrom",
+        "tamanho": "M",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000011624-MARROM-G",
+        "opcaoVisual": "marrom",
+        "tamanho": "G",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000011679-MARROM-GG",
+        "opcaoVisual": "marrom",
+        "tamanho": "GG",
         "disponivel": true
       }
     ]
@@ -524,265 +743,149 @@
   {
     "id": "vestido-alfaiataria-prespontado",
     "codigo": "0000000000246",
-    "nome": "Vestido Alfaiataria Prespontado",
+    "nome": "VESTIDO ALFAIATARIA PRESPONTADO",
     "linha": "Premium",
     "categoria": "Vestidos",
-    "descricao": "Vestido de alfaiataria prespontado, disponível na cor bege e em tamanho único.",
+    "descricao": "Alfaiataria Marrante com detalhe de prespontado - Cinto no tecido com fivela metal",
     "destaque": false,
     "opcoesVisuais": [
       {
-        "id": "bege",
-        "cor": "Bege",
-        "imagem": "imagens/VESTIDO ALFAIATARIA PRESPONTADO/VESTIDO ALFAIATARIA PRESPONTADO BEGE.webp"
+        "id": "nude",
+        "cor": "Nude",
+        "imagem": "imagens/VESTIDO ALFAIATARIA PRESPONTADO/VESTIDO ALFAIATARIA PRESPONTADO NUDE-w533.webp"
       }
     ],
     "variacoes": [
       {
-        "sku": "FP-0000000000246-BEGE-UNICO",
-        "opcaoVisual": "bege",
+        "sku": "FP-0000000000307-NUDE-UNICO",
+        "opcaoVisual": "nude",
         "tamanho": "Único",
         "disponivel": true
       }
     ]
   },
   {
-    "id": "vestido-na-malha-ribi-com-lenco",
-    "codigo": "0000000009232",
-    "nome": "Vestido na Malha Ribi com Lenço",
+    "id": "crepe-plissado-listrado-cinto-encapado",
+    "codigo": "0000000000017",
+    "nome": "VESTIDO CREPE PLISSADO LISTRADO + CINTO ENCAPADO",
     "linha": "Premium",
     "categoria": "Vestidos",
-    "descricao": "Vestido na malha ribi com lenço, disponível em várias cores.",
+    "descricao": "Vestido Crepe toque de Seda no godê mídi max plissado listrado,\ncom elástico na cintura e cinto encapado",
     "destaque": false,
     "opcoesVisuais": [
       {
-        "id": "terra-cota",
-        "cor": "Terra Cota",
-        "imagem": "imagens/VESTIDO NA MALHA RIBI COM LENÇO/VESTIDO NA MALHA RIBI COM LENÇO TERRA COTA.webp"
-      },
-      {
         "id": "marrom",
         "cor": "Marrom",
-        "imagem": "imagens/VESTIDO NA MALHA RIBI COM LENÇO/VESTIDO NA MALHA RIBI COM LENÇO MARROM.webp"
+        "imagem": "imagens/VESTIDO CREPE PLISSADO LISTRADO + CINTO ENCAPADO/VESTIDO CREPE PLISSADO LISTRADO + CINTO ENCAPADO MARROM-w533.webp"
       },
       {
-        "id": "marsala",
-        "cor": "Marsala",
-        "imagem": "imagens/VESTIDO NA MALHA RIBI COM LENÇO/VESTIDO NA MALHA RIBI COM LENÇO MARSALA.webp"
+        "id": "amarela",
+        "cor": "Amarela",
+        "imagem": "imagens/VESTIDO CREPE PLISSADO LISTRADO + CINTO ENCAPADO/VESTIDO CREPE PLISSADO LISTRADO + CINTO ENCAPADO AMARELA-w533.webp"
       },
+      {
+        "id": "preto",
+        "cor": "Preto",
+        "imagem": "imagens/VESTIDO CREPE PLISSADO LISTRADO + CINTO ENCAPADO/VESTIDO CREPE PLISSADO LISTRADO + CINTO ENCAPADO PRETO-w533.webp"
+      }
+    ],
+    "variacoes": [
+      {
+        "sku": "FP-0000000000123-MARROM-G",
+        "opcaoVisual": "marrom",
+        "tamanho": "G",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000000161-MARROM-GG",
+        "opcaoVisual": "marrom",
+        "tamanho": "GG",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000002363-AMARELA-GG",
+        "opcaoVisual": "amarela",
+        "tamanho": "GG",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000000154-PRETO-GG",
+        "opcaoVisual": "preto",
+        "tamanho": "GG",
+        "disponivel": true
+      }
+    ]
+  },
+  {
+    "id": "conjunto-alfaiataria-com-body-e-cinto",
+    "codigo": "0000000008884",
+    "nome": "CONJUNTO ALFAIATARIA",
+    "linha": "Premium",
+    "categoria": "Conjunto",
+    "descricao": "Conjunto alfaiataria com body",
+    "destaque": false,
+    "opcoesVisuais": [
       {
         "id": "bege",
         "cor": "Bege",
-        "imagem": "imagens/VESTIDO NA MALHA RIBI COM LENÇO/VESTIDO NA MALHA RIBI COM LENÇO BEGE.webp"
+        "imagem": "imagens/CONJUNTO ALFAIATARIA COM BODY E CINTO/CONJUNTO ALFAIATARIA BEGE-w533.webp"
       },
-      {
-        "id": "rosa",
-        "cor": "Rosa",
-        "imagem": "imagens/VESTIDO NA MALHA RIBI COM LENÇO/VESTIDO NA MALHA RIBI COM LENÇO ROSA.webp"
-      }
-    ],
-    "variacoes": [
-      {
-        "sku": "FP-0000000009232-TERRA-COTA-M",
-        "opcaoVisual": "terra-cota",
-        "tamanho": "M",
-        "disponivel": true
-      },
-      {
-        "sku": "FP-0000000009232-TERRA-COTA-G",
-        "opcaoVisual": "terra-cota",
-        "tamanho": "G",
-        "disponivel": true
-      },
-      {
-        "sku": "FP-0000000009232-MARROM-M",
-        "opcaoVisual": "marrom",
-        "tamanho": "M",
-        "disponivel": true
-      },
-      {
-        "sku": "FP-0000000009232-MARROM-G",
-        "opcaoVisual": "marrom",
-        "tamanho": "G",
-        "disponivel": true
-      },
-      {
-        "sku": "FP-0000000009232-MARSALA-M",
-        "opcaoVisual": "marsala",
-        "tamanho": "M",
-        "disponivel": true
-      },
-      {
-        "sku": "FP-0000000009232-MARSALA-G",
-        "opcaoVisual": "marsala",
-        "tamanho": "G",
-        "disponivel": true
-      },
-      {
-        "sku": "FP-0000000009232-BEGE-M",
-        "opcaoVisual": "bege",
-        "tamanho": "M",
-        "disponivel": true
-      },
-      {
-        "sku": "FP-0000000009232-BEGE-G",
-        "opcaoVisual": "bege",
-        "tamanho": "G",
-        "disponivel": true
-      },
-      {
-        "sku": "FP-0000000009232-ROSA-M",
-        "opcaoVisual": "rosa",
-        "tamanho": "M",
-        "disponivel": true
-      },
-      {
-        "sku": "FP-0000000009232-ROSA-G",
-        "opcaoVisual": "rosa",
-        "tamanho": "G",
-        "disponivel": true
-      }
-    ]
-  },
-  {
-    "id": "vestido-crepe-plissado-list-com-cinto-encapado",
-    "codigo": "0000000000017",
-    "nome": "Vestido Crepe Plissado List + Cinto Encapado",
-    "linha": "Premium",
-    "categoria": "Vestidos",
-    "descricao": "Vestido em crepe plissado com detalhe listrado e cinto encapado.",
-    "destaque": false,
-    "opcoesVisuais": [
       {
         "id": "preto",
         "cor": "Preto",
-        "imagem": "imagens/VESTIDO CREPE PLISSADO LIST + CINTO ENCAPADO/VESTIDO CREPE PLISSADO LIST + CINTO ENCAPADO PRETO.webp"
-      },
-      {
-        "id": "marrom",
-        "cor": "Marrom",
-        "imagem": "imagens/VESTIDO CREPE PLISSADO LIST + CINTO ENCAPADO/VESTIDO CREPE PLISSADO LIST + CINTO ENCAPADO MARROM.webp"
-      },
-      {
-        "id": "amarelo",
-        "cor": "Amarelo",
-        "imagem": "imagens/VESTIDO CREPE PLISSADO LIST + CINTO ENCAPADO/VESTIDO CREPE PLISSADO LIST + CINTO ENCAPADO AMARELO.webp"
-      }
-    ],
-    "variacoes": [
-      {
-        "sku": "FP-0000000000017-PRETO-G",
-        "opcaoVisual": "preto",
-        "tamanho": "G",
-        "disponivel": true
-      },
-      {
-        "sku": "FP-0000000000017-PRETO-GG",
-        "opcaoVisual": "preto",
-        "tamanho": "GG",
-        "disponivel": true
-      },
-      {
-        "sku": "FP-0000000000017-MARROM-G",
-        "opcaoVisual": "marrom",
-        "tamanho": "G",
-        "disponivel": true
-      },
-      {
-        "sku": "FP-0000000000017-MARROM-GG",
-        "opcaoVisual": "marrom",
-        "tamanho": "GG",
-        "disponivel": true
-      },
-      {
-        "sku": "FP-0000000000017-AMARELO-G",
-        "opcaoVisual": "amarelo",
-        "tamanho": "G",
-        "disponivel": true
-      },
-      {
-        "sku": "FP-0000000000017-AMARELO-GG",
-        "opcaoVisual": "amarelo",
-        "tamanho": "GG",
-        "disponivel": true
-      }
-    ]
-  },
-  {
-    "id": "conjunto-alfaiataria-com-body",
-    "codigo": "0000000008884",
-    "nome": "Conjunto Alfaiataria + Body",
-    "linha": "Premium",
-    "categoria": "Conjuntos",
-    "descricao": "Conjunto de alfaiataria acompanhado de body, disponível em várias cores.",
-    "destaque": false,
-    "opcoesVisuais": [
-      {
-        "id": "preto",
-        "cor": "Preto",
-        "imagem": "imagens/CONJUNTO ALFAIATARIA + BODY/CONJUNTO ALFAIATARIA + BODY PRETO.webp"
+        "imagem": "imagens/CONJUNTO ALFAIATARIA COM BODY E CINTO/CONJUNTO ALFAIATARIA AZUL ESCURO-w533.webp"
       },
       {
         "id": "cinza",
         "cor": "Cinza",
-        "imagem": "imagens/CONJUNTO ALFAIATARIA + BODY/CONJUNTO ALFAIATARIA + BODY CINZA.webp"
+        "imagem": "imagens/CONJUNTO ALFAIATARIA COM BODY E CINTO/CONJUNTO ALFAIATARIA CINZA-w533.webp"
       },
       {
-        "id": "bege",
-        "cor": "Bege",
-        "imagem": "imagens/CONJUNTO ALFAIATARIA + BODY/CONJUNTO ALFAIATARIA + BODY BEGE.webp"
-      },
-      {
-        "id": "terra-cota",
-        "cor": "Terra Cota",
-        "imagem": "imagens/CONJUNTO ALFAIATARIA + BODY/CONJUNTO ALFAIATARIA + BODY TERRA COTA.webp"
+        "id": "marrom",
+        "cor": "Marrom",
+        "imagem": "imagens/CONJUNTO ALFAIATARIA COM BODY E CINTO/CONJUNTO ALFAIATARIA MARROM-w533.webp"
       }
     ],
     "variacoes": [
       {
-        "sku": "FP-0000000008884-PRETO-M",
-        "opcaoVisual": "preto",
-        "tamanho": "M",
-        "disponivel": true
-      },
-      {
-        "sku": "FP-0000000008884-PRETO-G",
-        "opcaoVisual": "preto",
-        "tamanho": "G",
-        "disponivel": true
-      },
-      {
-        "sku": "FP-0000000008884-CINZA-M",
-        "opcaoVisual": "cinza",
-        "tamanho": "M",
-        "disponivel": true
-      },
-      {
-        "sku": "FP-0000000008884-CINZA-G",
-        "opcaoVisual": "cinza",
-        "tamanho": "G",
-        "disponivel": true
-      },
-      {
-        "sku": "FP-0000000008884-BEGE-M",
+        "sku": "FP-0000000008891-BEGE-M",
         "opcaoVisual": "bege",
         "tamanho": "M",
         "disponivel": true
       },
       {
-        "sku": "FP-0000000008884-BEGE-G",
+        "sku": "FP-0000000008976-BEGE-G",
         "opcaoVisual": "bege",
         "tamanho": "G",
         "disponivel": true
       },
       {
-        "sku": "FP-0000000008884-TERRA-COTA-M",
-        "opcaoVisual": "terra-cota",
+        "sku": "FP-0000000008907-AZUL-ESCURO-M",
+        "opcaoVisual": "preto",
         "tamanho": "M",
         "disponivel": true
       },
       {
-        "sku": "FP-0000000008884-TERRA-COTA-G",
-        "opcaoVisual": "terra-cota",
+        "sku": "FP-0000000008983-PRETO-G",
+        "opcaoVisual": "preto",
+        "tamanho": "G",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000008990-CINZA-M",
+        "opcaoVisual": "cinza",
+        "tamanho": "G",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000008945-MARROM-M",
+        "opcaoVisual": "marrom",
+        "tamanho": "M",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000009027-MARROM-G",
+        "opcaoVisual": "marrom",
         "tamanho": "G",
         "disponivel": true
       }
@@ -791,63 +894,73 @@
   {
     "id": "vestido-com-camisa-de-poar",
     "codigo": "0000000010436",
-    "nome": "Vestido com Camisa de Poar",
+    "nome": "VESTIDO COM CAMISA DE POAR",
     "linha": "Premium",
     "categoria": "Vestidos",
-    "descricao": "Vestido acompanhado de camisa de poar, disponível em várias cores.",
-    "destaque": false,
+    "descricao": "Vestido com cinto e body",
+    "destaque": true,
     "opcoesVisuais": [
       {
         "id": "preto",
         "cor": "Preto",
-        "imagem": "imagens/VESTIDO COM CAMISA DE POAR/VESTIDO COM CAMISA DE POAR PRETO.webp"
-      },
-      {
-        "id": "marsala",
-        "cor": "Marsala",
-        "imagem": "imagens/VESTIDO COM CAMISA DE POAR/VESTIDO COM CAMISA DE POAR MARSALA.webp"
+        "imagem": "imagens/VESTIDO COM CAMISA DE POAR/VESTIDO COM CAMISA DE POAR PRETO-w533.webp"
       },
       {
         "id": "marrom",
         "cor": "Marrom",
-        "imagem": "imagens/VESTIDO COM CAMISA DE POAR/VESTIDO COM CAMISA DE POAR MARROM.webp"
+        "imagem": "imagens/VESTIDO COM CAMISA DE POAR/VESTIDO COM CAMISA DE POAR MARROM-w533.webp"
+      },
+      {
+        "id": "terra-cota",
+        "cor": "Terra cota",
+        "imagem": "imagens/VESTIDO COM CAMISA DE POAR/VESTIDO COM CAMISA DE POAR TERRA COTA-w533.webp"
+      },
+      {
+        "id": "azul",
+        "cor": "Azul",
+        "imagem": "imagens/VESTIDO COM CAMISA DE POAR/VESTIDO COM CAMISA DE POAR AZUL-w533.webp"
+      },
+      {
+        "id": "marsala",
+        "cor": "Marsala",
+        "imagem": "imagens/VESTIDO COM CAMISA DE POAR/VESTIDO COM CAMISA DE POAR MARSALA-w533.webp"
       }
     ],
     "variacoes": [
       {
-        "sku": "FP-0000000010436-PRETO-M",
-        "opcaoVisual": "preto",
-        "tamanho": "M",
-        "disponivel": true
-      },
-      {
-        "sku": "FP-0000000010436-PRETO-G",
+        "sku": "FP-0000000010511-PRETO-G",
         "opcaoVisual": "preto",
         "tamanho": "G",
         "disponivel": true
       },
       {
-        "sku": "FP-0000000010436-MARSALA-M",
-        "opcaoVisual": "marsala",
-        "tamanho": "M",
-        "disponivel": true
-      },
-      {
-        "sku": "FP-0000000010436-MARSALA-G",
-        "opcaoVisual": "marsala",
-        "tamanho": "G",
-        "disponivel": true
-      },
-      {
-        "sku": "FP-0000000010436-MARROM-M",
+        "sku": "FP-0000000010443-MARROM-M",
         "opcaoVisual": "marrom",
         "tamanho": "M",
         "disponivel": true
       },
       {
-        "sku": "FP-0000000010436-MARROM-G",
+        "sku": "FP-0000000010498-MARROM-G",
         "opcaoVisual": "marrom",
         "tamanho": "G",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000010474-TERRA-COTA-M",
+        "opcaoVisual": "terra-cota",
+        "tamanho": "M",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000010481-AZUL-M",
+        "opcaoVisual": "azul",
+        "tamanho": "M",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000010450-MARSALA-M",
+        "opcaoVisual": "marsala",
+        "tamanho": "M",
         "disponivel": true
       }
     ]
@@ -855,156 +968,127 @@
   {
     "id": "vestido-rafaela",
     "codigo": "0000000011082",
-    "nome": "Vestido Rafaela",
+    "nome": "VESTIDO RAFAELA",
     "linha": "Premium",
     "categoria": "Vestidos",
-    "descricao": "Vestido Rafaela disponível em várias cores e tamanhos.",
-    "destaque": false,
+    "descricao": "Vestido de Poar, com cores variados",
+    "destaque": true,
     "opcoesVisuais": [
       {
         "id": "rosa",
         "cor": "Rosa",
-        "imagem": "imagens/VESTIDO RAFAELA/VESTIDO RAFAELA ROSA.webp"
-      },
-      {
-        "id": "laranja",
-        "cor": "Laranja",
-        "imagem": "imagens/VESTIDO RAFAELA/VESTIDO RAFAELA LARANJA.webp"
-      },
-      {
-        "id": "verde",
-        "cor": "Verde",
-        "imagem": "imagens/VESTIDO RAFAELA/VESTIDO RAFAELA VERDE.webp"
+        "imagem": "imagens/VESTIDO RAFAELA/VESTIDO RAFAELA ROSA-w533.webp"
       },
       {
         "id": "branco",
         "cor": "Branco",
-        "imagem": "imagens/VESTIDO RAFAELA/VESTIDO RAFAELA BRANCO.webp"
+        "imagem": "imagens/VESTIDO RAFAELA/VESTIDO RAFAELA BRANCO-w480.webp"
+      },
+      {
+        "id": "laranja",
+        "cor": "Laranja",
+        "imagem": "imagens/VESTIDO RAFAELA/VESTIDO RAFAELA LARANJA-w533.webp"
       }
     ],
     "variacoes": [
       {
-        "sku": "FP-0000000011082-ROSA-P",
+        "sku": "FP-0000000011174-ROSA-P",
         "opcaoVisual": "rosa",
         "tamanho": "P",
         "disponivel": true
       },
       {
-        "sku": "FP-0000000011082-ROSA-M",
+        "sku": "FP-0000000011181-ROSA-M",
         "opcaoVisual": "rosa",
         "tamanho": "M",
         "disponivel": true
       },
       {
-        "sku": "FP-0000000011082-ROSA-G",
+        "sku": "FP-0000000011198-ROSA-G",
         "opcaoVisual": "rosa",
         "tamanho": "G",
         "disponivel": true
       },
       {
-        "sku": "FP-0000000011082-ROSA-GG",
+        "sku": "FP-0000000011204-ROSA-GG",
         "opcaoVisual": "rosa",
         "tamanho": "GG",
         "disponivel": true
       },
       {
-        "sku": "FP-0000000011082-LARANJA-P",
-        "opcaoVisual": "laranja",
+        "sku": "FP-0000000011525-BRANCO-P",
+        "opcaoVisual": "branco",
         "tamanho": "P",
         "disponivel": true
       },
       {
-        "sku": "FP-0000000011082-LARANJA-M",
-        "opcaoVisual": "laranja",
+        "sku": "FP-0000000011532-BRANCO-M",
+        "opcaoVisual": "branco",
         "tamanho": "M",
         "disponivel": true
       },
       {
-        "sku": "FP-0000000011082-LARANJA-G",
-        "opcaoVisual": "laranja",
+        "sku": "FP-0000000011549-BRANCO-G",
+        "opcaoVisual": "branco",
         "tamanho": "G",
         "disponivel": true
       },
       {
-        "sku": "FP-0000000011082-LARANJA-GG",
-        "opcaoVisual": "laranja",
+        "sku": "FP-0000000011556-BRANCO-GG",
+        "opcaoVisual": "branco",
         "tamanho": "GG",
         "disponivel": true
       },
       {
-        "sku": "FP-0000000011082-VERDE-P",
-        "opcaoVisual": "verde",
+        "sku": "FP-0000000011099-LARANJA-P",
+        "opcaoVisual": "laranja",
         "tamanho": "P",
         "disponivel": true
       },
       {
-        "sku": "FP-0000000011082-VERDE-M",
-        "opcaoVisual": "verde",
+        "sku": "FP-0000000011105-LARANJA-M",
+        "opcaoVisual": "laranja",
         "tamanho": "M",
         "disponivel": true
       },
       {
-        "sku": "FP-0000000011082-VERDE-G",
-        "opcaoVisual": "verde",
+        "sku": "FP-0000000011112-LARANJA-G",
+        "opcaoVisual": "laranja",
         "tamanho": "G",
         "disponivel": true
       },
       {
-        "sku": "FP-0000000011082-VERDE-GG",
-        "opcaoVisual": "verde",
-        "tamanho": "GG",
-        "disponivel": true
-      },
-      {
-        "sku": "FP-0000000011082-BRANCO-P",
-        "opcaoVisual": "branco",
-        "tamanho": "P",
-        "disponivel": true
-      },
-      {
-        "sku": "FP-0000000011082-BRANCO-M",
-        "opcaoVisual": "branco",
-        "tamanho": "M",
-        "disponivel": true
-      },
-      {
-        "sku": "FP-0000000011082-BRANCO-G",
-        "opcaoVisual": "branco",
-        "tamanho": "G",
-        "disponivel": true
-      },
-      {
-        "sku": "FP-0000000011082-BRANCO-GG",
-        "opcaoVisual": "branco",
+        "sku": "FP-0000000011150-LARANJA-GG",
+        "opcaoVisual": "laranja",
         "tamanho": "GG",
         "disponivel": true
       }
     ]
   },
   {
-    "id": "vestido-de-poar-com-cinto",
+    "id": "vestido-de-poar-cinto",
     "codigo": "0000000007870",
-    "nome": "Vestido de Poar + Cinto",
+    "nome": "VESTIDO DE POAR",
     "linha": "Premium",
     "categoria": "Vestidos",
-    "descricao": "Vestido de poar acompanhado de cinto, disponível na cor preta.",
+    "descricao": "Vestido de poar com cinto",
     "destaque": false,
     "opcoesVisuais": [
       {
         "id": "preto",
         "cor": "Preto",
-        "imagem": "imagens/VESTIDO DE POAR + CINTO/VESTIDO DE POAR + CINTO PRETO.webp"
+        "imagem": "imagens/VESTIDO DE POAR + CINTO/VESTIDO DE POAR PRETO-w533.webp"
       }
     ],
     "variacoes": [
       {
-        "sku": "FP-0000000007870-PRETO-P-M",
+        "sku": "FP-0000000007894-PRETO-P-M",
         "opcaoVisual": "preto",
         "tamanho": "P/M",
         "disponivel": true
       },
       {
-        "sku": "FP-0000000007870-PRETO-G-GG",
+        "sku": "FP-0000000007917-PRETO-G-GG",
         "opcaoVisual": "preto",
         "tamanho": "G/GG",
         "disponivel": true
@@ -1012,283 +1096,1228 @@
     ]
   },
   {
-    "id": "vestido-eliza",
-    "codigo": "0000000011211",
-    "nome": "Vestido Eliza",
+    "id": "mide-max-wave-casaco-renda-magnolia",
+    "codigo": "0000000006477",
+    "nome": "MIDE MAX WAVE CASACO RENDA MAGNOLIA",
     "linha": "Premium",
-    "categoria": "Vestidos",
-    "descricao": "Vestido Eliza disponível em várias cores e tamanhos.",
+    "categoria": "Conjunto",
+    "descricao": "Vestido no tecido wave com casaquinho na renda magnólia",
     "destaque": false,
     "opcoesVisuais": [
       {
         "id": "rosa",
         "cor": "Rosa",
-        "imagem": "imagens/VESTIDO ELIZA/VESTIDO ELIZA ROSA.webp"
-      },
-      {
-        "id": "branco",
-        "cor": "Branco",
-        "imagem": "imagens/VESTIDO ELIZA/VESTIDO ELIZA BRANCO.webp"
+        "imagem": "imagens/MIDE MAX WAVE CASACO RENDA MAGNOLIA/MIDE MAX WAVE CASACO RENDA MAGNOLIA ROSA-w533.webp"
       },
       {
         "id": "preto",
         "cor": "Preto",
-        "imagem": "imagens/VESTIDO ELIZA/VESTIDO ELIZA PRETO.webp"
+        "imagem": "imagens/MIDE MAX WAVE CASACO RENDA MAGNOLIA/MIDE MAX WAVE CASACO RENDA MAGNOLIA PRETO-w533.webp"
+      }
+    ],
+    "variacoes": [
+      {
+        "sku": "FP-0000000006507-ROSA-M",
+        "opcaoVisual": "rosa",
+        "tamanho": "M",
+        "disponivel": true
       },
       {
-        "id": "azul",
-        "cor": "Azul",
-        "imagem": "imagens/VESTIDO ELIZA/VESTIDO ELIZA AZUL.webp"
+        "sku": "FP-0000000006514-ROSA-G",
+        "opcaoVisual": "rosa",
+        "tamanho": "G",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000006491-PRETO-G",
+        "opcaoVisual": "preto",
+        "tamanho": "G",
+        "disponivel": true
+      }
+    ]
+  },
+  {
+    "id": "vestido-eliza",
+    "codigo": "0000000011211",
+    "nome": "VESTIDO ELIZA",
+    "linha": "Premium",
+    "categoria": "Vestidos",
+    "descricao": "Vestido trabalhado longo",
+    "destaque": true,
+    "opcoesVisuais": [
+      {
+        "id": "rosa",
+        "cor": "Rosa",
+        "imagem": "imagens/VESTIDO ELIZA/VESTIDO ELIZA ROSA-w557.webp"
       },
       {
         "id": "roxo",
         "cor": "Roxo",
-        "imagem": "imagens/VESTIDO ELIZA/VESTIDO ELIZA ROXO.webp"
+        "imagem": "imagens/VESTIDO ELIZA/VESTIDO ELIZA ROXO-w492.webp"
+      },
+      {
+        "id": "branco",
+        "cor": "Branco",
+        "imagem": "imagens/VESTIDO ELIZA/VESTIDO ELIZA BRANCO-w533.webp"
+      },
+      {
+        "id": "preto",
+        "cor": "Preto",
+        "imagem": "imagens/VESTIDO ELIZA/VESTIDO ELIZA PRETO-w533.webp"
+      },
+      {
+        "id": "azul",
+        "cor": "Azul",
+        "imagem": "imagens/VESTIDO ELIZA/VESTIDO ELIZA AZUL-w533.webp"
       }
     ],
     "variacoes": [
       {
-        "sku": "FP-0000000011211-ROSA-P",
+        "sku": "FP-0000000011259-ROSA-P",
         "opcaoVisual": "rosa",
         "tamanho": "P",
         "disponivel": true
       },
       {
-        "sku": "FP-0000000011211-ROSA-M",
+        "sku": "FP-0000000011266-ROSA-M",
         "opcaoVisual": "rosa",
         "tamanho": "M",
         "disponivel": true
       },
       {
-        "sku": "FP-0000000011211-ROSA-G",
+        "sku": "FP-0000000011273-ROSA-G",
         "opcaoVisual": "rosa",
         "tamanho": "G",
         "disponivel": true
       },
       {
-        "sku": "FP-0000000011211-ROSA-GG",
-        "opcaoVisual": "rosa",
-        "tamanho": "GG",
-        "disponivel": true
-      },
-      {
-        "sku": "FP-0000000011211-BRANCO-P",
-        "opcaoVisual": "branco",
-        "tamanho": "P",
-        "disponivel": true
-      },
-      {
-        "sku": "FP-0000000011211-BRANCO-M",
-        "opcaoVisual": "branco",
-        "tamanho": "M",
-        "disponivel": true
-      },
-      {
-        "sku": "FP-0000000011211-BRANCO-G",
-        "opcaoVisual": "branco",
-        "tamanho": "G",
-        "disponivel": true
-      },
-      {
-        "sku": "FP-0000000011211-BRANCO-GG",
-        "opcaoVisual": "branco",
-        "tamanho": "GG",
-        "disponivel": true
-      },
-      {
-        "sku": "FP-0000000011211-PRETO-P",
-        "opcaoVisual": "preto",
-        "tamanho": "P",
-        "disponivel": true
-      },
-      {
-        "sku": "FP-0000000011211-PRETO-M",
-        "opcaoVisual": "preto",
-        "tamanho": "M",
-        "disponivel": true
-      },
-      {
-        "sku": "FP-0000000011211-PRETO-G",
-        "opcaoVisual": "preto",
-        "tamanho": "G",
-        "disponivel": true
-      },
-      {
-        "sku": "FP-0000000011211-PRETO-GG",
-        "opcaoVisual": "preto",
-        "tamanho": "GG",
-        "disponivel": true
-      },
-      {
-        "sku": "FP-0000000011211-AZUL-P",
-        "opcaoVisual": "azul",
-        "tamanho": "P",
-        "disponivel": true
-      },
-      {
-        "sku": "FP-0000000011211-AZUL-M",
-        "opcaoVisual": "azul",
-        "tamanho": "M",
-        "disponivel": true
-      },
-      {
-        "sku": "FP-0000000011211-AZUL-G",
-        "opcaoVisual": "azul",
-        "tamanho": "G",
-        "disponivel": true
-      },
-      {
-        "sku": "FP-0000000011211-AZUL-GG",
-        "opcaoVisual": "azul",
-        "tamanho": "GG",
-        "disponivel": true
-      },
-      {
-        "sku": "FP-0000000011211-ROXO-P",
+        "sku": "FP-0000000011228-ROXO-P",
         "opcaoVisual": "roxo",
         "tamanho": "P",
         "disponivel": true
       },
       {
-        "sku": "FP-0000000011211-ROXO-M",
+        "sku": "FP-0000000011235-ROXO-M",
         "opcaoVisual": "roxo",
         "tamanho": "M",
         "disponivel": true
       },
       {
-        "sku": "FP-0000000011211-ROXO-G",
+        "sku": "FP-0000000011242-ROXO-G",
         "opcaoVisual": "roxo",
         "tamanho": "G",
         "disponivel": true
       },
       {
-        "sku": "FP-0000000011211-ROXO-GG",
-        "opcaoVisual": "roxo",
+        "sku": "FP-0000000011341-BRANCO-P",
+        "opcaoVisual": "branco",
+        "tamanho": "P",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000011358-BRANCO-M",
+        "opcaoVisual": "branco",
+        "tamanho": "M",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000011365-BRANCO-G",
+        "opcaoVisual": "branco",
+        "tamanho": "G",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000011372-BRANCO-GG",
+        "opcaoVisual": "branco",
+        "tamanho": "GG",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000011280-PRETO-P",
+        "opcaoVisual": "preto",
+        "tamanho": "P",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000011297-PRETO-M",
+        "opcaoVisual": "preto",
+        "tamanho": "M",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000011303-PRETO-G",
+        "opcaoVisual": "preto",
+        "tamanho": "G",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000011334-PRETO-GG",
+        "opcaoVisual": "preto",
+        "tamanho": "GG",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000011396-AZUL-M",
+        "opcaoVisual": "azul",
+        "tamanho": "M",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000011402-AZUL-G",
+        "opcaoVisual": "azul",
+        "tamanho": "G",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000011419-AZUL-GG",
+        "opcaoVisual": "azul",
         "tamanho": "GG",
         "disponivel": true
       }
     ]
   },
   {
-    "id": "vestido-couro-com-blusa",
-    "codigo": "0000000010825",
-    "nome": "Vestido Couro + Blusa",
+    "id": "conjunto-couro-bella",
+    "codigo": "0000000011723",
+    "nome": "CONJUNTO COURO BELLA",
     "linha": "Premium",
-    "categoria": "Vestidos",
-    "descricao": "Vestido de couro acompanhado de blusa, disponível na cor preta.",
-    "destaque": false,
+    "categoria": "Conjunto",
+    "descricao": "Conjunto de Poliuretano",
+    "destaque": true,
     "opcoesVisuais": [
       {
         "id": "preto",
         "cor": "Preto",
-        "imagem": "imagens/VESTIDO COURO + BLUSA/VESTIDO COURO + BLUSA PRETO.webp"
+        "imagem": "imagens/CONJUNTO COURO BELLA/CONJUNTO COURO BELLA PRETO-w533.webp"
+      },
+      {
+        "id": "marrom",
+        "cor": "Marrom",
+        "imagem": "imagens/CONJUNTO COURO BELLA/CONJUNTO COURO BELLA MARROM-w533.webp"
       }
     ],
     "variacoes": [
       {
-        "sku": "FP-0000000010825-PRETO-M",
+        "sku": "FP-0000000011778-PRETO-M",
         "opcaoVisual": "preto",
         "tamanho": "M",
         "disponivel": true
       },
       {
-        "sku": "FP-0000000010825-PRETO-G",
-        "opcaoVisual": "preto",
+        "sku": "FP-0000000011730-MARROM-M",
+        "opcaoVisual": "marrom",
+        "tamanho": "M",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000011747-MARROM-G",
+        "opcaoVisual": "marrom",
         "tamanho": "G",
         "disponivel": true
       }
     ]
   },
   {
-    "id": "vestido-mide-max-flor",
-    "codigo": "0000000000369",
-    "nome": "Vestido Mide Max Flor",
+    "id": "conjunto-com-babado-vazado",
+    "codigo": "0000000011426",
+    "nome": "CONJUNTO COM BABADO VAZADO",
+    "linha": "Premium",
+    "categoria": "Conjunto",
+    "descricao": "Conjunto de Poliuretano",
+    "destaque": true,
+    "opcoesVisuais": [
+      {
+        "id": "preto",
+        "cor": "Preto",
+        "imagem": "imagens/CONJUNTO COM BABADO VAZADO/CONJUNTO COM BABADO VAZADO PRETO-w533.webp"
+      },
+      {
+        "id": "marrom",
+        "cor": "Marrom",
+        "imagem": "imagens/CONJUNTO COM BABADO VAZADO/CONJUNTO COM BABADO VAZADO MARROM-w533.webp"
+      },
+      {
+        "id": "rose",
+        "cor": "Rose",
+        "imagem": "imagens/CONJUNTO COM BABADO VAZADO/CONJUNTO COM BABADO VAZADO ROSE-w533.webp"
+      }
+    ],
+    "variacoes": [
+      {
+        "sku": "FP-0000000011464-PRETO-M",
+        "opcaoVisual": "preto",
+        "tamanho": "M",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000011471-PRETO-G",
+        "opcaoVisual": "preto",
+        "tamanho": "G",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000011488-PRETO-GG",
+        "opcaoVisual": "preto",
+        "tamanho": "GG",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000011433-MARROM-M",
+        "opcaoVisual": "marrom",
+        "tamanho": "M",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000011440-MARROM-G",
+        "opcaoVisual": "marrom",
+        "tamanho": "G",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000011457-MARROM-GG",
+        "opcaoVisual": "marrom",
+        "tamanho": "GG",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000011495-ROSE-M",
+        "opcaoVisual": "rose",
+        "tamanho": "M",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000011501-ROSE-G",
+        "opcaoVisual": "rose",
+        "tamanho": "G",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000011518-ROSE-GG",
+        "opcaoVisual": "rose",
+        "tamanho": "GG",
+        "disponivel": true
+      }
+    ]
+  },
+  {
+    "id": "conjunto-no-louis-tuwid",
+    "codigo": "0000000001724",
+    "nome": "CONJUNTO NO LOUIS TUWID",
+    "linha": "Premium",
+    "categoria": "Conjunto",
+    "descricao": "Vestido midi louis tuwid decote transpassado em ver saia acabamento plissado na barra",
+    "destaque": true,
+    "opcoesVisuais": [
+      {
+        "id": "terra-cota",
+        "cor": "Terra cota",
+        "imagem": "imagens/CONJUNTO NO LOUIS TUWID/CONJUNTO NO LOUIS TUWID TERRA COTA-w533.webp"
+      },
+      {
+        "id": "azul-bebe",
+        "cor": "Azul Bebe",
+        "imagem": "imagens/CONJUNTO NO LOUIS TUWID/CONJUNTO NO LOUIS TUWID AZUL BEBE-w507.webp"
+      },
+      {
+        "id": "bege",
+        "cor": "Bege",
+        "imagem": "imagens/CONJUNTO NO LOUIS TUWID/CONJUNTO NO LOUIS TUWID BEGE-w500.webp"
+      },
+      {
+        "id": "verde-exercito",
+        "cor": "Verde Exercito",
+        "imagem": "imagens/CONJUNTO NO LOUIS TUWID/CONJUNTO NO LOUIS TUWID VERDE EXERCITO-w533.webp"
+      },
+      {
+        "id": "marrom",
+        "cor": "Marrom",
+        "imagem": "imagens/CONJUNTO NO LOUIS TUWID/CONJUNTO NO LOUIS TUWID MARROM-w533.webp"
+      },
+      {
+        "id": "marsala",
+        "cor": "Marsala",
+        "imagem": "imagens/CONJUNTO NO LOUIS TUWID/CONJUNTO NO LOUIS TUWID MARSALA-w494.webp"
+      }
+    ],
+    "variacoes": [
+      {
+        "sku": "FP-0000000002110-TERRA-COTA-G",
+        "opcaoVisual": "terra-cota",
+        "tamanho": "G",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000002127-TERRA-COTA-GG",
+        "opcaoVisual": "terra-cota",
+        "tamanho": "GG",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000002035-AZUL-BEBE-G",
+        "opcaoVisual": "azul-bebe",
+        "tamanho": "G",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000002042-AZUL-BEBE-GG",
+        "opcaoVisual": "azul-bebe",
+        "tamanho": "GG",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000001915-BEGE-G",
+        "opcaoVisual": "bege",
+        "tamanho": "G",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000001922-BEGE-GG",
+        "opcaoVisual": "bege",
+        "tamanho": "GG",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000001878-VERDE-EXERCITO-G",
+        "opcaoVisual": "verde-exercito",
+        "tamanho": "G",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000001885-VERDE-EXERCITO-GG",
+        "opcaoVisual": "verde-exercito",
+        "tamanho": "GG",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000001960-MARROM-GG",
+        "opcaoVisual": "marrom",
+        "tamanho": "GG",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000001991-MARSALA-G",
+        "opcaoVisual": "marsala",
+        "tamanho": "G",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000002004-MARSALA-GG",
+        "opcaoVisual": "marsala",
+        "tamanho": "GG",
+        "disponivel": true
+      }
+    ]
+  },
+  {
+    "id": "vestido-flor-do-campo",
+    "codigo": "0000000010351",
+    "nome": "VESTIDO FLOR DO CAMPO",
     "linha": "Premium",
     "categoria": "Vestidos",
-    "descricao": "Vestido Mide Max Flor disponível nas cores nude e pistache.",
+    "descricao": "Vestido de tamanho único com camisetas variadas de tamanho",
     "destaque": false,
     "opcoesVisuais": [
       {
-        "id": "pistache",
-        "cor": "Pistache",
-        "imagem": "imagens/VESTIDO  MIDE MAX FLOR/VESTIDO  MIDE MAX FLOR PISTACHE.webp"
+        "id": "verde",
+        "cor": "Verde",
+        "imagem": "imagens/VESTIDO FLOR DO CAMPO/VESTIDO FLOR DO CAMPO VERDE-w533.webp"
       },
       {
-        "id": "nude",
-        "cor": "Nude",
-        "imagem": "imagens/VESTIDO  MIDE MAX FLOR/VESTIDO  MIDE MAX FLOR NUDE.webp"
+        "id": "rosa",
+        "cor": "Rosa",
+        "imagem": "imagens/VESTIDO FLOR DO CAMPO/VESTIDO FLOR DO CAMPO ROSA-w532.webp"
       }
     ],
     "variacoes": [
       {
-        "sku": "FP-0000000000369-PISTACHE-M",
-        "opcaoVisual": "pistache",
+        "sku": "FP-0000000010382-VERDE-UNICO",
+        "opcaoVisual": "verde",
+        "tamanho": "Único",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000010412-ROSA-UNICO",
+        "opcaoVisual": "rosa",
+        "tamanho": "Único",
+        "disponivel": true
+      }
+    ]
+  },
+  {
+    "id": "vestido-florata",
+    "codigo": "0000000009805",
+    "nome": "VESTIDO FLORATA",
+    "linha": "Premium",
+    "categoria": "Vestidos",
+    "descricao": "Vestido com babado e cinto.",
+    "destaque": true,
+    "opcoesVisuais": [
+      {
+        "id": "preto",
+        "cor": "Preto",
+        "imagem": "imagens/VESTIDO FLORATA/VESTIDO FLORATA PRETO-w533.webp"
+      },
+      {
+        "id": "verde",
+        "cor": "Verde",
+        "imagem": "imagens/VESTIDO FLORATA/VESTIDO FLORATA VERDE-w533.webp"
+      },
+      {
+        "id": "rosa",
+        "cor": "Rosa",
+        "imagem": "imagens/VESTIDO FLORATA/VESTIDO FLORATA ROSA-w533.webp"
+      }
+    ],
+    "variacoes": [
+      {
+        "sku": "FP-0000000009874-PRETO-P",
+        "opcaoVisual": "preto",
+        "tamanho": "P",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000009898-PRETO-M",
+        "opcaoVisual": "preto",
         "tamanho": "M",
         "disponivel": true
       },
       {
-        "sku": "FP-0000000000369-PISTACHE-G",
-        "opcaoVisual": "pistache",
+        "sku": "FP-0000000009881-PRETO-G",
+        "opcaoVisual": "preto",
         "tamanho": "G",
         "disponivel": true
       },
       {
-        "sku": "FP-0000000000369-NUDE-M",
-        "opcaoVisual": "nude",
+        "sku": "FP-0000000009843-VERDE-P",
+        "opcaoVisual": "verde",
+        "tamanho": "P",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000009867-VERDE-M",
+        "opcaoVisual": "verde",
         "tamanho": "M",
         "disponivel": true
       },
       {
-        "sku": "FP-0000000000369-NUDE-G",
-        "opcaoVisual": "nude",
+        "sku": "FP-0000000009850-VERDE-G",
+        "opcaoVisual": "verde",
+        "tamanho": "G",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000009812-ROSA-P",
+        "opcaoVisual": "rosa",
+        "tamanho": "P",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000009836-ROSA-M",
+        "opcaoVisual": "rosa",
+        "tamanho": "M",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000009829-ROSA-G",
+        "opcaoVisual": "rosa",
         "tamanho": "G",
         "disponivel": true
       }
     ]
   },
   {
-    "id": "vestido-mide-max-gola",
-    "codigo": "0000000000451",
-    "nome": "Vestido Mide Max Gola",
+    "id": "conjunto-arrastao",
+    "codigo": "0000000009546",
+    "nome": "CONJUNTO NA RENDA ARRASTÃO COM BLUSA DE TULE",
     "linha": "Premium",
-    "categoria": "Vestidos",
-    "descricao": "Vestido Mide Max com gola, disponível nas cores branca e pistache.",
-    "destaque": false,
+    "categoria": "Conjunto",
+    "descricao": "Conjunto; Blusa, saia, cinto e body",
+    "destaque": true,
     "opcoesVisuais": [
       {
         "id": "branco",
         "cor": "Branco",
-        "imagem": "imagens/VESTIDO MIDE MAX GOLA/VESTIDO MIDE MAX GOLA BRANCO.webp"
+        "imagem": "imagens/CONJUNTO NA RENDA ARRASTAO COM BLUSA DE TULE/CONJUNTO NA RENDA ARRASTAO COM BLUSA DE TULE BRANCO-w533.webp"
       },
       {
-        "id": "pistache",
-        "cor": "Pistache",
-        "imagem": "imagens/VESTIDO MIDE MAX GOLA/VESTIDO MIDE MAX GOLA PISTACHE.webp"
+        "id": "verde",
+        "cor": "Verde",
+        "imagem": "imagens/CONJUNTO NA RENDA ARRASTAO COM BLUSA DE TULE/CONJUNTO NA RENDA ARRASTAO COM BLUSA DE TULE VERDE-w533.webp"
+      },
+      {
+        "id": "rosa",
+        "cor": "Rosa",
+        "imagem": "imagens/CONJUNTO NA RENDA ARRASTAO COM BLUSA DE TULE/CONJUNTO NA RENDA ARRASTAO COM BLUSA DE TULE ROSA-w533.webp"
+      },
+      {
+        "id": "preto",
+        "cor": "Preto",
+        "imagem": "imagens/CONJUNTO NA RENDA ARRASTAO COM BLUSA DE TULE/CONJUNTO NA RENDA ARRASTAO COM BLUSA DE TULE PRETO-w533.webp"
       }
     ],
     "variacoes": [
       {
-        "sku": "FP-0000000000451-BRANCO-M",
+        "sku": "FP-0000000009737-BRANCO-P",
+        "opcaoVisual": "branco",
+        "tamanho": "P",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000009584-BRANCO-M",
         "opcaoVisual": "branco",
         "tamanho": "M",
         "disponivel": true
       },
       {
-        "sku": "FP-0000000000451-BRANCO-G",
+        "sku": "FP-0000000009683-BRANCO-G",
         "opcaoVisual": "branco",
         "tamanho": "G",
         "disponivel": true
       },
       {
-        "sku": "FP-0000000000451-PISTACHE-M",
-        "opcaoVisual": "pistache",
+        "sku": "FP-0000000009706-VERDE-P",
+        "opcaoVisual": "verde",
+        "tamanho": "P",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000009553-VERDE-M",
+        "opcaoVisual": "verde",
         "tamanho": "M",
         "disponivel": true
       },
       {
-        "sku": "FP-0000000000451-PISTACHE-G",
-        "opcaoVisual": "pistache",
+        "sku": "FP-0000000009652-VERDE-G",
+        "opcaoVisual": "verde",
         "tamanho": "G",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000009713-ROSA-P",
+        "opcaoVisual": "rosa",
+        "tamanho": "P",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000009560-ROSA-M",
+        "opcaoVisual": "rosa",
+        "tamanho": "M",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000009669-ROSA-G",
+        "opcaoVisual": "rosa",
+        "tamanho": "G",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000009720-PRETO-P",
+        "opcaoVisual": "preto",
+        "tamanho": "P",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000009577-PRETO-M",
+        "opcaoVisual": "preto",
+        "tamanho": "M",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000009676-PRETO-G",
+        "opcaoVisual": "preto",
+        "tamanho": "G",
+        "disponivel": true
+      }
+    ]
+  },
+  {
+    "id": "conjunto-3-pecas-alf-sensorial-longa",
+    "codigo": "0000000002493",
+    "nome": "CONJUNTO 3 PEÇAS ALFAIATARIA SENSORIAL LONGA",
+    "linha": "Premium",
+    "categoria": "Conjunto",
+    "descricao": "Conjunto com saia plissada e camisa com manga bordada no punho",
+    "destaque": false,
+    "opcoesVisuais": [
+      {
+        "id": "amarelo",
+        "cor": "Amarelo",
+        "imagem": "imagens/CONJUNTO 3 PECAS ALF. SENSORIAL LONGA/CONJUNTO 3 PECAS ALFAIATARIA SENSORIAL LONGA AMARELO-w533.webp"
+      }
+    ],
+    "variacoes": [
+      {
+        "sku": "FP-0000000002516-AMARELO-P",
+        "opcaoVisual": "amarelo",
+        "tamanho": "P",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000002578-AMARELO-G",
+        "opcaoVisual": "amarelo",
+        "tamanho": "G",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000002608-AMARELO-GG",
+        "opcaoVisual": "amarelo",
+        "tamanho": "GG",
+        "disponivel": true
+      }
+    ]
+  },
+  {
+    "id": "vestido-flor-de-pequi",
+    "codigo": "0000000001182",
+    "nome": "VESTIDO FLOR DE PEQUI",
+    "linha": "Premium",
+    "categoria": "Vestidos",
+    "descricao": "Vestido Lese Rechilieu com aplicação flor -\nMidi Max prega macho com lastex nas costas",
+    "destaque": false,
+    "opcoesVisuais": [
+      {
+        "id": "verde",
+        "cor": "Verde",
+        "imagem": "imagens/VESTIDO FLOR DE PEQUI/VESTIDO FLOR DE PEQUI VERDE-w361.webp"
+      },
+      {
+        "id": "amarelo",
+        "cor": "Amarelo",
+        "imagem": "imagens/VESTIDO FLOR DE PEQUI/VESTIDO FLOR DE PEQUI AMARELO-w306.webp"
+      }
+    ],
+    "variacoes": [
+      {
+        "sku": "FP-0000000005876-VERDE-G1",
+        "opcaoVisual": "verde",
+        "tamanho": "G1",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000005852-AMARELO-G1",
+        "opcaoVisual": "amarelo",
+        "tamanho": "G1",
+        "disponivel": true
+      }
+    ]
+  },
+  {
+    "id": "vestido-rustico-elegante",
+    "codigo": "0000000009362",
+    "nome": "VESTIDO RÚSTICO ELEGANTE",
+    "linha": "Premium",
+    "categoria": "Vestidos",
+    "descricao": "Vestido no musseline xadrez",
+    "destaque": true,
+    "opcoesVisuais": [
+      {
+        "id": "marrom",
+        "cor": "Marrom",
+        "imagem": "imagens/VESTIDO RUSTICO ELEGANTE/VESTIDO RUSTICO ELEGANTE MARROM-w533.webp"
+      },
+      {
+        "id": "laranja",
+        "cor": "Laranja",
+        "imagem": "imagens/VESTIDO RUSTICO ELEGANTE/VESTIDO RUSTICO ELEGANTE LARANJA-w533.webp"
+      }
+    ],
+    "variacoes": [
+      {
+        "sku": "FP-0000000009379-MARROM-UNICO",
+        "opcaoVisual": "marrom",
+        "tamanho": "M ao GG",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000009386-LARANJA-UNICO",
+        "opcaoVisual": "laranja",
+        "tamanho": "M ao GG",
+        "disponivel": true
+      }
+    ]
+  },
+  {
+    "id": "charmise-florido-com-cinto",
+    "codigo": "0000000007702",
+    "nome": "CHARMISE FLORIDO COM CINTO",
+    "linha": "Premium",
+    "categoria": "Vestidos",
+    "descricao": "Charmise floral com botões funcionais",
+    "destaque": true,
+    "opcoesVisuais": [
+      {
+        "id": "rosa",
+        "cor": "Rosa",
+        "imagem": "imagens/CHARMISE FLORIDO COM CINTO/CHARMISE FLORIDO COM CINTO ROSA-w533.webp"
+      },
+      {
+        "id": "azul",
+        "cor": "Azul",
+        "imagem": "imagens/CHARMISE FLORIDO COM CINTO/CHARMISE FLORIDO COM CINTO AZUL-w533.webp"
+      },
+      {
+        "id": "amarelo",
+        "cor": "Amarelo",
+        "imagem": "imagens/CHARMISE FLORIDO COM CINTO/CHARMISE FLORIDO COM CINTO AMARELO-w533.webp"
+      }
+    ],
+    "variacoes": [
+      {
+        "sku": "FP-0000000007726-ROSA-M",
+        "opcaoVisual": "rosa",
+        "tamanho": "M",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000007719-ROSA-G",
+        "opcaoVisual": "rosa",
+        "tamanho": "G",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000007740-ROSA-GG",
+        "opcaoVisual": "rosa",
+        "tamanho": "GG",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000007733-ROSA-G2",
+        "opcaoVisual": "rosa",
+        "tamanho": "G2",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000007788-AZUL-GG",
+        "opcaoVisual": "azul",
+        "tamanho": "GG",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000007771-AZUL-G2",
+        "opcaoVisual": "azul",
+        "tamanho": "G2",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000007849-AMARELO-M",
+        "opcaoVisual": "amarelo",
+        "tamanho": "M",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000007832-AMARELO-G",
+        "opcaoVisual": "amarelo",
+        "tamanho": "G",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000007863-AMARELO-GG",
+        "opcaoVisual": "amarelo",
+        "tamanho": "GG",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000007856-AMARELO-G2",
+        "opcaoVisual": "amarelo",
+        "tamanho": "G2",
+        "disponivel": true
+      }
+    ]
+  },
+  {
+    "id": "jardineira-realeza",
+    "codigo": "0000000008518",
+    "nome": "JARDINEIRA REALEZA",
+    "linha": "Premium",
+    "categoria": "Vestidos",
+    "descricao": "Vestido realeza",
+    "destaque": false,
+    "opcoesVisuais": [
+      {
+        "id": "azul",
+        "cor": "Azul",
+        "imagem": "imagens/JARDINEIRA REALEZA/JARDINEIRA REALEZA AZUL-w533.webp"
+      },
+      {
+        "id": "fucsia",
+        "cor": "Fucsia",
+        "imagem": "imagens/JARDINEIRA REALEZA/JARDINEIRA REALEZA FUCSIA-w533.webp"
+      },
+      {
+        "id": "salmao",
+        "cor": "SALMÃO",
+        "imagem": "imagens/JARDINEIRA REALEZA/JARDINEIRA REALEZA SALMAO-w533.webp"
+      }
+    ],
+    "variacoes": [
+      {
+        "sku": "FP-0000000008570-AZUL-M",
+        "opcaoVisual": "azul",
+        "tamanho": "M",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000008631-AZUL-GG",
+        "opcaoVisual": "azul",
+        "tamanho": "GG",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000008525-FUCSIA-P",
+        "opcaoVisual": "fucsia",
+        "tamanho": "P",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000008556-FUCSIA-M",
+        "opcaoVisual": "fucsia",
+        "tamanho": "M",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000008587-FUCSIA-G",
+        "opcaoVisual": "fucsia",
+        "tamanho": "G",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000008617-FUCSIA-GG",
+        "opcaoVisual": "fucsia",
+        "tamanho": "GG",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000008532-SALMAO-P",
+        "opcaoVisual": "salmao",
+        "tamanho": "P",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000008563-SALMAO-M",
+        "opcaoVisual": "salmao",
+        "tamanho": "M",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000008594-SALMAO-G",
+        "opcaoVisual": "salmao",
+        "tamanho": "G",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000008624-SALMAO-GG",
+        "opcaoVisual": "salmao",
+        "tamanho": "GG",
+        "disponivel": true
+      }
+    ]
+  },
+  {
+    "id": "conjunto-3-pecas-alfaiataria-sensorial-manga-curta",
+    "codigo": "0000000006125",
+    "nome": "CONJUNTO 3 PEÇAS ALFAIATARIA SENSORIAL MANGA CURTA",
+    "linha": "Premium",
+    "categoria": "Conjunto",
+    "descricao": "Conjunto saia plissada e colete, com blusa laço, manga curta.",
+    "destaque": false,
+    "opcoesVisuais": [
+      {
+        "id": "marrom",
+        "cor": "Marrom",
+        "imagem": "imagens/CONJUNTO 3 PECAS ALFAIATARIA SENSORIAL MANGA CURTA/CONJUNTO 3 PECAS ALFAIATARIA SENSORIAL MANGA CURTA MARROM-w521.webp"
+      },
+      {
+        "id": "verde",
+        "cor": "Verde",
+        "imagem": "imagens/CONJUNTO 3 PECAS ALFAIATARIA SENSORIAL MANGA CURTA/CONJUNTO 3 PECAS ALFAIATARIA SENSORIAL MANGA CURTA VERDE-w533.webp"
+      }
+    ],
+    "variacoes": [
+      {
+        "sku": "FP-0000000006149-MARROM-G",
+        "opcaoVisual": "marrom",
+        "tamanho": "G",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000006156-MARROM-GG",
+        "opcaoVisual": "marrom",
+        "tamanho": "GG",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000006163-MARROM-G1",
+        "opcaoVisual": "marrom",
+        "tamanho": "G1",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000006217-VERDE-M",
+        "opcaoVisual": "verde",
+        "tamanho": "M",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000006224-VERDE-G",
+        "opcaoVisual": "verde",
+        "tamanho": "G",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000006231-VERDE-GG",
+        "opcaoVisual": "verde",
+        "tamanho": "GG",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000006248-VERDE-G1",
+        "opcaoVisual": "verde",
+        "tamanho": "G1",
+        "disponivel": true
+      }
+    ]
+  },
+  {
+    "id": "conjunto-realeza",
+    "codigo": "0000000009904",
+    "nome": "CONJUNTO REALEZA",
+    "linha": "Premium",
+    "categoria": "Conjunto",
+    "descricao": "Conjunto; Blusa, saia e cinto",
+    "destaque": true,
+    "opcoesVisuais": [
+      {
+        "id": "vermelho",
+        "cor": "Vermelho",
+        "imagem": "imagens/CONJUNTO REALEZA/CONJUNTO REALEZA VERMELHO-w533.webp"
+      },
+      {
+        "id": "preto",
+        "cor": "Preto",
+        "imagem": "imagens/CONJUNTO REALEZA/CONJUNTO REALEZA PRETO-w533.webp"
+      },
+      {
+        "id": "marrom",
+        "cor": "Marrom",
+        "imagem": "imagens/CONJUNTO REALEZA/CONJUNTO REALEZA MARROM-w533.webp"
+      },
+      {
+        "id": "terra-cota",
+        "cor": "Terra cota",
+        "imagem": "imagens/CONJUNTO REALEZA/CONJUNTO REALEZA TERRA COTA-w533.webp"
+      }
+    ],
+    "variacoes": [
+      {
+        "sku": "FP-0000000009942-VERMELHO-M",
+        "opcaoVisual": "vermelho",
+        "tamanho": "M",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000010290-VERMELHO-G",
+        "opcaoVisual": "vermelho",
+        "tamanho": "G",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000010337-VERMELHO-GG",
+        "opcaoVisual": "vermelho",
+        "tamanho": "GG",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000009935-PRETO-M",
+        "opcaoVisual": "preto",
+        "tamanho": "M",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000010320-PRETO-G",
+        "opcaoVisual": "preto",
+        "tamanho": "G",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000010283-PRETO-GG",
+        "opcaoVisual": "preto",
+        "tamanho": "GG",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000009928-MARROM-M",
+        "opcaoVisual": "marrom",
+        "tamanho": "M",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000010313-MARROM-G",
+        "opcaoVisual": "marrom",
+        "tamanho": "G",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000010276-MARROM-GG",
+        "opcaoVisual": "marrom",
+        "tamanho": "GG",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000009911-TERRA-COTA-M",
+        "opcaoVisual": "terra-cota",
+        "tamanho": "M",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000010269-TERRA-COTA-G",
+        "opcaoVisual": "terra-cota",
+        "tamanho": "G",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000010306-TERRA-COTA-GG",
+        "opcaoVisual": "terra-cota",
+        "tamanho": "GG",
+        "disponivel": true
+      }
+    ]
+  },
+  {
+    "id": "vestido-renda-magnolia-ap-flor",
+    "codigo": "0000000008051",
+    "nome": "VESTIDO RENDA MAGNÓLIA AP FLOR",
+    "linha": "Premium",
+    "categoria": "Vestidos",
+    "descricao": "Vestido feito na renda magnólia com uma flor bordada",
+    "destaque": true,
+    "opcoesVisuais": [
+      {
+        "id": "marsala",
+        "cor": "Marsala",
+        "imagem": "imagens/VESTIDO RENDA MAGNOLIA AP FLOR/VESTIDO RENDA MAGNOLIA AP FLOR MARSALA-w533.webp"
+      },
+      {
+        "id": "azul",
+        "cor": "Azul",
+        "imagem": "imagens/VESTIDO RENDA MAGNOLIA AP FLOR/VESTIDO RENDA MAGNOLIA AP FLOR AZUL-w533.webp"
+      },
+      {
+        "id": "lilas",
+        "cor": "Lilas",
+        "imagem": "imagens/VESTIDO RENDA MAGNOLIA AP FLOR/VESTIDO RENDA MAGNOLIA AP FLOR LILAS-w533.webp"
+      },
+      {
+        "id": "marrom",
+        "cor": "Marrom",
+        "imagem": "imagens/VESTIDO RENDA MAGNOLIA AP FLOR/VESTIDO RENDA MAGNOLIA AP FLOR MARROM-w533.webp"
+      },
+      {
+        "id": "amarelo",
+        "cor": "Amarelo",
+        "imagem": "imagens/VESTIDO RENDA MAGNOLIA AP FLOR/VESTIDO RENDA MAGNOLIA AP FLOR AMARELO-w533.webp"
+      }
+    ],
+    "variacoes": [
+      {
+        "sku": "FP-0000000008129-MARSALA-GG",
+        "opcaoVisual": "marsala",
+        "tamanho": "GG",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000008082-MARSALA-EXT",
+        "opcaoVisual": "marsala",
+        "tamanho": "EXG",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000008181-AZUL-M",
+        "opcaoVisual": "azul",
+        "tamanho": "M",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000008143-AZUL-G",
+        "opcaoVisual": "azul",
+        "tamanho": "G",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000008105-AZUL-GG",
+        "opcaoVisual": "azul",
+        "tamanho": "GG",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000008068-AZUL-EXG",
+        "opcaoVisual": "azul",
+        "tamanho": "EXG",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000008198-LILAS-M",
+        "opcaoVisual": "lilas",
+        "tamanho": "M",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000008150-LILAS-G",
+        "opcaoVisual": "lilas",
+        "tamanho": "G",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000008112-LILAS-GG",
+        "opcaoVisual": "lilas",
+        "tamanho": "GG",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000008075-LILAS-EXG",
+        "opcaoVisual": "lilas",
+        "tamanho": "EXG",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000008211-MARROM-M",
+        "opcaoVisual": "marrom",
+        "tamanho": "M",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000008136-MARROM-GG",
+        "opcaoVisual": "marrom",
+        "tamanho": "GG",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000008099-MARROM-EXG",
+        "opcaoVisual": "marrom",
+        "tamanho": "EXG",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000008372-AMARELO-M",
+        "opcaoVisual": "amarelo",
+        "tamanho": "M",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000008365-AMARELO-G",
+        "opcaoVisual": "amarelo",
+        "tamanho": "G",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000008358-AMARELO-GG",
+        "opcaoVisual": "amarelo",
+        "tamanho": "GG",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000008341-AMARELO-EXG",
+        "opcaoVisual": "amarelo",
+        "tamanho": "EXG",
         "disponivel": true
       }
     ]

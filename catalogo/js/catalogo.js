@@ -6,7 +6,6 @@
 
 const CHAVE_CARRINHO = "florDePequiCarrinho";
 const CHAVE_CLIENTE = "florDePequiCliente";
-//const CHAVE_PEDIDO_PENDENTE = "florDePequiPedidoPendente";
 const CHAVE_VENDEDORA_ORIGEM = "florDePequiVendedoraOrigem";
 
 const VENDEDORAS_VALIDAS = Object.freeze({
@@ -29,6 +28,7 @@ const TEMPO_ESPERA_BUSCA = 180;
 const LIMITE_VARIACOES_EM_BOTOES = 4;
 const QUANTIDADE_IMAGENS_EAGER = 2;
 const POSICAO_IMAGEM_PRIORITARIA = 1;
+const PEDIDO_MINIMO_REVENDA = 6;
 
 /*
  * Convenção criada pelo gestor na Fase 4A.
@@ -65,7 +65,7 @@ const SIZES_IMAGEM_CARRINHO =
 let produtosDoCatalogo = [];
 let produtosFiltrados = [];
 let quantidadeRenderizada = 0;
-
+const cacheCardsProdutos = new Map();
 let tempoNotificacao = null;
 let tempoBusca = null;
 
@@ -113,7 +113,6 @@ window.addEventListener("storage", function (evento) {
 
 function iniciarAplicacao() {
     configurarVendedoraOrigem();
-    //verificarRetornoDoWhatsapp();
     atualizarContadoresCarrinho();
 
     const paginaAtual = obterPaginaAtual();
@@ -366,6 +365,8 @@ function iniciarCatalogo() {
                     );
                 });
 
+            cacheCardsProdutos.clear();
+
             preencherLinhas(
                 produtosDoCatalogo
             );
@@ -385,9 +386,8 @@ function iniciarCatalogo() {
             }
 
             mostrarErroCatalogo(
-                "Não foi possível carregar o catálogo. " +
-                "Abra o projeto usando um servidor local, como o Live Server " +
-                "ou o comando python -m http.server 5500."
+                "Não foi possível carregar os produtos neste momento. " +
+                "Verifique sua conexão e tente atualizar a página."
             );
         });
 }
@@ -1025,7 +1025,7 @@ function renderizarProximoLote() {
         i += 1
     ) {
         fragmento.appendChild(
-            criarCardProduto(
+            obterOuCriarCardProduto(
                 produtosFiltrados[i],
                 i + 1
             )
@@ -1689,6 +1689,65 @@ function configurarFallbackImagem(
 /* ==========================================================================
    Card do produto
    ========================================================================== */
+
+function obterOuCriarCardProduto(
+    produto,
+    posicao
+) {
+    const chave =
+        textoSeguro(
+            produto.id
+        ).trim();
+
+    let card =
+        cacheCardsProdutos.get(
+            chave
+        );
+
+    if (!card) {
+        card =
+            criarCardProduto(
+                produto,
+                posicao
+            );
+
+        cacheCardsProdutos.set(
+            chave,
+            card
+        );
+
+        return card;
+    }
+
+    card.setAttribute(
+        "data-posicao",
+        String(posicao)
+    );
+
+    const imagem =
+        card.querySelector(
+            ".produto-imagem img"
+        );
+
+    if (imagem) {
+        const politicaImagem =
+            obterPoliticaCarregamentoImagemCard(
+                posicao
+            );
+
+        imagem.setAttribute(
+            "loading",
+            politicaImagem.loading
+        );
+
+        imagem.setAttribute(
+            "fetchpriority",
+            politicaImagem.fetchpriority
+        );
+    }
+
+    return card;
+}
 
 function criarCardProduto(
     produto,
@@ -2364,6 +2423,44 @@ function adicionarAoCarrinho(novoItem) {
     );
 }
 
+function itemCarrinhoEhValido(item) {
+    if (
+        !item ||
+        typeof item !== "object" ||
+        Array.isArray(item)
+    ) {
+        return false;
+    }
+
+    const identificador =
+        textoSeguro(
+            item.sku ||
+            item.codigo ||
+            item.id
+        ).trim();
+
+    const nome =
+        textoSeguro(
+            item.nome
+        ).trim();
+
+    const cor =
+        textoSeguro(
+            item.cor
+        ).trim();
+
+    const tamanho =
+        textoSeguro(
+            item.tamanho
+        ).trim();
+
+    return Boolean(
+        identificador &&
+        nome &&
+        cor &&
+        tamanho
+    );
+}
 
 function obterCarrinho() {
     const conteudoSalvo =
@@ -2382,9 +2479,63 @@ function obterCarrinho() {
                 conteudoSalvo
             );
 
-        return Array.isArray(carrinho)
-            ? carrinho
-            : [];
+        if (!Array.isArray(carrinho)) {
+            removerArmazenamento(
+                "local",
+                CHAVE_CARRINHO
+            );
+
+            return [];
+        }
+
+        const carrinhoValido = [];
+        let precisaCorrigir = false;
+
+        carrinho.forEach(function (item) {
+            if (
+                !itemCarrinhoEhValido(
+                    item
+                )
+            ) {
+                precisaCorrigir = true;
+                return;
+            }
+
+            const quantidadeNormalizada =
+                limitarQuantidade(
+                    item.quantidade
+                );
+
+            if (
+                item.quantidade !==
+                quantidadeNormalizada
+            ) {
+                item = Object.assign(
+                    {},
+                    item,
+                    {
+                        quantidade:
+                            quantidadeNormalizada
+                    }
+                );
+
+                precisaCorrigir = true;
+            }
+
+            carrinhoValido.push(item);
+        });
+
+        /*
+         * Mantém no armazenamento somente registros
+         * estruturalmente utilizáveis pelo catálogo.
+         */
+        if (precisaCorrigir) {
+            salvarCarrinho(
+                carrinhoValido
+            );
+        }
+
+        return carrinhoValido;
     } catch (erro) {
         if (
             window.console &&
@@ -2396,6 +2547,11 @@ function obterCarrinho() {
                 erro
             );
         }
+
+        removerArmazenamento(
+            "local",
+            CHAVE_CARRINHO
+        );
 
         return [];
     }
@@ -2501,6 +2657,19 @@ function carregarDadosCliente() {
         const dados =
             JSON.parse(dadosSalvos);
 
+        if (
+            !dados ||
+            typeof dados !== "object" ||
+            Array.isArray(dados)
+        ) {
+            removerArmazenamento(
+                "local",
+                CHAVE_CLIENTE
+            );
+
+            return;
+        }
+
         definirValorCampo(
             "nome-cliente",
             dados.nome || ""
@@ -2526,6 +2695,11 @@ function carregarDadosCliente() {
                 erro
             );
         }
+
+        removerArmazenamento(
+            "local",
+            CHAVE_CLIENTE
+        );
     }
 }
 
@@ -2572,6 +2746,59 @@ function obterDadosCliente() {
                 ? campoCidade.value.trim()
                 : ""
     };
+}
+
+function validarDadosClienteParaEnvio(
+    cliente
+) {
+    const validacoes = [
+        {
+            propriedade: "nome",
+            campo: "nome-cliente",
+            mensagem:
+                "Informe seu nome antes de enviar o pedido."
+        },
+        {
+            propriedade: "cidade",
+            campo: "cidade-cliente",
+            mensagem:
+                "Informe sua cidade e estado antes de enviar o pedido."
+        }
+    ];
+
+    for (
+        const validacao
+        of validacoes
+    ) {
+        const valor =
+            textoSeguro(
+                cliente[
+                validacao.propriedade
+                ]
+            ).trim();
+
+        if (valor) {
+            continue;
+        }
+
+        const campo =
+            document.getElementById(
+                validacao.campo
+            );
+
+        if (campo) {
+            campo.focus();
+        }
+
+        mostrarNotificacao(
+            validacao.mensagem,
+            true
+        );
+
+        return false;
+    }
+
+    return true;
 }
 
 
@@ -2981,6 +3208,79 @@ function limparCarrinho() {
     );
 }
 
+function atualizarAvisoMinimoRevenda(
+    totalItens
+) {
+    const aviso =
+        document.getElementById(
+            "aviso-minimo-revenda"
+        );
+
+    if (!aviso) {
+        return;
+    }
+
+    aviso.classList.remove(
+        "aviso-minimo-revenda-vazio",
+        "aviso-minimo-revenda-abaixo",
+        "aviso-minimo-revenda-atingido"
+    );
+
+    if (totalItens === 0) {
+        aviso.classList.add(
+            "aviso-minimo-revenda-vazio"
+        );
+
+        aviso.textContent =
+            "Pedido mínimo para revenda: " +
+            PEDIDO_MINIMO_REVENDA +
+            " peças. Adicione produtos para montar sua solicitação.";
+
+        return;
+    }
+
+    if (
+        totalItens <
+        PEDIDO_MINIMO_REVENDA
+    ) {
+        const quantidadeFaltante =
+            PEDIDO_MINIMO_REVENDA -
+            totalItens;
+
+        const textoFaltante =
+            quantidadeFaltante === 1
+                ? "Falta 1 peça"
+                : "Faltam " +
+                quantidadeFaltante +
+                " peças";
+
+        aviso.classList.add(
+            "aviso-minimo-revenda-abaixo"
+        );
+
+        aviso.textContent =
+            "Pedido mínimo para revenda: " +
+            PEDIDO_MINIMO_REVENDA +
+            " peças. " +
+            textoFaltante +
+            " para atingir o mínimo. " +
+            "Solicitações menores, inclusive complementos de pedido, " +
+            "podem ser enviadas normalmente para atendimento.";
+
+        return;
+    }
+
+    aviso.classList.add(
+        "aviso-minimo-revenda-atingido"
+    );
+
+    aviso.textContent =
+        "Pedido dentro do mínimo para revenda. " +
+        "O mínimo de " +
+        PEDIDO_MINIMO_REVENDA +
+        " peças foi atingido.";
+}
+
 
 function atualizarResumoCarrinho(carrinho) {
     const totalItens =
@@ -3006,22 +3306,9 @@ function atualizarResumoCarrinho(carrinho) {
             totalItens;
     }
 
-    /*
-     * Compatibilidade com uma versão antiga do carrinho.html.
-     */
-    const elementoTotalPedido =
-        document.getElementById(
-            "total-pedido"
-        );
-
-    if (
-        elementoTotalPedido &&
-        elementoTotalPedido.parentNode
-    ) {
-        elementoTotalPedido
-            .parentNode
-            .hidden = true;
-    }
+    atualizarAvisoMinimoRevenda(
+        totalItens
+    );
 }
 
 
@@ -3038,25 +3325,18 @@ function finalizarPedido() {
             "Adicione produtos antes de finalizar.",
             true
         );
+
         return;
     }
 
     const cliente =
         obterDadosCliente();
 
-    if (!cliente.nome) {
-        const campoNome =
-            document.getElementById(
-                "nome-cliente"
-            );
-
-        if (campoNome) {
-            campoNome.focus();
-        }
-
-        mostrarNotificacao(
-            "Informe seu nome antes de enviar o pedido.", true
-        );
+    if (
+        !validarDadosClienteParaEnvio(
+            cliente
+        )
+    ) {
         return;
     }
 
@@ -3088,20 +3368,9 @@ function finalizarPedido() {
     }
 
     /*
-     * Não limpamos o carrinho antes de abrir o WhatsApp.
-     * Se a cliente voltar, perguntamos se conseguiu enviar.
-     *
-    gravarArmazenamento(
-        "session",
-        CHAVE_PEDIDO_PENDENTE,
-        "1"
-    );
-    */
-
-    /*
- * A seleção é encerrada no momento em que a cliente
- * solicita o envio para o WhatsApp.
- */
+     * A seleção é encerrada no momento em que a cliente
+     * solicita o envio para o WhatsApp.
+     */
     removerArmazenamento(
         "local",
         CHAVE_CARRINHO
@@ -3216,9 +3485,40 @@ function criarMensagemPedido(
         "*Total de peças: " +
         totalItens +
         "*",
-        "",
-        "Gostaria de receber as condições para revendedora, " +
-        "confirmar a disponibilidade e finalizar o pedido."
+        ""
+    );
+
+    if (
+        totalItens <
+        PEDIDO_MINIMO_REVENDA
+    ) {
+        linhas.push(
+            "⚠️ *Pedido abaixo do mínimo para revenda.*",
+            "O pedido mínimo para revenda é de " +
+            PEDIDO_MINIMO_REVENDA +
+            " peças.",
+            "Esta solicitação possui " +
+            totalItens +
+            (
+                totalItens === 1
+                    ? " peça."
+                    : " peças."
+            ),
+            "",
+            "A solicitação está sendo enviada normalmente para atendimento.",
+            ""
+        );
+    } else {
+        linhas.push(
+            "✅ Pedido dentro do mínimo de " +
+            PEDIDO_MINIMO_REVENDA +
+            " peças para revenda.",
+            ""
+        );
+    }
+
+    linhas.push(
+        "Gostaria de confirmar a disponibilidade e as condições comerciais deste pedido."
     );
 
     return linhas.join("\n");
@@ -3250,75 +3550,6 @@ function obterVendedoraPedido(carrinho) {
 
     return "";
 }
-
-
-/* ==========================================================================
-   Retorno do WhatsApp
-   ========================================================================== */
-/*
-function verificarRetornoDoWhatsapp() {
-    const pedidoPendente =
-        lerArmazenamento(
-            "session",
-            CHAVE_PEDIDO_PENDENTE
-        );
-
-    if (!pedidoPendente) {
-        atualizarContadoresCarrinho();
-        return;
-    }
-
-    removerArmazenamento(
-        "session",
-        CHAVE_PEDIDO_PENDENTE
-    );
-    const confirmouEnvio =
-        window.confirm(
-            "Você conseguiu enviar a solicitação pelo WhatsApp?\n\n" +
-            "OK: limpar os produtos deste pedido.\n" +
-            "Cancelar: manter sua seleção salva."
-        );
-
-    if (confirmouEnvio) {
-        removerArmazenamento(
-            "local",
-            CHAVE_CARRINHO
-        );
-
-        mostrarNotificacao(
-            "Pedido enviado. Sua seleção foi limpa."
-        );
-    }
-
-    atualizarContadoresCarrinho();
-
-    if (
-        obterPaginaAtual() ===
-        "carrinho" &&
-        document.getElementById(
-            "itens-carrinho"
-        )
-    ) {
-        renderizarCarrinho();
-    }
-
-    const botaoFinalizar =
-        document.getElementById(
-            "finalizar-pedido"
-        );
-
-    if (
-        botaoFinalizar &&
-        obterCarrinho().length > 0
-    ) {
-        botaoFinalizar.disabled =
-            false;
-
-        botaoFinalizar.textContent =
-            "Enviar pedido pelo WhatsApp";
-    }
-}
-*/
 
 /* ==========================================================================
    Armazenamento protegido
