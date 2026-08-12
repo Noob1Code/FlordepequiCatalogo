@@ -2321,5 +2321,152 @@
         "disponivel": true
       }
     ]
+  },
+  {
+    "id": "vestido-luna",
+    "codigo": "0000000012874",
+    "nome": "VESTIDO LUNA",
+    "linha": "Conforte",
+    "categoria": "Vestidos",
+    "descricao": "Vestido com ziper e bolço funcional.",
+    "destaque": true,
+    "opcoesVisuais": [
+      {
+        "id": "caramelo",
+        "cor": "Caramelo",
+        "imagem": "imagens/VESTIDO LUNA/VESTIDO LUNA CARAMELO-w532.webp"
+      },
+      {
+        "id": "azul",
+        "cor": "Azul",
+        "imagem": "imagens/VESTIDO LUNA/VESTIDO LUNA AZUL-w532.webp"
+      },
+      {
+        "id": "marrom",
+        "cor": "Marrom",
+        "imagem": "imagens/VESTIDO LUNA/VESTIDO LUNA MARROM-w532.webp"
+      },
+      {
+        "id": "marsala",
+        "cor": "Marsala",
+        "imagem": "imagens/VESTIDO LUNA/VESTIDO LUNA MARSALA-w532.webp"
+      },
+      {
+        "id": "preto",
+        "cor": "Preto",
+        "imagem": "imagens/VESTIDO LUNA/VESTIDO LUNA PRETO-w532.webp"
+      },
+      {
+        "id": "verde",
+        "cor": "Verde",
+        "imagem": "imagens/VESTIDO LUNA/VESTIDO LUNA VERDE-w532.webp"
+      }
+    ],
+    "variacoes": [
+      {
+        "sku": "FP-0000000012935-CARAMELO-UNICO",
+        "opcaoVisual": "caramelo",
+        "tamanho": "Único",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000012898-AZUL-UNICO",
+        "opcaoVisual": "azul",
+        "tamanho": "Único",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000012928-MARROM-UNICO",
+        "opcaoVisual": "marrom",
+        "tamanho": "Único",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000012881-MARSALA-UNICO",
+        "opcaoVisual": "marsala",
+        "tamanho": "Único",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000012904-PRETO-UNICO",
+        "opcaoVisual": "preto",
+        "tamanho": "Único",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000012911-VERDE-UNICO",
+        "opcaoVisual": "verde",
+        "tamanho": "Único",
+        "disponivel": true
+      }
+    ]
+  },
+  {
+    "id": "vestido-antonela",
+    "codigo": "0000000013130",
+    "nome": "VESTIDO ANTONELA",
+    "linha": "Conforte",
+    "categoria": "Vestidos",
+    "descricao": "Vestido com botao, body e cinto",
+    "destaque": true,
+    "opcoesVisuais": [
+      {
+        "id": "preto",
+        "cor": "Preto",
+        "imagem": "imagens/VESTIDO ANTONELA/VESTIDO ANTONELA PRETO-w600.webp"
+      },
+      {
+        "id": "bege",
+        "cor": "Bege",
+        "imagem": "imagens/VESTIDO ANTONELA/VESTIDO ANTONELA BEGE-w600.webp"
+      },
+      {
+        "id": "verde",
+        "cor": "Verde",
+        "imagem": "imagens/VESTIDO ANTONELA/VESTIDO ANTONELA VERDE-w600.webp"
+      },
+      {
+        "id": "marrom",
+        "cor": "Marrom",
+        "imagem": "imagens/VESTIDO ANTONELA/VESTIDO ANTONELA MARROM-w600.webp"
+      },
+      {
+        "id": "azul-escuro",
+        "cor": "Azul escuro",
+        "imagem": "imagens/VESTIDO ANTONELA/VESTIDO ANTONELA AZUL ESCURO-w600.webp"
+      }
+    ],
+    "variacoes": [
+      {
+        "sku": "FP-0000000013154-PRETO-P-M",
+        "opcaoVisual": "preto",
+        "tamanho": "P/M",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000013178-BEGE-P-M",
+        "opcaoVisual": "bege",
+        "tamanho": "P/M",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000013185-VERDE-P-M",
+        "opcaoVisual": "verde",
+        "tamanho": "P/M",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000013147-MARROM-P-M",
+        "opcaoVisual": "marrom",
+        "tamanho": "P/M",
+        "disponivel": true
+      },
+      {
+        "sku": "FP-0000000013161-AZUL-ESCURO-P-M",
+        "opcaoVisual": "azul-escuro",
+        "tamanho": "P/M",
+        "disponivel": true
+      }
+    ]
   }
 ]
